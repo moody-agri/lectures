@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>محاضراتي — الشرح بالعرض</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Cairo:wght@400;600;700;900&display=swap">
+<style>
+  *{box-sizing:border-box}
+  body{
+    margin:0;background:#f3efe4;color:#2a1b3d;
+    font-family:Cairo,"DejaVu Sans",system-ui,sans-serif;
+    min-height:100vh;display:flex;flex-direction:column;
+  }
+  header{padding:52px 24px 10px;text-align:center}
+  h1{
+    font-family:'Aref Ruqaa',Cairo,serif;font-size:clamp(34px,6vw,58px);
+    margin:0 0 8px;letter-spacing:0;
+  }
+  .sub{font-size:clamp(15px,2.2vw,20px);color:#6a5a78;margin:0}
+  .rule{width:70px;height:4px;background:#c8a24a;border-radius:4px;margin:22px auto 0}
+  main{flex:1;width:100%;max-width:1040px;margin:0 auto;padding:34px 20px 60px}
+  .cards{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+  a.card{
+    display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit;
+    background:#fffdf7;border-radius:20px;padding:26px 24px 22px;
+    border-top:12px solid var(--c,#5b8c5a);
+    box-shadow:0 1px 0 #e6dcc8,0 10px 26px rgba(42,27,61,.07);
+    transition:transform .18s ease,box-shadow .18s ease;
+  }
+  a.card:hover{transform:translateY(-4px);box-shadow:0 1px 0 #e6dcc8,0 16px 34px rgba(42,27,61,.13)}
+  .tag{
+    align-self:flex-start;font-size:13px;font-weight:700;letter-spacing:.4px;
+    background:var(--c,#5b8c5a);color:#fff;border-radius:30px;padding:3px 14px;
+  }
+  .name{font-size:23px;font-weight:800;margin:2px 0 0;line-height:1.4}
+  .desc{font-size:15.5px;line-height:1.85;color:#5d4f6b;margin:0}
+  .go{margin-top:auto;padding-top:14px;font-size:14.5px;font-weight:700;color:var(--c,#5b8c5a)}
+  footer{text-align:center;padding:26px 20px 40px;font-size:14px;color:#7a6a88}
+  footer b{color:#2a1b3d}
+  @media (prefers-color-scheme:dark){
+    body{background:#231a2e;color:#f2ecff}
+    a.card{background:#2e2340;box-shadow:0 10px 26px rgba(0,0,0,.28);border-top-color:var(--c,#5b8c5a)}
+    .sub{color:#b6a7c6}
+    .desc{color:#c9bcd8}
+    footer{color:#a898b8}
+    footer b{color:#f2ecff}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>محاضراتي</h1>
+  <p class="sub">الشرح بالعرض — كل المحاضرات في مكان واحد</p>
+  <div class="rule"></div>
+</header>
+<main>
+  <div class="cards">
+    <a class="card" href="botany-lectures.html" style="--c:#5b8c5a">
+      <span class="tag">نبات</span>
+      <h2 class="name">علم النبات — ١٠ محاضرات بالعرض</h2>
+      <p class="desc">أساسيات علم النبات، النبات كائن حي، تقسيم الكائنات، نظام الممالك الخمس، وتشريح النبات.</p>
+      <span class="go">افتح المحاضرة ←</span>
+    </a>
+    <a class="card" href="chemistry-lectures.html" style="--c:#7a5aa8">
+      <span class="tag">كيمياء</span>
+      <h2 class="name">الكيمياء — الغازات والسوائل والغرويات</h2>
+      <p class="desc">الغازات وقوانينها، الحالة السائلة، الخواص التجمعية، كيمياء الغرويات، وقوانين شفوية سريعة.</p>
+      <span class="go">افتح المحاضرة ←</span>
+    </a>
+    <a class="card" href="zoology-lectures.html" style="--c:#c0763a">
+      <span class="tag">حيوان</span>
+      <h2 class="name">علم الحيوان — مقدمة وفروعه</h2>
+      <p class="desc">تعريف علم الحيوان، النشأة التاريخية، العلماء والرواد، الفروع، والمراتب التقسيمية.</p>
+      <span class="go">افتح المحاضرة ←</span>
+    </a>
+  </div>
+</main>
+<footer>إعداد <b>مودي</b></footer>
+</body>
+</html>
