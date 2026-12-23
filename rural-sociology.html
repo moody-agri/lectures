@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>المجتمع الريفي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Cairo:wght@400;600;700;900&display=swap">
+<style>
+  *{box-sizing:border-box}
+  body{
+    margin:0;background:#f3efe4;color:#2a1b3d;
+    font-family:Cairo,"DejaVu Sans",system-ui,sans-serif;
+    min-height:100vh;display:flex;flex-direction:column;
+  }
+  header{padding:52px 24px 10px;text-align:center}
+  h1{
+    font-family:'Aref Ruqaa',Cairo,serif;font-size:clamp(34px,6vw,58px);
+    margin:0 0 8px;letter-spacing:0;
+  }
+  .sub{font-size:clamp(15px,2.2vw,20px);color:#6a5a78;margin:0}
+  .rule{width:70px;height:4px;background:#c8a24a;border-radius:4px;margin:22px auto 0}
+  main{flex:1;width:100%;max-width:1240px;margin:0 auto;padding:34px 20px 60px}
+  .cards{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  a.card{
+    display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit;
+    background:#fffdf7;border-radius:20px;padding:26px 24px 22px;
+    border-top:12px solid var(--c,#5b8c5a);
+    box-shadow:0 1px 0 #e6dcc8,0 10px 26px rgba(42,27,61,.07);
+    transition:transform .18s ease,box-shadow .18s ease;
+  }
+  a.card:hover{transform:translateY(-4px);box-shadow:0 1px 0 #e6dcc8,0 16px 34px rgba(42,27,61,.13)}
+  .tag{
+    align-self:flex-start;font-size:13px;font-weight:700;letter-spacing:.4px;
+    background:var(--c,#5b8c5a);color:#fff;border-radius:30px;padding:3px 14px;
+  }
+  .name{font-size:23px;font-weight:800;margin:2px 0 0;line-height:1.4}
+  .desc{font-size:15.5px;line-height:1.85;color:#5d4f6b;margin:0}
+  .go{margin-top:auto;padding-top:14px;font-size:14.5px;font-weight:700;color:var(--c,#5b8c5a)}
+  footer{text-align:center;padding:26px 20px 40px;font-size:14px;color:#7a6a88}
+  footer b{color:#2a1b3d}
+  @media (prefers-color-scheme:dark){
+    body{background:#231a2e;color:#f2ecff}
+    a.card{background:#2e2340;box-shadow:0 10px 26px rgba(0,0,0,.28);border-top-color:var(--c,#5b8c5a)}
+    .sub{color:#b6a7c6}
+    .desc{color:#c9bcd8}
+    footer{color:#a898b8}
+    footer b{color:#f2ecff}
+  }
+</style>
+</head>
+<body>
+<header><h1>المجتمع الريفي</h1><p class="sub">اختار اللي عايز تذاكره</p><div class="rule"></div></header>
+<main><div class="cards">
+<a class="card" href="rural-explain.html" style="--c:#5b8c5a"><span class="tag">📖</span><h2 class="name">الشرح</h2><p class="desc">الشرح بالعرض.</p><span class="go">افتح ←</span></a>
+<a class="card" href="rural-bank.html" style="--c:#7a5aa8"><span class="tag">📝</span><h2 class="name">بنك الأسئلة</h2><p class="desc">أسئلة المجتمع الريفي.</p><span class="go">افتح ←</span></a>
+<a class="card" href="rural-exam.html" style="--c:#c0763a"><span class="tag">🌙</span><h2 class="name">ليلة الامتحان</h2><p class="desc">المراجعة النهائية.</p><span class="go">افتح ←</span></a>
+</div></main>
+<footer style="text-align:right">إعداد <b>مودي</b></footer>
+</body>
+</html>
+
+<a id="moody-home" href="index.html" target="_top">🏠 الصفحة الأولى</a><style>#moody-home{position:fixed;left:12px;bottom:66px;z-index:2147483000;background:#fff;color:#0B2545;border:2px solid #0B2545;border-radius:999px;padding:5px 14px;font:900 13px/1.7 Cairo,Tahoma,sans-serif;text-decoration:none;box-shadow:0 4px 14px #0006;direction:rtl}@media print{#moody-home{display:none!important}}</style>
