@@ -8,6 +8,7 @@
   function link(id,href,text){if($('#'+id))return;var a=document.createElement('a');a.id=id;a.href=href;a.target='_top';a.textContent=text;document.body.appendChild(a)}
   link('moody-home','index.html','🏠 الصفحة الأولى');
   if(/^rural-(?!sociology)/.test(page))link('moody-sec','rural-sociology.html','↩ المجتمع الريفي');
+  if(/^home-economics(-review|-oral)?\.html$/.test(page))link('moody-sec','home-econ.html','↩ الاقتصاد المنزلي');
   if(/^math-/.test(page))link('moody-sec','math.html','↩ الرياضة');
 
   /* the old inner "home" button led to a one-card screen: send it to the real first page */

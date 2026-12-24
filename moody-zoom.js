@@ -2,7 +2,7 @@
 (function(){
   var page=(location.pathname.split('/').pop()||'');
   var wide=/^rural-(hammad-)?explain\.html$/.test(page);
-  var text=/^(botany-anatomy-sections|botany-key-points|zoology-key-points|rural-exam|math-rules)\.html$/.test(page);
+  var text=/^(botany-anatomy-sections|botany-key-points|zoology-key-points|rural-exam|math-rules|home-economics-review|home-economics-oral)\.html$/.test(page);
   var book=page==='home-economics.html'; /* sheets are sized by the page's own --z variable */
   if(!wide&&!text&&!book)return;
   var u=1,root=document.documentElement;
@@ -33,7 +33,7 @@
   document.body.appendChild(box);
   var back=document.querySelector('.backbtn');
   box.style.bottom=(back&&innerHeight-back.getBoundingClientRect().bottom<60)?'112px':'12px';
-  if(book){box.style.bottom='112px';var ob=document.getElementById('oralbox');new MutationObserver(function(){box.style.display=ob.style.display==='block'?'none':'flex'}).observe(ob,{attributes:true});addEventListener('resize',apply);return}
+  if(book){box.style.bottom='158px';var ob=document.getElementById('oralbox');new MutationObserver(function(){box.style.display=ob.style.display==='block'?'none':'flex'}).observe(ob,{attributes:true});addEventListener('resize',apply);return}
   /* wait until the page has finished laying out its sheets before scaling them */
   var t=setInterval(function(){
     if(document.getElementById('raw'))return;
