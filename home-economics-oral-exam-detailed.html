@@ -276,6 +276,7 @@ h1,h2,h3{margin:0}
     var sCh=document.createElement('summary'), sSec=document.createElement('summary');
     sCh.textContent='الفصول السبعة'; sSec.textContent='أقسام في آخر الملف';
     gCh.appendChild(sCh); gSec.appendChild(sSec);
+    gCh.open=true; gSec.open=true;
     navBox.appendChild(gCh); navBox.appendChild(gSec);
     items.forEach(function(it){
       var b=document.createElement('button');
