@@ -36,6 +36,15 @@ footer{position:fixed;right:12px;bottom:10px;padding:2px 16px;border-radius:999p
 .detailed-card .format-links a{display:inline-flex;align-items:center;justify-content:center;min-width:58px;padding:5px 12px;border:1px solid #ffffff80;border-radius:999px;background:#ffffff20;color:#fff;text-decoration:none;font-size:12px;font-weight:800}
 .detailed-card .format-links a:hover{filter:brightness(1.15)}
 .detailed-card .format-links a:focus-visible{outline:3px solid #ffe29a;outline-offset:3px}
+.detailed-card.wide{grid-column:1/-1;min-height:0;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"icon title" "icon desc" "actions actions";column-gap:14px;row-gap:4px;align-items:center}
+.detailed-card.wide .ico{grid-area:icon;font-size:42px}
+.detailed-card.wide .name{grid-area:title}
+.detailed-card.wide .desc{grid-area:desc}
+.detailed-card.wide .desc span{display:block}
+.detailed-card.wide .format-links{grid-area:actions;display:flex;flex-wrap:nowrap;gap:10px;margin:2px 0 0;padding:0;justify-content:flex-start}
+.detailed-card.wide .format-links a{min-width:92px;min-height:44px;padding:10px 18px;font-size:13px;line-height:1.2}
+@media(max-width:480px){.detailed-card.wide{grid-template-columns:38px minmax(0,1fr);column-gap:12px;padding:14px}.detailed-card.wide .format-links a{min-width:96px;min-height:46px}}
+
 </style>
 </head>
 <body>
@@ -44,10 +53,10 @@ footer{position:fixed;right:12px;bottom:10px;padding:2px 16px;border-radius:999p
 <a class="card" href="home-economics.html" style="--a:#2f8f5b;--b:#14532d"><span class="ico" aria-hidden="true">📖</span><h2 class="name">الشرح كله</h2><p class="desc">المنهج كامل بالعرض</p></a>
 <a class="card" href="home-economics-oral.html" style="--a:#7c5cd6;--b:#3f2a86"><span class="ico" aria-hidden="true">🎤</span><h2 class="name">أسئلة الشفوي</h2><p class="desc">الأسئلة المتوقعة</p></a>
 <a class="card wide" href="home-economics-review.html" style="--a:#d9772b;--b:#8a3f0f"><span class="ico" aria-hidden="true">⚡</span><h2 class="name">المراجعة السريعة</h2><p class="desc">ليلة الامتحان</p></a>
-<div class="detailed-card" style="--a:#7c5cd6;--b:#3f2a86">
+<div class="detailed-card wide" style="--a:#7c5cd6;--b:#3f2a86">
  <span class="ico" aria-hidden="true">🎙️</span>
  <h2 class="name">الشفوي المفصل</h2>
- <p class="desc">١٧٦ سؤال + ٢٥ مقارنة + ٢٢ رقم، نسخة مفصلة عكس الشفوي المختصر</p>
+ <p class="desc"><span>١٧٦ سؤال · ٢٥ مقارنة · ٢٢ رقم</span><span>النسخة المفصلة، عكس الشفوي المختصر</span></p>
  <div class="format-links" aria-label="ملفات الشفوي المفصل">
   <a href="home-economics-oral-exam-detailed.html" aria-label="فتح الشفوي المفصل بصيغة HTML">HTML</a>
   <a href="home-economics-oral-exam-detailed.pdf" aria-label="فتح ملف PDF للشفوي المفصل">PDF</a>
