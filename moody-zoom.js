@@ -2,13 +2,14 @@
 (function(){
   var page=(location.pathname.split('/').pop()||'');
   var wide=/^rural-(hammad-)?explain\.html$/.test(page);
-  var text=/^(botany-anatomy-sections|botany-key-points|zoology-key-points|rural-exam)\.html$/.test(page);
+  var text=/^(botany-anatomy-sections|botany-key-points|zoology-key-points|rural-exam|math-rules)\.html$/.test(page);
   if(!wide&&!text)return;
   var u=1,root=document.documentElement;
   var st=document.createElement('style');
   st.textContent='#moody-zoom{position:fixed;left:12px;z-index:2147483000;display:flex;direction:ltr;gap:6px}#moody-zoom button{min-width:42px;height:42px;border-radius:14px;border:2px solid #0B2545;background:#fff;color:#0B2545;font:900 20px/1 Cairo,Tahoma,sans-serif;box-shadow:0 4px 14px #0006;cursor:pointer}@media print{#moody-zoom{display:none}}'+(wide?'#moody-home,#moody-sec{font-size:13px!important;padding:5px 14px!important;border-width:2px!important;left:12px!important}#moody-home{bottom:66px!important}#moody-sec{bottom:112px!important}.moody-sign{font-size:13px!important}':'');
   document.body.appendChild(st);
   function targets(){
+    if(page==='math-rules.html')return [document.querySelector('main')]; /* keeps its top bar sticky */
     if(wide)return [].slice.call(document.querySelectorAll('.sheet,.cover')).filter(function(e){return !e.parentElement.closest('.sheet,.cover')});
     return [].slice.call((document.getElementById('moody-scroll')||document.body).children).filter(function(e){return e.id.indexOf('moody')!==0&&!/^(SCRIPT|STYLE)$/.test(e.tagName)&&getComputedStyle(e).position!=='fixed'});
   }
@@ -30,7 +31,7 @@
   var t=setInterval(function(){
     if(document.getElementById('raw'))return;
     clearInterval(t);
-    if(!document.getElementById('moody-scroll')){
+    if(page!=='math-rules.html'&&!document.getElementById('moody-scroll')){
       /* enlarged sheets scroll inside their own box, so the buttons stay where they are */
       var w=document.createElement('div');w.id='moody-scroll';w.style.cssText='overflow-x:auto;max-width:100%';
       (wide?targets().map(function(e){return e.closest('body > *')}):targets()).forEach(function(e){if(e.parentElement===document.body){if(!w.parentElement)document.body.insertBefore(w,e);w.appendChild(e)}});
