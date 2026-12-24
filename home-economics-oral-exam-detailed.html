@@ -137,6 +137,9 @@ h1,h2,h3{margin:0}
   .page:last-child{break-after:auto;page-break-after:auto}
 }
 </style><style id="moody-index-nav">
+#backbtn{position:fixed;left:12px;bottom:14px;transform:translateY(calc(-100% - 10px));z-index:2147483000;background:#0B2545;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 20px;font:800 17px Cairo,sans-serif;box-shadow:0 3px 12px #0006;direction:rtl;text-decoration:none;display:block}
+#nav a.backlink{display:block;text-align:right;padding:7px 10px;margin:0 0 6px;border-radius:8px;font:900 15px/1.7 Cairo,sans-serif;color:#14546e;text-decoration:none;background:#ffe8b0}
+#nav a.backlink:hover{background:#ffd98a}
 #navbtn{position:fixed;left:12px;bottom:14px;z-index:2147483000;background:#0B2545;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 20px;font:800 17px Cairo,sans-serif;cursor:pointer;box-shadow:0 3px 12px #0006;direction:rtl}
 #nav{position:fixed;top:0;bottom:0;right:0;width:min(340px,86vw);z-index:2147483001;background:#fffdf5;overflow-y:auto;padding:14px 14px 90px;box-shadow:-4px 0 18px #0005;transform:translateX(105%);transition:transform .2s;font-family:Cairo,sans-serif;direction:rtl;visibility:hidden}
 #nav.open{transform:none;visibility:visible}
@@ -145,9 +148,9 @@ h1,h2,h3{margin:0}
 #nav button{display:block;width:100%;text-align:right;background:none;border:0;border-radius:8px;padding:7px 10px;font:700 15px/1.7 Cairo,sans-serif;color:#2a1b3d;cursor:pointer}
 #nav button:hover,#nav button:focus-visible{background:#ffe8b0}
 #nav .top{font-weight:900;color:#14546e}
-@media print{#navbtn,#nav{display:none!important}}
+@media print{#navbtn,#backbtn,#nav{display:none!important}}
 </style></head><body>
-<button id="navbtn" type="button">☰ الفهرس</button><nav id="nav"></nav>
+<a id="backbtn" href="home-econ.html">↩ الاقتصاد المنزلي</a><button id="navbtn" type="button">☰ الفهرس</button><nav id="nav"></nav>
 <div id="pages">
 <div class="page cover" id="cover">
   <div class="cov-bg"></div>
@@ -268,6 +271,9 @@ h1,h2,h3{margin:0}
     pg.el.scrollIntoView({block:'start'});
   }
   (function(){
+    var back=document.createElement('a');
+    back.className='backlink';back.href='home-econ.html';back.textContent='↩ رجوع لصفحة الاقتصاد المنزلي';
+    navBox.appendChild(back);
     var top=document.createElement('button');
     top.className='top';top.type='button';top.textContent='⬆ أول الملف';
     top.onclick=function(){navBox.classList.remove('open');var cv=document.getElementById('cover');if(cv)cv.scrollIntoView({block:'start'})};
