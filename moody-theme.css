@@ -1,0 +1,48 @@
+/* Moody: look of the front page and the subject pages */
+*{box-sizing:border-box}
+html{background:#0a0f24}
+body{margin:0;min-height:100vh;font-family:Cairo,system-ui,sans-serif;color:#f4f6fb;position:relative;isolation:isolate}
+body:before{content:"";position:fixed;inset:-25%;z-index:-2;background:
+ radial-gradient(38% 30% at 75% 22%,#7c4dff66,transparent 70%),
+ radial-gradient(36% 30% at 22% 48%,#00b8a955,transparent 70%),
+ radial-gradient(40% 30% at 68% 82%,#ff8a3d3d,transparent 70%),
+ linear-gradient(170deg,#141a3d,#0a0f24 55%,#071a22);animation:drift 22s ease-in-out infinite alternate}
+body:after{content:"";position:fixed;inset:0;z-index:-1;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22260%22%20height%3D%22260%22%20fill%3D%22none%22%20stroke%3D%22%23cdd9ff%22%20stroke-opacity%3D%22.11%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%20transform%3D%22translate%2820%2024%29%20rotate%28-14%29%22%3E%3Cpath%20d%3D%22M0%2030C0%2010%2014%200%2034%200C34%2022%2020%2032%200%2030ZM4%2026L24%209%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28132%2018%29%20rotate%2812%29%22%3E%3Cpath%20d%3D%22M9%200H21M11%200V12L1%2030Q0%2034%205%2034H25Q30%2034%2029%2030L19%2012V0M6%2023H24%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28222%2086%29%20rotate%2818%29%22%3E%3Cellipse%20rx%3D%2220%22%20ry%3D%228%22/%3E%3Cellipse%20rx%3D%2220%22%20ry%3D%228%22%20transform%3D%22rotate%2860%29%22/%3E%3Cellipse%20rx%3D%2220%22%20ry%3D%228%22%20transform%3D%22rotate%28120%29%22/%3E%3Ccircle%20r%3D%222.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2866%20112%29%20rotate%28-8%29%22%3E%3Cpath%20d%3D%22M0%206Q4%200%2010%200H28M9%200Q9%2018%203%2026M20%200V20Q20%2028%2027%2024%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28150%20142%29%20rotate%2810%29%22%3E%3Cpath%20d%3D%22M16%205Q9%200%200%202V26Q9%2024%2016%2029Q23%2024%2032%2026V2Q23%200%2016%205ZM16%205V29%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2840%20214%29%20rotate%2820%29%22%3E%3Cellipse%20rx%3D%2219%22%20ry%3D%2214%22/%3E%3Ccircle%20cx%3D%224%22%20cy%3D%22-2%22%20r%3D%225%22/%3E%3Ccircle%20cx%3D%22-8%22%20cy%3D%224%22%20r%3D%222%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28206%20204%29%20rotate%28-18%29%22%3E%3Cpath%20d%3D%22M0%2030C0%2010%2014%200%2034%200C34%2022%2020%2032%200%2030ZM4%2026L24%209%22/%3E%3C/g%3E%3C/svg%3E");background-size:260px}
+@keyframes drift{from{transform:translate3d(-4%,-3%,0)}to{transform:translate3d(4%,3%,0) scale(1.08)}}
+header{text-align:center;padding:40px 20px 6px}
+h1{margin:0;font:700 clamp(42px,12vw,68px)/1.4 'Aref Ruqaa',Cairo,serif;background:linear-gradient(100deg,#ffe8a8,#ffb86b 40%,#ff8fb1 65%,#8ff0dc);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 9s ease-in-out infinite alternate;filter:drop-shadow(0 4px 18px #ffb86b40)}
+@keyframes shine{to{background-position:100% 0}}
+.sub{display:inline-block;margin:6px 0 0;padding:3px 18px;border-radius:999px;font-size:14px;color:#dbe3ff;background:#ffffff12;border:1px solid #ffffff24}
+main{max-width:860px;margin:0 auto;padding:22px 14px 96px}
+.cards{display:grid;gap:13px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:720px){.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}}
+a.card{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px;min-height:176px;padding:18px 12px 46px;border-radius:26px;text-decoration:none;color:#fff;overflow:hidden;
+ border:1.5px solid transparent;background:linear-gradient(165deg,color-mix(in srgb,var(--a) 55%,#121938),color-mix(in srgb,var(--b) 72%,#0d1330)) padding-box,linear-gradient(160deg,#ffffff8c,var(--a) 35%,#ffffff14 70%,var(--a)) border-box;
+ box-shadow:0 12px 26px #0007,0 0 22px -8px var(--a);transition:transform .18s,box-shadow .18s,filter .18s;animation:rise .45s both}
+a.card:before{content:"";position:absolute;inset:0 0 auto;height:46%;background:linear-gradient(#ffffff24,transparent);pointer-events:none}
+a.card:after{content:"افتح ‹";position:absolute;bottom:11px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:12px;font-weight:900;padding:2px 18px;border-radius:999px;background:#fff;color:#111a3a;box-shadow:0 3px 10px #0005}
+a.card:nth-child(2){animation-delay:.05s}a.card:nth-child(3){animation-delay:.1s}a.card:nth-child(4){animation-delay:.15s}a.card:nth-child(5){animation-delay:.2s}a.card:nth-child(n+6){animation-delay:.25s}
+@keyframes rise{from{opacity:0;translate:0 14px}}
+a.card:hover{transform:translateY(-4px);box-shadow:0 18px 34px #0008,0 0 30px -4px var(--a)}
+a.card:active{transform:scale(.96);filter:brightness(1.15)}
+a.card:focus-visible{outline:3px solid #ffe29a;outline-offset:3px}
+.ico{display:grid;place-items:center;width:62px;height:62px;border-radius:20px;font-size:32px;background:linear-gradient(145deg,var(--a),var(--b));box-shadow:inset 0 1px 0 #ffffff66,0 6px 16px #0006}
+.name{margin:4px 0 0;font-size:17px;font-weight:900;line-height:1.5}
+.desc{margin:0;font-size:12px;line-height:1.7;color:#e3e9ffcc}
+a.wide{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr auto;align-items:center;text-align:right;column-gap:13px;min-height:0;padding:16px}
+a.wide .ico{grid-row:span 2}
+a.wide .name{margin:0;align-self:end}a.wide .desc{align-self:start}
+a.wide:after{position:static;transform:none;grid-column:3;grid-row:1/span 2}
+footer{position:fixed;right:12px;bottom:10px;padding:3px 18px;border-radius:999px;font-size:13px;font-weight:900;color:#ffe8a8;background:#121938f2;border:1.5px solid #ffd166;box-shadow:0 4px 16px #0007}
+@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}}
+/* detailed oral card (markup added by hand in home-econ.html): same look as the other wide cards */
+.detailed-card{grid-column:1/-1;position:relative;display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:13px;padding:16px;border-radius:26px;overflow:hidden;border:1.5px solid transparent;background:linear-gradient(165deg,color-mix(in srgb,var(--a) 55%,#121938),color-mix(in srgb,var(--b) 72%,#0d1330)) padding-box,linear-gradient(160deg,#ffffff8c,var(--a) 35%,#ffffff14 70%,var(--a)) border-box;box-shadow:0 12px 26px #0007,0 0 22px -8px var(--a);animation:rise .45s .2s both}
+.detailed-card .ico{grid-row:span 2}
+.detailed-card .name{margin:0;align-self:end}
+.detailed-card .desc{grid-column:2;grid-row:2;align-self:start}
+.detailed-card .desc span{display:block}
+.detailed-card .format-links{grid-column:3;grid-row:1/span 2}
+.detailed-card .format-links a{display:inline-block;white-space:nowrap;font-size:0;text-decoration:none}
+.detailed-card .format-links a:after{content:"افتح ‹";font-size:12px;font-weight:900;padding:2px 18px;border-radius:999px;background:#fff;color:#111a3a;box-shadow:0 3px 10px #0005}
+.detailed-card .format-links a:before{content:"";position:absolute;inset:0}
+.detailed-card:focus-within{outline:3px solid #ffe29a;outline-offset:3px}
