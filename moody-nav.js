@@ -9,6 +9,8 @@
   link('moody-home','index.html','🏠 الصفحة الأولى');
   if(/^rural-(?!sociology)/.test(page))link('moody-sec','rural-sociology.html','↩ المجتمع الريفي');
   if(/^home-economics(-review|-oral)?\.html$/.test(page))link('moody-sec','home-econ.html','↩ الاقتصاد المنزلي');
+  if(/^zoology-(lectures|phyla)\.html$/.test(page))link('moody-sec','zoology.html','↩ الحيوان');
+  if(/^chemistry-/.test(page))link('moody-sec','chemistry.html','↩ الكيمياء');
   if(/^math-/.test(page))link('moody-sec','math.html','↩ الرياضة');
 
   /* the old inner "home" button led to a one-card screen: send it to the real first page */
