@@ -235,10 +235,12 @@ q({ t: "dr1", src: "3980 · 6", q: R`أوجد \(y'\): \[y=(3x+10)^{7}\]`,
   a: R`y'=21(3x+10)^{6}` });
 
 q({ t: "dr1", src: "3980 · 7", q: R`أوجد \(y'\): \[y=2x^{2}+\sqrt{x}+8\]`,
-  s: [[R`y=2x^{2}+x^{\frac{1}{2}}+8`, "الجذر نكتبه أس كسري: x^(1/2) = x^(1/2)"],
-      [R`\frac{d}{dx}\left(2x^{2}\right)=4x`, "قاعدة القوة على الحد الأول"],
-      [R`\frac{d}{dx}\left(x^{\frac{1}{2}}\right)=\frac{1}{2}x^{-\frac{1}{2}}`, "قاعدة القوة على الجذر"],
-      [R`y'=4x+\frac{1}{2}x^{-\frac{1}{2}}`, "نجمع، ومشتقة 8 = صفر"]],
+  s: [
+    [R`y=2x^{2}+x^{\frac{1}{2}}+8`, "الجذر نكتبه أس كسري: √x = x^(1/2)"],
+    [R`\frac{d}{dx}\left(2x^{2}\right)=4x`, "قاعدة القوة على الحد الأول"],
+    [R`\frac{d}{dx}\left(x^{\frac{1}{2}}\right)=\frac{1}{2}x^{-\frac{1}{2}}`, "قاعدة القوة على الجذر"],
+    [R`y'=4x+\frac{1}{2}x^{-\frac{1}{2}}`, "نجمع، ومشتقة 8 = صفر"],
+  ],
   a: R`y'=4x+\frac{1}{2}x^{-\frac{1}{2}}` });
 
 q({ t: "dr1", src: "3980 · 8", q: R`أوجد \(y'\): \[y=(3x^{2}+2x+5)^{4}\]`,
@@ -428,10 +430,12 @@ q({ t: "dr1", src: "3983 · 6", q: R`أوجد \(y'\): \[y=(x^{4}+2x+5)^{12}\]`,
   a: R`y'=12(x^{4}+2x+5)^{11}(4x^{3}+2)` });
 
 q({ t: "dr1", src: "3983 · 7", q: R`أوجد \(y'\): \[y=3x^{7}+2\sqrt{x^{3}}+7x\]`,
-  s: [[R`y=3x^{7}+2x^{\frac{3}{2}}+7x`, "x^(3/2) = x^{3/2}"],
-      [R`\frac{d}{dx}\left(3x^{7}\right)=21x^{6}`, "قاعدة القوة"],
-      [R`\frac{d}{dx}\left(2x^{\frac{3}{2}}\right)=2\cdot\frac{3}{2}x^{\frac{1}{2}}=3x^{\frac{1}{2}}`, "قاعدة القوة على الأس الكسري"],
-      [R`y'=21x^{6}+3x^{\frac{1}{2}}+7`, "نجمع"]],
+  s: [
+    [R`y=3x^{7}+2x^{\frac{3}{2}}+7x`, "2√(x³) = 2x^(3/2): نحوّل الجذر لأس كسري الأول"],
+    [R`\frac{d}{dx}\left(3x^{7}\right)=21x^{6}`, "قاعدة القوة"],
+    [R`\frac{d}{dx}\left(2x^{\frac{3}{2}}\right)=2\cdot\frac{3}{2}x^{\frac{1}{2}}=3x^{\frac{1}{2}}`, "قاعدة القوة على الأس الكسري"],
+    [R`y'=21x^{6}+3x^{\frac{1}{2}}+7`, "نجمع"],
+  ],
   a: R`y'=21x^{6}+3x^{\frac{1}{2}}+7` });
 
 q({ t: "dr1", src: "3983 · 8", q: R`أوجد \(y'\): \[y=(7x^{4}+5x+9)^{12}\]`,
@@ -690,8 +694,11 @@ q({ t: "dr3", src: "3989 · 9", q: R`أوجد \(y'\): \[y=5^{\tan(x)}\]`,
   a: R`y'=5^{\tan x}\ln 5\sec^{2}x` });
 
 q({ t: "dr3", src: "3989 · 10", q: R`أوجد \(y'\): \[y=7^{(x^{4}+x^{2}+3x)}\]`,
-  s: [[R`u=x^{4}+x^{2}+3x\Rightarrow u'=4x^{3}+2x+3`, "مشتقة الأس"],
-      [R`y'=7^{(x^{4}+x^{2}+3x)}\ln 7\cdot(4x^{3}+2x+3)`, "قاعدة a^u"]],
+  s: [
+    [R`u=x^{4}+x^{2}+3x\Rightarrow u'=4x^{3}+2x+3`, "الأس u، ونشتقه حد حد"],
+    [R`\frac{d}{dx}a^{u}=a^{u}\ln a\cdot u'`, "قاعدة a^u: الأسية نفسها × ln الأساس × مشتقة الأس"],
+    [R`y'=7^{(x^{4}+x^{2}+3x)}\ln 7\,(4x^{3}+2x+3)`, "نعوّض"],
+  ],
   a: R`y'=7^{(x^{4}+x^{2}+3x)}\ln 7(4x^{3}+2x+3)` });
 
 q({ t: "dr3", src: "3989 · 11", q: R`أوجد \(y'\): \[y=\frac{(x+2)^{4}\sqrt[3]{(x+4)^{3}}}{\left(\sqrt[7]{x+8}\right)^{4}}\]`,
@@ -783,8 +790,11 @@ q({ t: "dr3", src: "3990 · 22", q: R`أوجد \(y'\): \[y=7^{\cos x}\cdot 5x^{2
   a: R`y'=7^{\cos x}\left[-5x^{2}\sin x\ln 7\ln(7x^{3}+2)+10x\ln(7x^{3}+2)+\frac{105x^{4}}{7x^{3}+2}\right]` });
 
 q({ t: "dr3", src: "3992 · 1", q: R`أوجد \(y'\): \[y=\ln(3x^{4}+6x+6)\]`,
-  s: [[R`u=3x^{4}+6x+6\Rightarrow u'=12x^{3}+6`, "مشتقة اللي جوه"],
-      [R`y'=\frac{12x^{3}+6}{3x^{4}+6x+6}`, "مشتقة ln u = u'/u"]],
+  s: [
+    [R`u=3x^{4}+6x+6\Rightarrow u'=12x^{3}+6`, "اللي جوه اللوغاريتم u، ومشتقتها"],
+    [R`\frac{d}{dx}\ln u=\frac{u'}{u}`, "قاعدة اللوغاريتم: مشتقة اللي جوه ÷ اللي جوه"],
+    [R`y'=\frac{12x^{3}+6}{3x^{4}+6x+6}`, "نعوّض"],
+  ],
   a: R`y'=\frac{12x^{3}+6}{3x^{4}+6x+6}` });
 
 q({ t: "dr3", src: "3992 · 2", q: R`أوجد \(y'\): \[y=\ln\left(\cos^{2}(2x)\right)\]`,
@@ -828,19 +838,27 @@ q({ t: "dr3", src: "3992 · 7", q: R`أوجد \(y'\): \[y=7^{\ln(x^{2})}-5^{\cos
   a: R`y'=\frac{2\cdot 7^{\ln(x^{2})}\ln 7}{x}+5^{\cos x}\ln 5\sin x` });
 
 q({ t: "dr3", src: "3992 · 8", q: R`أوجد \(y'\): \[y=e^{\tan x}\]`,
-  s: [[R`u=\tan x\Rightarrow u'=\sec^{2}x`, "مشتقة الأس"],
-      [R`y'=e^{\tan x}\sec^{2}x`, "قاعدة e^u: الدالة نفسها × مشتقة الأس"]],
+  s: [
+    [R`u=\tan x\Rightarrow u'=\sec^{2}x`, "الأس u ومشتقتها"],
+    [R`\frac{d}{dx}e^{u}=e^{u}\cdot u'`, "الأسية نفسها × مشتقة الأس"],
+    [R`y'=e^{\tan x}\sec^{2}x`, "نعوّض"],
+  ],
   a: R`y'=e^{\tan x}\sec^{2}x` });
 
-/* أوراق 3993 + 3994 + 4025 — أسس ولوغاريتمات واشتقاق ضمني (تكملة) */
 q({ t: "dr3", src: "3993 · 9", q: R`أوجد \(y'\): \[y=8^{\sec(x)}\]`,
-  s: [[R`u=\sec x\Rightarrow u'=\sec x\tan x`, "مشتقة الأس"],
-      [R`y'=8^{\sec x}\ln 8\cdot\sec x\tan x`, "قاعدة a^u"]],
+  s: [
+    [R`u=\sec x\Rightarrow u'=\sec x\tan x`, "الأس u ومشتقتها"],
+    [R`\frac{d}{dx}a^{u}=a^{u}\ln a\cdot u'`, "قاعدة a^u"],
+    [R`y'=8^{\sec x}\ln 8\,\sec x\tan x`, "نعوّض"],
+  ],
   a: R`y'=8^{\sec x}\ln 8\sec x\tan x` });
 
 q({ t: "dr3", src: "3993 · 10", q: R`أوجد \(y'\): \[y=9^{(x^{2}-x^{3}+3x)}\]`,
-  s: [[R`u=x^{2}-x^{3}+3x\Rightarrow u'=2x-3x^{2}+3`, "مشتقة الأس"],
-      [R`y'=9^{(x^{2}-x^{3}+3x)}\ln 9\,(2x-3x^{2}+3)`, "قاعدة a^u"]],
+  s: [
+    [R`u=x^{2}-x^{3}+3x\Rightarrow u'=2x-3x^{2}+3`, "الأس u، ونشتقه حد حد"],
+    [R`\frac{d}{dx}a^{u}=a^{u}\ln a\cdot u'`, "قاعدة a^u: الأسية نفسها × ln الأساس × مشتقة الأس"],
+    [R`y'=9^{(x^{2}-x^{3}+3x)}\ln 9\,(2x-3x^{2}+3)`, "نعوّض"],
+  ],
   a: R`y'=9^{(x^{2}-x^{3}+3x)}\ln 9\,(2x-3x^{2}+3)` });
 
 q({ t: "dr3", src: "3993 · 11", q: R`أوجد \(y'\): \[y=\frac{(7x+2)^{2}\sqrt[4]{(3x+2)^{3}}}{\sqrt[7]{(x+5)^{5}}}\]`,
@@ -1132,8 +1150,12 @@ q({ t: "in1", src: "3998 · 1", q: R`احسب: \[\int (4-2x+x^{3})\,dx\]`,
   a: R`4x-x^{2}+\frac{x^{4}}{4}+C` });
 
 q({ t: "in1", src: "3998 · 2", q: R`احسب: \[\int (5+6x+2x^{4})\,dx\]`,
-  s: [[R`\int 5\,dx=5x,\qquad \int 6x\,dx=3x^{2},\qquad \int 2x^{4}dx=2\cdot\frac{x^{5}}{5}`, "كل حد لوحده بنفس القاعدة"],
-      [R`=5x+3x^{2}+\frac{2x^{5}}{5}+C`, "نجمع ونضيف C"]],
+  s: [
+    [R`\int 5\,dx=5x`, "تكامل الثابت = الثابت × x"],
+    [R`\int 6x\,dx=6\cdot\frac{x^{2}}{2}=3x^{2}`, "قاعدة القوة: الأس يزيد واحد ونقسم عليه"],
+    [R`\int 2x^{4}dx=2\cdot\frac{x^{5}}{5}`, "نفس القاعدة على الحد التالت"],
+    [R`=5x+3x^{2}+\frac{2x^{5}}{5}+C`, "نجمع ونضيف C"],
+  ],
   a: R`5x+3x^{2}+\frac{2x^{5}}{5}+C` });
 
 q({ t: "in1", src: "3998 · 3", q: R`احسب: \[\int \left(x^{4}+3\sqrt[3]{x}+2x^{3}\right)dx\]`,
@@ -1171,8 +1193,11 @@ q({ t: "in1", src: "3998 · 8", q: R`احسب: \[\frac{1}{2}\int \frac{2x}{x^{2}
 
 /* ورقة 4000 — Report 8: دوال بارامترية */
 q({ t: "dr6", src: "4000 · 1", q: R`أوجد \(y'\): \[y=t^{3}+7t-9,\qquad x=t^{2}-4t+2\]`,
-  s: [[R`\frac{dy}{dt}=3t^{2}+7,\qquad \frac{dx}{dt}=2t-4`, "نشتق الاتنين بالنسبة لـ t"],
-      [R`\frac{dy}{dx}=\frac{3t^{2}+7}{2t-4}`, "dy/dx = (dy/dt)/(dx/dt)"]],
+  s: [
+    [R`\frac{dy}{dt}=3t^{2}+7`, "نشتق y بالنسبة لـ t"],
+    [R`\frac{dx}{dt}=2t-4`, "نشتق x بالنسبة لـ t"],
+    [R`\frac{dy}{dx}=\frac{3t^{2}+7}{2t-4}`, "dy/dx = (dy/dt) ÷ (dx/dt)"],
+  ],
   a: R`\frac{dy}{dx}=\frac{3t^{2}+7}{2t-4}` });
 
 q({ t: "dr6", src: "4000 · 2", q: R`أوجد \(y'\): \[y=\sin(2u-8),\qquad x=\tan(5u^{2}-7)\]`,
@@ -1183,13 +1208,19 @@ q({ t: "dr6", src: "4000 · 2", q: R`أوجد \(y'\): \[y=\sin(2u-8),\qquad x=\t
   a: R`\frac{dy}{dx}=\frac{\cos(2u-8)}{5u\sec^{2}(5u^{2}-7)}` });
 
 q({ t: "dr6", src: "4000 · 3", q: R`أوجد \(y'\): \[y=3t^{3}+4t-2,\qquad x=t^{2}+8t+3\]`,
-  s: [[R`\frac{dy}{dt}=9t^{2}+4,\qquad \frac{dx}{dt}=2t+8`, "نشتق الاتنين"],
-      [R`\frac{dy}{dx}=\frac{9t^{2}+4}{2t+8}`, "نقسم"]],
+  s: [
+    [R`\frac{dy}{dt}=9t^{2}+4`, "نشتق y بالنسبة لـ t"],
+    [R`\frac{dx}{dt}=2t+8`, "نشتق x بالنسبة لـ t"],
+    [R`\frac{dy}{dx}=\frac{9t^{2}+4}{2t+8}`, "dy/dx = (dy/dt) ÷ (dx/dt)"],
+  ],
   a: R`\frac{dy}{dx}=\frac{9t^{2}+4}{2t+8}` });
 
 q({ t: "dr6", src: "4000 · 4", q: R`أوجد \(y'\): \[y=e^{t}+2,\qquad x=t^{3}+7\]`,
-  s: [[R`\frac{dy}{dt}=e^{t},\qquad \frac{dx}{dt}=3t^{2}`, "مشتقة e^t هي e^t، ومشتقة t³ = 3t²"],
-      [R`\frac{dy}{dx}=\frac{e^{t}}{3t^{2}}`, "نقسم"]],
+  s: [
+    [R`\frac{dy}{dt}=e^{t}`, "مشتقة e^t هي e^t"],
+    [R`\frac{dx}{dt}=3t^{2}`, "مشتقة t³ = 3t²"],
+    [R`\frac{dy}{dx}=\frac{e^{t}}{3t^{2}}`, "dy/dx = (dy/dt) ÷ (dx/dt)"],
+  ],
   a: R`\frac{dy}{dx}=\frac{e^{t}}{3t^{2}}` });
 
 q({ t: "dr6", src: "4000 · 5", q: R`أوجد \(y'\): \[y=\ln(w+7),\qquad x=w^{3}+7w\]`,
@@ -1199,8 +1230,11 @@ q({ t: "dr6", src: "4000 · 5", q: R`أوجد \(y'\): \[y=\ln(w+7),\qquad x=w^{3
   a: R`\frac{dy}{dx}=\frac{1}{(w+7)(3w^{2}+7)}` });
 
 q({ t: "dr6", src: "4000 · 6", q: R`أوجد \(y'\): \[x=4t,\qquad y=4\cos(3t+2)\]`,
-  s: [[R`\frac{dx}{dt}=4,\qquad \frac{dy}{dt}=-12\sin(3t+2)`, "مشتقة x = 4، ومشتقة cos مع سلسلة"],
-      [R`\frac{dy}{dx}=\frac{-12\sin(3t+2)}{4}=-3\sin(3t+2)`, "نقسم ونختصر"]],
+  s: [
+    [R`\frac{dy}{dt}=-12\sin(3t+2)`, "مشتقة 4cos(3t+2) بسلسلة"],
+    [R`\frac{dx}{dt}=4`, "مشتقة 4t = 4"],
+    [R`\frac{dy}{dx}=\frac{-12\sin(3t+2)}{4}=-3\sin(3t+2)`, "نقسم ونختصر 4"],
+  ],
   a: R`\frac{dy}{dx}=-3\sin(3t+2)` });
 
 q({ t: "dr6", src: "4000 · 7", q: R`أوجد \(y'\): \[x=3g^{2},\qquad y=2\sin(5g+4)\]`,
@@ -1255,22 +1289,25 @@ q({ t: "dr6", src: "4001 · 5", q: R`أوجد المشتقات الجزئية ا
   a: R`\frac{\partial z}{\partial x}=2xy^{6}e^{x^{2}y^{6}},\quad \frac{\partial z}{\partial y}=6x^{2}y^{5}e^{x^{2}y^{6}},\quad \frac{\partial^{2}z}{\partial x^{2}}=2y^{6}e^{x^{2}y^{6}}(1+2x^{2}y^{6}),\quad \frac{\partial^{2}z}{\partial y^{2}}=6x^{2}y^{4}e^{x^{2}y^{6}}(5+6x^{2}y^{5}),\quad \frac{\partial^{2}z}{\partial x\partial y}=12xy^{5}e^{x^{2}y^{6}}(1+x^{2}y^{6})` });
 
 q({ t: "dr6", src: "4001 · 6", q: R`أوجد المشتقات الجزئية الستة: \[z=\cos\left(\ln(x^{3})+e^{y^{3}}\right)\]`,
-  s: [[R`u=\ln(x^{3})+e^{y^{3}}\Rightarrow u_{x}=\frac{3}{x},\quad u_{y}=3y^{2}e^{y^{3}}`, "نسمي اللي جوه u ونشتقه في الاتجاهين"],
-      [R`\frac{\partial z}{\partial x}=-\frac{3\sin u}{x},\qquad \frac{\partial z}{\partial y}=-3y^{2}e^{y^{3}}\sin u`, "مشتقة cos u = −sin u × u'"],
-      [R`\frac{\partial^{2}z}{\partial x^{2}}=\frac{3\sin u-9\cos u}{x^{2}}`, "نشتق −3sin u/x بقاعدة القسمة"],
-      [R`\frac{\partial^{2}z}{\partial y^{2}}=-3e^{y^{3}}\left[(2y+3y^{4})\sin u+3y^{4}e^{y^{3}}\cos u\right]`, "قاعدة الضرب على الحد التاني"],
-      [R`\frac{\partial^{2}z}{\partial x\,\partial y}=-\frac{9y^{2}e^{y^{3}}\cos u}{x}`, "نشتق ∂z/∂x بالنسبة لـ y"]],
-  a: R`\frac{\partial z}{\partial x}=-\frac{3\sin u}{x},\quad \frac{\partial z}{\partial y}=-3y^{2}e^{y^{3}}\sin u,\quad \frac{\partial^{2}z}{\partial x^{2}}=\frac{3\sin u-9\cos u}{x^{2}},\quad \frac{\partial^{2}z}{\partial x\partial y}=-\frac{9y^{2}e^{y^{3}}\cos u}{x}` });
+  s: [
+    [R`u=\ln(x^{3})+e^{y^{3}}\Rightarrow u_{x}=\frac{3}{x},\quad u_{y}=3y^{2}e^{y^{3}}`, "نسمي اللي جوه u ونشتقه في الاتجاهين"],
+    [R`\frac{\partial z}{\partial x}=-\frac{3\sin u}{x},\qquad \frac{\partial z}{\partial y}=-3y^{2}e^{y^{3}}\sin u`, "مشتقة cos u = −sin u × u'"],
+    [R`\frac{\partial^{2}z}{\partial x^{2}}=\frac{3\sin u-9\cos u}{x^{2}}`, "نشتق −3sin u/x بقاعدة القسمة"],
+    [R`\frac{\partial^{2}z}{\partial y^{2}}=-3e^{y^{3}}\left[(2y+3y^{4})\sin u+3y^{4}e^{y^{3}}\cos u\right]`, "قاعدة الضرب على الحد التاني"],
+    [R`\frac{\partial^{2}z}{\partial x\,\partial y}=-\frac{9y^{2}e^{y^{3}}\cos u}{x}`, "نشتق ∂z/∂x بالنسبة لـ y"],
+  ],
+  a: R`\frac{\partial z}{\partial x}=-\frac{3\sin u}{x},\quad \frac{\partial z}{\partial y}=-3y^{2}e^{y^{3}}\sin u,\quad \frac{\partial^{2}z}{\partial x^{2}}=\frac{3\sin u-9\cos u}{x^{2}},\quad \frac{\partial^{2}z}{\partial y^{2}}=-3e^{y^{3}}\left[(2y+3y^{4})\sin u+3y^{4}e^{y^{3}}\cos u\right],\quad \frac{\partial^{2}z}{\partial x\partial y}=-\frac{9y^{2}e^{y^{3}}\cos u}{x}` });
 
 q({ t: "dr6", src: "4001 · 7", q: R`أوجد المشتقات الجزئية الستة: \[z=\tan\left(\ln(x^{2})+e^{y}\right)\]`,
-  s: [[R`v=\ln(x^{2})+e^{y}\Rightarrow v_{x}=\frac{2}{x},\quad v_{y}=e^{y}`, "نسمي اللي جوه v"],
-      [R`\frac{\partial z}{\partial x}=\frac{2\sec^{2}v}{x},\qquad \frac{\partial z}{\partial y}=e^{y}\sec^{2}v`, "مشتقة tan v = sec²v × v'"],
-      [R`\frac{\partial^{2}z}{\partial x^{2}}=\frac{2\sec^{2}v\left(4\tan v-1\right)}{x^{2}}`, "نشتق 2sec²v/x بقاعدة القسمة"],
-      [R`\frac{\partial^{2}z}{\partial y^{2}}=e^{y}\sec^{2}v\left(2e^{y}\tan v+1\right)`, "قاعدة الضرب بالنسبة لـ y"],
-      [R`\frac{\partial^{2}z}{\partial x\,\partial y}=\frac{4e^{y}\sec^{2}v\tan v}{x}`, "نشتق ∂z/∂x بالنسبة لـ y"]],
-  a: R`\frac{\partial z}{\partial x}=\frac{2\sec^{2}v}{x},\quad \frac{\partial z}{\partial y}=e^{y}\sec^{2}v,\quad \frac{\partial^{2}z}{\partial x^{2}}=\frac{2\sec^{2}v(4\tan v-1)}{x^{2}},\quad \frac{\partial^{2}z}{\partial x\partial y}=\frac{4e^{y}\sec^{2}v\tan v}{x}` });
+  s: [
+    [R`v=\ln(x^{2})+e^{y}\Rightarrow v_{x}=\frac{2}{x},\quad v_{y}=e^{y}`, "نسمي اللي جوه v"],
+    [R`\frac{\partial z}{\partial x}=\frac{2\sec^{2}v}{x},\qquad \frac{\partial z}{\partial y}=e^{y}\sec^{2}v`, "مشتقة tan v = sec²v × v'"],
+    [R`\frac{\partial^{2}z}{\partial x^{2}}=\frac{2\sec^{2}v\left(4\tan v-1\right)}{x^{2}}`, "نشتق 2sec²v/x بقاعدة القسمة"],
+    [R`\frac{\partial^{2}z}{\partial y^{2}}=e^{y}\sec^{2}v\left(2e^{y}\tan v+1\right)`, "قاعدة الضرب بالنسبة لـ y"],
+    [R`\frac{\partial^{2}z}{\partial x\,\partial y}=\frac{4e^{y}\sec^{2}v\tan v}{x}`, "نشتق ∂z/∂x بالنسبة لـ y"],
+  ],
+  a: R`\frac{\partial z}{\partial x}=\frac{2\sec^{2}v}{x},\quad \frac{\partial z}{\partial y}=e^{y}\sec^{2}v,\quad \frac{\partial^{2}z}{\partial x^{2}}=\frac{2\sec^{2}v(4\tan v-1)}{x^{2}},\quad \frac{\partial^{2}z}{\partial y^{2}}=e^{y}\sec^{2}v\left(2e^{y}\tan v+1\right),\quad \frac{\partial^{2}z}{\partial x\partial y}=\frac{4e^{y}\sec^{2}v\tan v}{x}` });
 
-/* ورقة 4002 — تكامل: تبسيط قبل التكامل + ضرب/قسمة على ثابت */
 q({ t: "in1", src: "4002 · 1", q: R`\text{احسب: }\int\left(4x-5x^{3}+6x^{3/2}\right)dx`,
   s: [[R`\int 4x\,dx=2x^{2}`, "نرفع الأس واحد ونقسم عليه"],
       [R`\int 5x^{3}dx=\frac{5x^{4}}{4}`, "نفس القاعدة"],
@@ -1285,23 +1322,31 @@ q({ t: "in1", src: "4002 · 2", q: R`\text{احسب: }\int\left(x+4x^{4}+2x^{-7/
   a: R`\frac{x^{2}}{2}+\frac{4x^{5}}{5}-\frac{4}{5x^{5/2}}+C` });
 
 q({ t: "in1", src: "4002 · 3", q: R`\text{احسب: }\int\left(2x^{4}+4\sqrt{x}+6x^{3}\right)dx`,
-  s: [[R`x^{1/2}=x^{1/2}`, "الجذر يتحول لأس كسري زي ما الشيت بيقول"],
-      [R`\int 2x^{4}dx=\frac{2x^{5}}{5},\qquad \int 6x^{3}dx=\frac{6x^{4}}{4}=\frac{3x^{4}}{2}`, "القاعدة"],
-      [R`\int 4x^{1/2}dx=\frac{4x^{3/2}}{3/2}=\frac{8x^{3/2}}{3}`, "نقسم على 3/2 يعني نضرب في 2/3"],
-      [R`=\frac{2x^{5}}{5}+\frac{8x^{3/2}}{3}+\frac{3x^{4}}{2}+C`, "نجمع"]],
+  s: [
+    [R`\sqrt{x}=x^{\frac{1}{2}}`, "الجذر يتحول لأس كسري الأول (زي ما الشيت بيقول)"],
+    [R`\int 2x^{4}dx=\frac{2x^{5}}{5},\qquad \int 6x^{3}dx=\frac{6x^{4}}{4}=\frac{3x^{4}}{2}`, "قاعدة القوة على الحدين"],
+    [R`\int 4x^{1/2}dx=\frac{4x^{3/2}}{3/2}=\frac{8x^{3/2}}{3}`, "نقسم على 3/2 يعني نضرب في 2/3"],
+    [R`=\frac{2x^{5}}{5}+\frac{8x^{3/2}}{3}+\frac{3x^{4}}{2}+C`, "نجمع"],
+  ],
   a: R`\frac{2x^{5}}{5}+\frac{8x^{3/2}}{3}+\frac{3x^{4}}{2}+C` });
 
 q({ t: "in1", src: "4002 · 4", q: R`\text{احسب: }\int\left(x^{2.5}+2\sqrt{x^{3}}+5x^{2}\right)dx`,
-  s: [[R`x^{2.5}=x^{5/2},\qquad x^{3/2}=x^{3/2}`, "نحوّل العشري والجذر لأسس كسرية"],
-      [R`\int x^{5/2}dx=\frac{x^{7/2}}{7/2}=\frac{2x^{7/2}}{7}`, "القاعدة"],
-      [R`\int 2x^{3/2}dx=\frac{2x^{5/2}}{5/2}=\frac{4x^{5/2}}{5}`, "القاعدة"],
-      [R`\int 5x^{2}dx=\frac{5x^{3}}{3}`, "القاعدة"],
-      [R`=\frac{2x^{7/2}}{7}+\frac{4x^{5/2}}{5}+\frac{5x^{3}}{3}+C`, "نجمع"]],
+  s: [
+    [R`x^{2.5}=x^{5/2},\qquad 2\sqrt{x^{3}}=2x^{3/2}`, "نحوّل العشري والجذر لأسس كسرية"],
+    [R`\int x^{5/2}dx=\frac{x^{7/2}}{7/2}=\frac{2x^{7/2}}{7}`, "القاعدة"],
+    [R`\int 2x^{3/2}dx=\frac{2x^{5/2}}{5/2}=\frac{4x^{5/2}}{5}`, "القاعدة"],
+    [R`\int 5x^{2}dx=\frac{5x^{3}}{3}`, "القاعدة"],
+    [R`=\frac{2x^{7/2}}{7}+\frac{4x^{5/2}}{5}+\frac{5x^{3}}{3}+C`, "نجمع"],
+  ],
   a: R`\frac{2x^{7/2}}{7}+\frac{4x^{5/2}}{5}+\frac{5x^{3}}{3}+C` });
 
 q({ t: "in1", src: "4002 · 5", q: R`\text{احسب: }\int\left(x^{2}-1\right)^{3}dx`,
-  s: [[R`\left(x^{2}-1\right)^{3}=x^{6}-3x^{4}+3x^{2}-1`, "نفك القوس الأول (مفكوك (a−b)³) وبعدين نكامل حد حد"],
-      [R`=\frac{x^{7}}{7}-\frac{3x^{5}}{5}+x^{3}-x+C`, "نكامل كل حد لوحده"]],
+  s: [
+    [R`(x^{2}-1)^{3}=x^{6}-3x^{4}+3x^{2}-1`, "نفك القوس الأول بمثلث (a−b)³ من الشيت، مفيش قاعدة للقوس أسه 3 في التكامل"],
+    [R`\int x^{6}dx=\frac{x^{7}}{7},\quad \int -3x^{4}dx=-\frac{3x^{5}}{5}`, "نكامل الحدين الأولين بقاعدة القوة"],
+    [R`\int 3x^{2}dx=x^{3},\quad \int -1\,dx=-x`, "وباقي الحدين برضه بقاعدة القوة"],
+    [R`=\frac{x^{7}}{7}-\frac{3x^{5}}{5}+x^{3}-x+C`, "نجمع ونضيف C"],
+  ],
   a: R`\frac{x^{7}}{7}-\frac{3x^{5}}{5}+x^{3}-x+C` });
 
 q({ t: "in1", src: "4002 · 6", q: R`\text{احسب: }\int\frac{6x}{3x^{2}-5}dx`,
@@ -1406,13 +1451,20 @@ q({ t: "in1", src: "4005 · 2", q: R`\text{احسب: }\frac{1}{6}\int\frac{6x}{\
   a: R`\frac{1}{3}\left(2+3x^{2}\right)^{1/2}+C` });
 
 q({ t: "in1", src: "4005 · 3", q: R`\text{احسب: }\frac{1}{8}\int\frac{6x}{2+3x^{2}}dx`,
-  s: [[R`u=2+3x^{2}\Rightarrow u'=6x`, "المقام مشتقته في البسط"],
-      [R`=\frac{1}{8}\ln\left|2+3x^{2}\right|+C`, "قاعدة ∫f′/f = ln|f|"]],
+  s: [
+    [R`u=2+3x^{2}\Rightarrow du=6x\,dx`, "المقام u، ومشتقته هي البسط بالظبط"],
+    [R`\frac{1}{8}\int\frac{6x}{2+3x^{2}}dx=\frac{1}{8}\int\frac{du}{u}`, "بالتعويض: البسط كله بقى du"],
+    [R`=\frac{1}{8}\ln\left|2+3x^{2}\right|+C`, "قاعدة ∫du/u = ln|u|، وبعدها نرجّع u"],
+  ],
   a: R`\frac{1}{8}\ln\left(2+3x^{2}\right)+C` });
 
 q({ t: "in1", src: "4005 · 4", q: R`\text{احسب: }\int\frac{e^{x}}{\sqrt{e^{x}+1}}dx`,
-  s: [[R`u=e^{x}+1\Rightarrow u'=e^{x}`, "اللي تحت الجذر مشتقته في البسط"],
-      [R`=2\left(e^{x}+1\right)^{1/2}+C`, "تكامل u′/u^(1/2) = 2u^(1/2)"]],
+  s: [
+    [R`u=e^{x}+1\Rightarrow du=e^{x}dx`, "اللي تحت الجذر u، ومشتقته e^x موجودة فوق"],
+    [R`\int\frac{e^{x}}{\sqrt{e^{x}+1}}dx=\int u^{-\frac{1}{2}}du`, "الجذر في المقام = أس −1/2"],
+    [R`=\frac{u^{\frac{1}{2}}}{\frac{1}{2}}=2\sqrt{u}+C`, "قاعدة القوة: نزيد الأس واحد ونقسم عليه"],
+    [R`=2\sqrt{e^{x}+1}+C`, "نرجّع u"],
+  ],
   a: R`2\left(e^{x}+1\right)^{1/2}+C` });
 
 q({ t: "in1", src: "4005 · 5", q: R`\text{احسب: }\int x\,e^{x^{2}+3}dx`,
@@ -1421,11 +1473,14 @@ q({ t: "in1", src: "4005 · 5", q: R`\text{احسب: }\int x\,e^{x^{2}+3}dx`,
       [R`=\frac{1}{2}e^{x^{2}+3}+C`, "تكامل e^u × u′ = e^u"]],
   a: R`\frac{1}{2}e^{x^{2}+3}+C` });
 
-q({ t: "in1", src: "4005 · 6", q: R`\text{احسب: }\int\sec^{2}(x)\,e^{\tan(x+3)}dx`,
-  s: [[R`u=\tan(x+3)\Rightarrow u'=\sec^{2}(x+3)`, "الأس مشتقته sec²"]],
+q({ t: "in1", src: "4005 · 6", q: R`\text{احسب: }\int\sec^{2}(x+3)\,e^{\tan(x+3)}dx`,
+  s: [
+    [R`u=\tan(x+3)\Rightarrow du=\sec^{2}(x+3)\,dx`, "نختار u = الأس نفسه، لأن مشتقته sec²(x+3) موجودة في التكامل"],
+    [R`\int\sec^{2}(x+3)e^{\tan(x+3)}dx=\int e^{u}du`, "بالتعويض: التكامل بقى e^u في du"],
+    [R`\int e^{u}du=e^{u}+C`, "تكامل الأسية هو الأسية نفسها"],
+    [R`=e^{\tan(x+3)}+C`, "نرجّع u لأصلها"],
+  ],
   a: R`e^{\tan(x+3)}+C` });
-
-
 
 q({ t: "in1", src: "4005 · 8", q: R`\text{احسب: }\int x\,e^{\ln(x^{2})}dx`,
   s: [[R`e^{\ln(x^{2})}=x^{2}`, "الأس واللوغاريتم بيلغوا بعض — e^ln y = y"],
@@ -1470,9 +1525,13 @@ q({ t: "mcqd", src: "امتحان ٢٨", q: R`إذا كانت \(y=2\left(e^{x}-e
   a: R`2\left(e^{x}+e^{-x}\right)` });
 
 q({ t: "mcqd", src: "امتحان ٢٩", q: R`إذا كانت \(y=e^{\ln x}\)، ما هي مشتقة \(y\)؟`,
-  o: [R`xe^{\ln x}`, R`x^{-1}e^{\ln x}`, R`2xe^{\ln x}`, R`\text{لا شيء مما سبق}`], ai: 3,
-  s: [[R`e^{\ln x}=x`, "الأس واللوغاريتم بيلغوا بعض، فالدالة هي x نفسها"],
-      [R`y=x\Rightarrow y'=1`, "مشتقة x = 1، و1 مش موجودة في الاختيارات"]],
+  o: [R`xe^{\ln x}`, R`x^{-1}e^{\ln x}`, R`2xe^{\ln x}`, R`\text{لا شيء مما سبق}`], ai: 1,
+  s: [
+    [R`y=e^{\ln x}=x`, "الأسية واللوغاريتم بيلغوا بعض، فالدالة هي x نفسها"],
+    [R`y'=e^{\ln x}\cdot\frac{1}{x}=x^{-1}e^{\ln x}`, "لو اشتققنا على طول بسلسلة: الأسية نفسها × مشتقة ln x = 1/x"],
+    [R`x^{-1}e^{\ln x}=\frac{e^{\ln x}}{x}=\frac{x}{x}=1`, "نفس الناتج: e^{ln x} = x، فالقسمة على x بتدّي 1"],
+    [R`y'=1`, "الإجابة 1، ومكتوبة في الاختيارات على صورة x^{-1}e^{\\ln x} (اختيار ب)"],
+  ],
   a: R`1` });
 
 q({ t: "mcqd", src: "امتحان ٣٠", q: R`إذا كانت \(y=7^{(x^{2}-1)}\)، ما هي مشتقتها؟`,
@@ -1518,10 +1577,13 @@ q({ t: "mcqd", src: "امتحان ٣٨", q: R`المشتقة الثانية لل
 
 q({ t: "mcqi", src: "امتحان ٤٠", q: R`\text{أوجد: }\int\sqrt{4-2t}\,dt`,
   o: [R`\frac{3}{2}\left(4-2t\right)^{3/2}+c`, R`\frac{3}{2}\left(4-2t\right)^{3}+c`, R`\frac{2}{3}\left(4-2t\right)^{3/2}+c`, R`\text{لا شيء مما سبق}`], ai: 3,
-  s: [[R`u=4-2t\Rightarrow u'=-2`, "اللي تحت الجذر مشتقته −2"],
-      [R`\intu^{1/2}\,dt=-\frac{1}{2}\int u^{1/2}u'\,dt`, "نضرب ونقسم على −2"],
-      [R`=-\frac{1}{2}\cdot\frac{2}{3}u^{3/2}=-\frac{1}{3}\left(4-2t\right)^{3/2}+C`, "تكامل u^{1/2} = (2/3)u^{3/2}"],
-      [R`\text{مفيش اختيار فيه }-\frac{1}{3}`, "فالإجابة الصحيحة: لا شيء مما سبق"]],
+  s: [
+    [R`u=4-2t\Rightarrow du=-2\,dt\Rightarrow dt=-\frac{du}{2}`, "اللي تحت الجذر u، ومشتقتها −2"],
+    [R`\int\sqrt{4-2t}\,dt=\int u^{1/2}\left(-\frac{du}{2}\right)=-\frac{1}{2}\int u^{1/2}du`, "نعوّض: dt بقت −du/2، فالـ −1/2 تطلع بره التكامل"],
+    [R`=-\frac{1}{2}\cdot\frac{2}{3}u^{3/2}=-\frac{1}{3}u^{3/2}+C`, "قاعدة القوة: u^(1/2) بتكامل لـ (2/3)u^(3/2)"],
+    [R`=-\frac{1}{3}\left(4-2t\right)^{3/2}+C`, "نرجّع u"],
+    [R`\text{مفيش اختيار فيه }-\frac{1}{3}`, "فالإجابة الصحيحة: لا شيء مما سبق"],
+  ],
   a: R`-\frac{1}{3}\left(4-2t\right)^{3/2}+C` });
 
 q({ t: "mcqi", src: "امتحان ٤١", q: R`\text{أوجد: }\int\left(2-3x\right)^{5}dx`,
@@ -1541,8 +1603,11 @@ q({ t: "mcqi", src: "امتحان ٤٣", q: R`\text{أوجد: }\int\dfrac{dx}{\s
 
 q({ t: "mcqi", src: "امتحان ٤٥", q: R`\text{أوجد: }\int\cos(3x)\,dx`,
   o: [R`3\sin 3x+c`, R`\frac{1}{3}\sin 3x+c`, R`-\frac{1}{3}\sin 3x+c`, R`\text{لا شيء مما سبق}`], ai: 1,
-  s: [[R`\int\cos(ax)dx=\frac{\sin(ax)}{a}+C`, "قاعدة تكامل cos"],
-      [R`=\frac{\sin 3x}{3}+C`, "بالقسمة على 3"]],
+  s: [
+    [R`\int\cos u\,du=\sin u+C`, "تكامل cos هو sin"],
+    [R`u=3x\Rightarrow du=3\,dx\Rightarrow dx=\frac{du}{3}`, "نقسم على مشتقة الأس"],
+    [R`\int\cos 3x\,dx=\frac{\sin 3x}{3}+C`, "نعوّض ونكامل"],
+  ],
   a: R`\frac{1}{3}\sin 3x+C` });
 
 q({ t: "mcqi", src: "امتحان ٤٧", q: R`\text{أوجد: }\int x\,e^{x^{2}}dx`,
@@ -1554,17 +1619,22 @@ q({ t: "mcqi", src: "امتحان ٤٧", q: R`\text{أوجد: }\int x\,e^{x^{2}}
 
 q({ t: "mcqi", src: "امتحان ٤٨", q: R`\text{أوجد: }\int\tan x\,dx`,
   o: [R`-\ln\left|\sec x\right|+c`, R`\sec^{2}x+c`, R`-\ln\left|\cos x\right|+c`, R`\text{لا شيء مما سبق}`], ai: 2,
-  s: [[R`\tan x=\frac{\sin x}{\cos x}`, "نكتب tan بالـ sin والـ cos"],
-      [R`\int\frac{\sin x}{\cos x}dx=-\ln\left|\cos x\right|+C`, "البسط مشتقة المقام بالإشارة السالبة، فنستخدم ∫f′/f"]],
+  s: [
+    [R`\tan x=\frac{\sin x}{\cos x}`, "نكتب tan بالـ sin والـ cos"],
+    [R`\int\frac{\sin x}{\cos x}dx`, "البسط مشتقة المقام بالإشارة السالبة، فنستخدم قاعدة ∫f′/f"],
+    [R`=-\ln\left|\cos x\right|+C`, "الإشارة السالبة جاية من مشتقة cos"],
+  ],
   a: R`-\ln\left|\cos x\right|+C` });
 
 q({ t: "mcqi", src: "امتحان ٤٩", q: R`\text{أوجد: }\int 2x\,dx`,
   o: [R`2x\ln 2+c`, R`x^{2}+c`, R`\frac{2x}{\ln 2}+c`, R`\text{لا شيء مما سبق}`], ai: 1,
-  s: [[R`\int 2x\,dx=2\cdot\frac{x^{2}}{2}+C`, "قاعدة القوة: الأس يزيد واحد ونقسم عليه"],
-      [R`=x^{2}+C`, "الـ 2 تتشال"]],
+  s: [
+    [R`\int x^{n}dx=\frac{x^{n+1}}{n+1}+C`, "قاعدة القوة في التكامل: الأس يزيد واحد ونقسم على الأس الجديد"],
+    [R`\int 2x\,dx=2\cdot\frac{x^{2}}{2}+C`, "نعوّض في القاعدة (n = 1)"],
+    [R`=x^{2}+C`, "الـ 2 بتتقاصّ"],
+  ],
   a: R`x^{2}+C` });
 
-/* ورقة 4007 — تكامل محدود ومساحات (15–19) */
 q({ t: "in2", src: "4007 · 15", q: R`\text{احسب: }\int_{0}^{2}\left(x^{2}+2\right)dx`,
   s: [[R`\int\left(x^{2}+2\right)dx=\frac{x^{3}}{3}+2x`, "نكامل الأول (من غير حدود)"],
       [R`=\left[\frac{x^{3}}{3}+2x\right]_{0}^{2}`, "نحط الحدود"],
@@ -1631,8 +1701,11 @@ q({ t: "in1", src: "4009 · 2", q: R`\text{احسب: }\frac{1}{21}\int\frac{21x^
   a: R`\frac{2}{21}\left(4+7x^{3}\right)^{1/2}+C` });
 
 q({ t: "in1", src: "4009 · 3", q: R`\text{احسب: }\frac{1}{18}\int\frac{18x}{8+9x^{2}}dx`,
-  s: [[R`u=8+9x^{2}\Rightarrow u'=18x`, "المقام مشتقته 18x — البسط نفسه"],
-      [R`=\frac{1}{18}\ln\left|8+9x^{2}\right|+C`, "قاعدة ∫f′/f = ln|f|"]],
+  s: [
+    [R`u=8+9x^{2}\Rightarrow du=18x\,dx`, "المقام u، ومشتقته هي البسط"],
+    [R`\frac{1}{18}\int\frac{18x}{8+9x^{2}}dx=\frac{1}{18}\int\frac{du}{u}`, "بالتعويض"],
+    [R`=\frac{1}{18}\ln\left|8+9x^{2}\right|+C`, "∫du/u = ln|u| ثم نرجّع u"],
+  ],
   a: R`\frac{1}{18}\ln\left(8+9x^{2}\right)+C` });
 
 q({ t: "in1", src: "4009 · 4", q: R`\text{احسب: }\int\frac{e^{x}}{\sqrt{1-e^{x}}}dx`,
@@ -1654,8 +1727,11 @@ q({ t: "in1", src: "4009 · 6", q: R`\text{احسب: }\int\sec^{2}(3x)\,e^{\tan(
   a: R`\frac{1}{3}e^{\tan(3x)}+C` });
 
 q({ t: "in1", src: "4009 · 7", q: R`\text{احسب: }\int 9^{4x+2}dx`,
-  s: [[R`u=4x+2\Rightarrow u'=4`, "الأس الخطي مشتقته 4"],
-      [R`=\frac{9^{4x+2}}{4\ln 9}+C`, "تكامل a^u × u′ = a^u/(u′·ln a)"]],
+  s: [
+    [R`\int a^{u}du=\frac{a^{u}}{\ln a}+C`, "تكامل الأسية: الأسية نفسها مقسومة على ln الأساس"],
+    [R`u=4x+2\Rightarrow du=4\,dx\Rightarrow dx=\frac{du}{4}`, "نقسم على مشتقة الأس"],
+    [R`\int 9^{4x+2}dx=\frac{1}{4}\cdot\frac{9^{4x+2}}{\ln 9}+C`, "نعوّض ونكامل"],
+  ],
   a: R`\frac{9^{4x+2}}{4\ln 9}+C` });
 
 q({ t: "in1", src: "4009 · 8", q: R`\text{احسب: }3\int x^{2}e^{\ln(x^{3})}dx`,
@@ -1668,13 +1744,19 @@ q({ t: "in1", src: "4009 · 8", q: R`\text{احسب: }3\int x^{2}e^{\ln(x^{3})}d
 
 
 q({ t: "in3", src: "4013 · 24", q: R`\text{احسب: }\int\frac{x+1}{x+2}dx`,
-  s: [[R`\frac{x+1}{x+2}=1-\frac{1}{x+2}`, "نقسم: البسط أقل بدرجة، فالقسمة تعطي 1 والباقي −1"],
-      [R`=x-\ln\left|x+2\right|+C`, "نكامل حد حد"]],
+  s: [
+    [R`\frac{x+1}{x+2}=\frac{(x+2)-1}{x+2}=1-\frac{1}{x+2}`, "نقسم البسط على المقام الأول"],
+    [R`\int 1\,dx=x,\qquad \int\frac{1}{x+2}dx=\ln\left|x+2\right|`, "نكامل الحدين: تكامل 1 = x، وتكامل 1/(x+2) = ln|x+2|"],
+    [R`=x-\ln\left|x+2\right|+C`, "نجمع ونضيف C"],
+  ],
   a: R`x-\ln\left|x+2\right|+C` });
 
 q({ t: "in3", src: "4013 · 25", q: R`\text{احسب: }\int\frac{2x+1}{x+2}dx`,
-  s: [[R`\frac{2x+1}{x+2}=2-\frac{3}{x+2}`, "نقسم: 2x+1 = 2(x+2) − 3"],
-      [R`=2x-3\ln\left|x+2\right|+C`, "نكامل"]],
+  s: [
+    [R`\frac{2x+1}{x+2}=2-\frac{3}{x+2}`, "نقسم: 2x+1 = 2(x+2) − 3"],
+    [R`\int 2\,dx=2x,\qquad \int\frac{3}{x+2}dx=3\ln\left|x+2\right|`, "نكامل الحدين"],
+    [R`=2x-3\ln\left|x+2\right|+C`, "نجمع ونضيف C"],
+  ],
   a: R`2x-3\ln\left|x+2\right|+C` });
 
 q({ t: "in3", src: "4013 · 26", q: R`\text{احسب: }\int\frac{x^{2}+5x+6}{x+3}dx`,
@@ -1724,8 +1806,11 @@ q({ t: "dr3", src: "4018 · 1", q: R`\text{أوجد }y':\; y=\cos(2x)+\sin(5x^{2
   a: R`y'=-2\sin(2x)+10x\cos(5x^{2})` });
 
 q({ t: "dr3", src: "4018 · 2", q: R`\text{أوجد }y':\; y=\cos(4x)`,
-  s: [[R`(\cos u)'=-u'\sin u`, "قاعدة cos مع السلسلة"],
-      [R`y'=-4\sin(4x)`, "مشتقة الزاوية 4"]],
+  s: [
+    [R`u=4x\Rightarrow u'=4`, "اللي جوه القوس ومشتقتها"],
+    [R`\frac{d}{dx}\cos u=-\sin u\cdot u'`, "مشتقة cos = −sin × مشتقة اللي جوه"],
+    [R`y'=-\sin(4x)\cdot 4=-4\sin(4x)`, "نعوّض ونرتب"],
+  ],
   a: R`y'=-4\sin(4x)` });
 
 q({ t: "dr3", src: "4018 · 3", q: R`\text{أوجد }y':\; y=\cos^{3}(2x)`,
@@ -1785,8 +1870,11 @@ q({ t: "dr2", src: "4023 · 11", q: R`\text{أوجد }y':\; y=\left(2x^{3}+15\ri
   a: R`y'=42x^{2}\left(2x^{3}+15\right)^{6}` });
 
 q({ t: "dr2", src: "4023 · 12", q: R`\text{أوجد }y':\; y=\left(3x+10\right)^{8}`,
-  s: [[R`y'=8\left(3x+10\right)^{7}\cdot 3`, "الأس ينزل، والضرب في مشتقة اللي جوه (3)"],
-      [R`y'=24\left(3x+10\right)^{7}`, "نبسّط"]],
+  s: [
+    [R`y=u^{8},\quad u=3x+10`, "قوس أسه 8، فالاشتقاق بسلسلة"],
+    [R`u'=3`, "مشتقة اللي جوه"],
+    [R`y'=8(3x+10)^{7}\cdot 3=24(3x+10)^{7}`, "الأس ينزل، يقل واحد، ونضرب في مشتقة اللي جوه"],
+  ],
   a: R`y'=24\left(3x+10\right)^{7}` });
 
 q({ t: "dr2", src: "4023 · 13", q: R`\text{أوجد }y':\; y=\frac{(2x+5)(3x+7)}{4x+10}`,
@@ -1811,8 +1899,11 @@ q({ t: "mcqd", src: "امتحان ٣٤", q: R`إذا كانت \(y=a\sin x+b\cos 
 
 /* ورقة 4022 — مراجعة التفاضل (الجديد فقط: 2،3،4،5،6،8) */
 q({ t: "dr1", src: "4022 · 2", q: R`\text{أوجد }y':\; y=\sqrt{x^{3}}`,
-  s: [[R`y=x^{3/2}`, "الجذر يتحوّل لأس كسري"],
-      [R`y'=\frac{3}{2}x^{1/2}`, "قاعدة القوة: الأس ينزل وينقص واحد"]],
+  s: [
+    [R`y=\sqrt{x^{3}}=x^{\frac{3}{2}}`, "نحوّل الجذر لأس كسري الأول"],
+    [R`\frac{d}{dx}x^{n}=n\,x^{n-1}`, "قاعدة القوة"],
+    [R`y'=\frac{3}{2}x^{\frac{3}{2}-1}=\frac{3}{2}x^{\frac{1}{2}}`, "الأس ينزل ويقل واحد"],
+  ],
   a: R`y'=\frac{3}{2}x^{1/2}` });
 
 q({ t: "dr1", src: "4022 · 3", q: R`\text{أوجد }y':\; y=(2x-1)^{3/4}`,
@@ -1822,10 +1913,12 @@ q({ t: "dr1", src: "4022 · 3", q: R`\text{أوجد }y':\; y=(2x-1)^{3/4}`,
   a: R`y'=\frac{3}{2\left(2x-1\right)^{1/4}}` });
 
 q({ t: "dr1", src: "4022 · 4", q: R`\text{أوجد }y':\; y=5x^{2}+\sqrt{x}+10`,
-  s: [[R`\left(5x^{2}\right)'=10x`, "قاعدة القوة"],
-      [R`\left(x^{1/2}\right)'=\left(x^{1/2}\right)'=\frac{1}{2}x^{-1/2}`, "الجذر لأس كسري، والأس السالب ينزل المقام"],
-      [R`(10)'=0`, "الثابت مشتقتُه صفر"],
-      [R`y'=10x+\frac{1}{2x^{1/2}}`, "نجمع"]],
+  s: [
+    [R`\left(5x^{2}\right)'=10x`, "قاعدة القوة"],
+    [R`\left(x^{1/2}\right)'=\frac{1}{2}x^{-1/2}`, "الجذر لأس كسري، والأس السالب ينزل المقام"],
+    [R`(10)'=0`, "الثابت مشتقتُه صفر"],
+    [R`y'=10x+\frac{1}{2x^{1/2}}`, "نجمع"],
+  ],
   a: R`y'=10x+\frac{1}{2x^{1/2}}` });
 
 q({ t: "dr3", src: "4022 · 5", q: R`\text{أوجد }y':\; y=\sin(5x)+\cos(2x^{2})`,
@@ -1897,8 +1990,11 @@ q({ t: "dr2", src: "4019 · 14", q: R`\text{أوجد }y':\; y=\ln\left(3x^{2}+2\
   a: R`y'=\frac{6x\left(x^{4}+5\right)}{3x^{2}+2}+4x^{3}\ln\left(3x^{2}+2\right)` });
 
 q({ t: "dr3", src: "4019 · 15", q: R`\text{أوجد }y':\; y=\ln(\cos x)`,
-  s: [[R`y'=\frac{-\sin x}{\cos x}`, "مشتقة ln = مشتقة اللي جوه على اللي جوه"],
-      [R`y'=-\tan x`, "sin/cos = tan"]],
+  s: [
+    [R`u=\cos x\Rightarrow u'=-\sin x`, "اللي جوه اللوغاريتم ومشتقتها"],
+    [R`\frac{d}{dx}\ln u=\frac{u'}{u}=\frac{-\sin x}{\cos x}`, "قاعدة اللوغاريتم"],
+    [R`=-\tan x`, "sin/cos = tan، والإشارة سالبة"],
+  ],
   a: R`y'=-\tan x` });
 
 q({ t: "dr2", src: "4019 · 16", q: R`\text{أوجد }y':\; y=\dfrac{e^{x}}{e^{x}+1}`,
@@ -1909,8 +2005,11 @@ q({ t: "dr2", src: "4019 · 16", q: R`\text{أوجد }y':\; y=\dfrac{e^{x}}{e^{x
 
 /* ورقة 4020 — بارامترية + ميل المماس */
 q({ t: "dr6", src: "4020 · 1", q: R`\text{أوجد }y':\; y=3t^{4}+5t-10,\quad x=2t-5`,
-  s: [[R`\frac{dy}{dt}=12t^{3}+5,\qquad \frac{dx}{dt}=2`, "نشتق الاتنين بالنسبة لـ t"],
-      [R`\frac{dy}{dx}=\frac{12t^{3}+5}{2}`, "dy/dx = (dy/dt)/(dx/dt)"]],
+  s: [
+    [R`\frac{dy}{dt}=12t^{3}+5`, "نشتق y بالنسبة لـ t"],
+    [R`\frac{dx}{dt}=2`, "مشتقة 2t−5 = 2"],
+    [R`\frac{dy}{dx}=\frac{12t^{3}+5}{2}`, "dy/dx = (dy/dt) ÷ (dx/dt)"],
+  ],
   a: R`\frac{dy}{dx}=\frac{12t^{3}+5}{2}` });
 
 q({ t: "dr4", src: "4020 · 2", q: R`\text{أوجد ميل المماس للمنحنى }x^{2}+y^{2}=2\text{ عند النقطة }(1,1)`,
@@ -1950,13 +2049,19 @@ q({ t: "in2", src: "4011 · 16", q: R`\text{احسب: }\int_{2}^{4}\left(3x+4\ri
   a: R`4628` });
 
 q({ t: "in2", src: "4011 · 17", q: R`\text{احسب: }\int_{0}^{\pi}\cos(x)\,dx`,
-  s: [[R`\int\cos x\,dx=\sin x`, "تكامل cos = sin"],
-      [R`=\left[\sin x\right]_{0}^{\pi}=\sin\pi-\sin 0=0`, "sin π = 0، و sin 0 = 0"]],
+  s: [
+    [R`\int\cos x\,dx=\sin x`, "تكامل cos هو sin"],
+    [R`\left[\sin x\right]_{0}^{\pi}=\sin\pi-\sin 0`, "قاعدة التكامل المحدود: F(b) − F(a)"],
+    [R`=0-0=0`, "sin π = 0 و sin 0 = 0"],
+  ],
   a: R`0` });
 
 q({ t: "in2", src: "4011 · 18", q: R`أوجد المساحة بين المنحنى \(y=x^{3}\) ومحور \(x\) حيث \(1<x<2\)`,
-  s: [[R`A=\int_{1}^{2}x^{3}dx`, "المساحة تحت المنحنى"],
-      [R`=\left[\frac{x^{4}}{4}\right]_{1}^{2}=\frac{16}{4}-\frac{1}{4}=\frac{15}{4}`, "نعوّض"]],
+  s: [
+    [R`A=\int_{1}^{2}x^{3}dx`, "المساحة تحت المنحنى = التكامل المحدود بين الحدين"],
+    [R`=\left[\frac{x^{4}}{4}\right]_{1}^{2}=\frac{16}{4}-\frac{1}{4}`, "نكامل بقاعدة القوة ونعوّض الحدين"],
+    [R`=\frac{15}{4}`, "نطرح"],
+  ],
   a: R`\frac{15}{4}` });
 
 q({ t: "in2", src: "4011 · 19", q: R`أوجد المساحة المحددة بالمنحنى \(y=7-3x-x^{2}\) والمستقيمين \(x=2\)، \(x=-1\)`,
@@ -2002,8 +2107,11 @@ q({ t: "dr1", src: "4014 · 2", q: R`\text{أوجد }y':\; y=3x^{5}-\sqrt[4]{x^{
   a: R`y'=15x^{4}-\frac{3}{4x^{1/4}}+8` });
 
 q({ t: "dr2", src: "4014 · 3", q: R`\text{أوجد }y':\; y=\left(3x^{4}-x\right)^{5}`,
-  s: [[R`u=3x^{4}-x\Rightarrow u'=12x^{3}-1`, "اللي جوه القوس"],
-      [R`y'=5\left(3x^{4}-x\right)^{4}\cdot\left(12x^{3}-1\right)`, "قاعدة السلسلة"]],
+  s: [
+    [R`y=u^{5},\quad u=3x^{4}-x`, "قوس أسه 5، فسلسلة"],
+    [R`u'=12x^{3}-1`, "مشتقة اللي جوه"],
+    [R`y'=5(3x^{4}-x)^{4}(12x^{3}-1)`, "الأس ينزل، يقل واحد، ونضرب في مشتقة اللي جوه"],
+  ],
   a: R`y'=5\left(3x^{4}-x\right)^{4}\left(12x^{3}-1\right)` });
 
 q({ t: "dr1", src: "4014 · 4", q: R`\text{أوجد }y':\; y=3x^{3}+x^{1/4}+10`,
@@ -2025,17 +2133,20 @@ q({ t: "dr4", src: "4014 · 6", q: R`\text{أوجد }y'\text{ من: }\sqrt{x}+\s
   a: R`y'=-\frac{\dfrac{1}{2x^{1/2}}}{\dfrac{1}{2y^{1/2}}}` });
 
 q({ t: "dr1", src: "4014 · 7", q: R`\text{أوجد }\dfrac{d\left(\sqrt{x^{4}}\right)}{dx}\text{ عند }x=1`,
-  s: [[R`x^{2}=x^{2}`, "نبسّط الأول: الجذر التربيعي للأس الرابع"],
-      [R`\frac{d}{dx}\left(x^{2}\right)=2x`, "قاعدة القوة"],
-      [R`2(1)=2`, "نعوّض بـ x = 1"]],
+  s: [
+    [R`\sqrt{x^{4}}=x^{\frac{4}{2}}=x^{2}`, "نبسّط الأول: الجذر التربيعي للأس الرابع"],
+    [R`\frac{d}{dx}\left(x^{2}\right)=2x`, "قاعدة القوة"],
+    [R`2(1)=2`, "نعوّض بـ x = 1"],
+  ],
   a: R`2` });
 
-/* ورقة 4015 — مشتقات واشتقاق ضمني */
 q({ t: "dr1", src: "4015 · 1", q: R`\text{أوجد }y':\; y=3x^{6}-\sqrt[5]{x^{-2}}-5x-9`,
-  s: [[R`x^{-2/5}=x^{-2/5}`, "الجذر الخامس لأس سالب = أس كسري سالب"],
-      [R`\left(3x^{6}\right)'=18x^{5},\qquad (-5x)'=-5,\qquad (-9)'=0`, "قاعدة القوة والثابت"],
-      [R`\left(x^{-2/5}\right)'=-\frac{2}{5}x^{-7/5}`, "الأس ينزل بإشارته وينقص واحد"],
-      [R`y'=18x^{5}+\frac{2}{5}x^{-7/5}-5`, "سالب في سالب يبقى موجب"]],
+  s: [
+    [R`\sqrt[5]{x^{-2}}=x^{-\frac{2}{5}}`, "الجذر الخامس لأس سالب = أس كسري سالب"],
+    [R`\left(3x^{6}\right)'=18x^{5},\qquad (-5x)'=-5,\qquad (-9)'=0`, "قاعدة القوة والثابت"],
+    [R`\left(x^{-2/5}\right)'=-\frac{2}{5}x^{-7/5}`, "الأس ينزل بإشارته وينقص واحد"],
+    [R`y'=18x^{5}+\frac{2}{5}x^{-7/5}-5`, "سالب في سالب يبقى موجب"],
+  ],
   a: R`y'=18x^{5}+\frac{2}{5x^{7/5}}-5` });
 
 q({ t: "dr2", src: "4015 · 2", q: R`\text{أوجد }y':\; y=\left(x^{3}-3\right)^{8}`,
@@ -2051,13 +2162,19 @@ q({ t: "dr4", src: "4015 · 3", q: R`\text{أوجد }y'\text{ من: }xy+y=1`,
   a: R`y'=-\frac{y}{x+1}` });
 
 q({ t: "dr4", src: "4015 · 4", q: R`\text{أوجد }y'\text{ من: }x^{3}=y^{3}`,
-  s: [[R`3x^{2}=3y^{2}y'`, "نشتق الطرفين"],
-      [R`y'=\frac{3x^{2}}{3y^{2}}`, "نقسم على 3y² مرة واحدة زي ما هو — من غير اختصار"]],
-  a: R`y'=\frac{3x^{2}}{3y^{2}}` });
+  s: [
+    [R`3x^{2}=3y^{2}\,y'`, "نشتق الطرفين بالنسبة لـ x، و y دالة في x"],
+    [R`y'=\frac{3x^{2}}{3y^{2}}`, "نقسم على 3y²"],
+    [R`=\frac{x^{2}}{y^{2}}`, "نختصر الـ 3"],
+  ],
+  a: R`y'=\frac{x^{2}}{y^{2}}` });
 
 q({ t: "dr4", src: "4015 · 5", q: R`\text{أوجد }y'\text{ من: }\sin(y)=x`,
-  s: [[R`\cos(y)\cdot y'=1`, "مشتقة sin y فيها y' (سلسلة)، ومشتقة x = 1"],
-      [R`y'=\frac{1}{\cos y}`, "نقسم"]],
+  s: [
+    [R`\cos y\cdot y'=1`, "نشتق الطرفين: مشتقة sin y = cos y × y'"],
+    [R`y'=\frac{1}{\cos y}`, "نقسم على cos y"],
+    [R`=\sec y`, "1/cos = sec"],
+  ],
   a: R`y'=\frac{1}{\cos y}` });
 
 q({ t: "dr4", src: "4015 · 6", q: R`\text{أوجد }y'\text{ من: }x+y=\cos(y)`,
@@ -2067,16 +2184,21 @@ q({ t: "dr4", src: "4015 · 6", q: R`\text{أوجد }y'\text{ من: }x+y=\cos(y)
   a: R`y'=-\frac{1}{1+\sin y}` });
 
 q({ t: "dr4", src: "4015 · 7", q: R`\text{أوجد }y'\text{ من: }(x+1)^{3}=y^{2}`,
-  s: [[R`3(x+1)^{2}=2y\,y'`, "نشتق الطرفين: y² مشتقتها 2y y'"],
-      [R`y'=\frac{3(x+1)^{2}}{2y}`, "نقسم على 2y"]],
+  s: [
+    [R`\frac{d}{dx}(x+1)^{3}=3(x+1)^{2}\cdot 1`, "نشتق الطرف الشمال بسلسلة"],
+    [R`\frac{d}{dx}y^{2}=2y\,y'`, "الطرف اليمين فيه y دالة في x، فنضرب في y'"],
+    [R`3(x+1)^{2}=2y\,y'\Rightarrow y'=\frac{3(x+1)^{2}}{2y}`, "نساوي الطرفين ونقسم على 2y"],
+  ],
   a: R`y'=\frac{3(x+1)^{2}}{2y}` });
 
 q({ t: "dr4", src: "4015 · 8", q: R`\text{أوجد }y'\text{ من: }\sec(y)=x^{3}+2`,
-  s: [[R`\sec(y)\tan(y)\cdot y'=3x^{2}`, "مشتقة sec y = sec y tan y × y'"],
-      [R`y'=\frac{3x^{2}}{\sec(y)\tan(y)}`, "نقسم"]],
+  s: [
+    [R`\frac{d}{dx}\sec y=\sec y\tan y\cdot y'`, "مشتقة sec y بسلسلة (y دالة في x)"],
+    [R`\frac{d}{dx}(x^{3}+2)=3x^{2}`, "مشتقة الطرف التاني"],
+    [R`y'=\frac{3x^{2}}{\sec y\tan y}`, "نساوي ونقسم على sec y tan y"],
+  ],
   a: R`y'=\frac{3x^{2}}{\sec y\tan y}` });
 
-/* امتحان — اختيارات (تكملة نهائية) */
 q({ t: "mcqi", src: "امتحان ٤٤", q: R`\text{أوجد: }\int\dfrac{2\,du}{1+3u}`,
   o: [R`2\ln\left|1+3u\right|+c`, R`\frac{2}{3}\ln\left|1+3u\right|+c`, R`\frac{3}{\left(1+3u\right)^{2}}+c`, R`\text{لا شيء مما سبق}`], ai: 1,
   s: [[R`u'=3`, "مشتقة المقام 1+3u هي 3، وعندنا 2 في البسط"],
@@ -2162,7 +2284,12 @@ q({ t: "in1", src: "امتحان 3/3/2021 · 1أ", q: R`احسب: \[\int\left(x^
   a: R`\frac{x^{3}}{3}+x^{2}-x+C` });
 
 q({ t: "in1", src: "امتحان 3/3/2021 · 1ب", q: R`احسب: \[\int e^{3x}\,dx\]`,
-  s: [[R`\int e^{3x}dx=\frac{e^{3x}}{3}+C`, "الدالة الأسية نفسها في التكامل، ونقسم على مشتقة الأس 3"]],
+  s: [
+    [R`\int e^{u}du=e^{u}+C`, "تكامل الأسية هو الأسية نفسها"],
+    [R`u=3x\Rightarrow du=3\,dx\Rightarrow dx=\frac{du}{3}`, "الأس 3x مشتقته 3، فمش بنقدر نكامل على طول: لازم نقسم على 3"],
+    [R`\int e^{3x}dx=\frac{1}{3}\int e^{u}du=\frac{e^{u}}{3}+C`, "نعوّض ونكامل"],
+    [R`=\frac{e^{3x}}{3}+C`, "نرجّع u"],
+  ],
   a: R`\frac{e^{3x}}{3}+C` });
 
 q({ t: "in1", src: "امتحان 3/3/2021 · 1ج", q: R`احسب: \[\int\frac{2x}{x^{2}+1}\,dx\]`,
@@ -2172,7 +2299,11 @@ q({ t: "in1", src: "امتحان 3/3/2021 · 1ج", q: R`احسب: \[\int\frac{2x
   a: R`\ln\left(x^{2}+1\right)+C` });
 
 q({ t: "in1", src: "امتحان 3/3/2021 · 1د", q: R`احسب: \[\int\sin 5x\,dx\]`,
-  s: [[R`\int\sin 5x\,dx=-\frac{\cos 5x}{5}+C`, "تكامل sin هو −cos، ونقسم على مشتقة اللي جوه 5"]],
+  s: [
+    [R`\int\sin u\,du=-\cos u+C`, "تكامل sin هو −cos"],
+    [R`u=5x\Rightarrow du=5\,dx\Rightarrow dx=\frac{du}{5}`, "الأس 5x مشتقته 5، فنقسم على 5"],
+    [R`\int\sin 5x\,dx=-\frac{1}{5}\cos 5x+C`, "نعوّض ونكامل ونرجّع u"],
+  ],
   a: R`-\frac{\cos 5x}{5}+C` });
 
 q({ t: "in1", src: "امتحان 3/3/2021 · 1هـ", q: R`احسب: \[\int\left(x^{4}+3\right)^{3}x^{3}\,dx\]`,
@@ -2240,7 +2371,12 @@ q({ t: "in1", src: "امتحان 9/9/2021 · أ", q: R`احسب: \[\int\left(x^{
   a: R`\frac{x^{3}}{3}+5x^{2}+C` });
 
 q({ t: "in1", src: "امتحان 9/9/2021 · ب", q: R`احسب: \[\int e^{4x+3}\,dx\]`,
-  s: [[R`\int e^{4x+3}dx=\frac{e^{4x+3}}{4}+C`, "الأسية نفسها في التكامل، ونقسم على مشتقة الأس 4"]],
+  s: [
+    [R`\int e^{u}du=e^{u}+C`, "تكامل الأسية هو الأسية نفسها"],
+    [R`u=4x+3\Rightarrow du=4\,dx\Rightarrow dx=\frac{du}{4}`, "مشتقة الأس 4، فنقسم على 4"],
+    [R`\int e^{4x+3}dx=\frac{1}{4}\int e^{u}du=\frac{e^{u}}{4}+C`, "نعوّض ونكامل"],
+    [R`=\frac{e^{4x+3}}{4}+C`, "نرجّع u"],
+  ],
   a: R`\frac{e^{4x+3}}{4}+C` });
 
 q({ t: "in1", src: "امتحان 9/9/2021 · ج", q: R`احسب: \[\int\frac{3x^{2}}{x^{3}+1}\,dx\]`,
@@ -2250,7 +2386,11 @@ q({ t: "in1", src: "امتحان 9/9/2021 · ج", q: R`احسب: \[\int\frac{3x^
   a: R`\ln\left|x^{3}+1\right|+C` });
 
 q({ t: "in1", src: "امتحان 9/9/2021 · د", q: R`احسب: \[\int\cos 5x\,dx\]`,
-  s: [[R`\int\cos 5x\,dx=\frac{\sin 5x}{5}+C`, "تكامل cos هو sin، ونقسم على مشتقة اللي جوه 5"]],
+  s: [
+    [R`\int\cos u\,du=\sin u+C`, "تكامل cos هو sin"],
+    [R`u=5x\Rightarrow du=5\,dx\Rightarrow dx=\frac{du}{5}`, "نقسم على مشتقة الأس"],
+    [R`\int\cos 5x\,dx=\frac{\sin 5x}{5}+C`, "نعوّض ونكامل"],
+  ],
   a: R`\frac{\sin 5x}{5}+C` });
 
 q({ t: "in1", src: "امتحان 9/9/2021 · هـ", q: R`احسب: \[\int\left(x^{3}+3\right)^{3}x^{2}\,dx\]`,
@@ -2314,8 +2454,11 @@ q({ t: "dr3", src: "امتحان 25/1/2022 · 2 (سؤال 2)", q: R`أوجد \(\
   a: R`y'=\frac{(x+5)^{3}\left(x^{2}-2\right)}{e^{x}\sqrt{x+1}}\left[\frac{3}{x+5}+\frac{2x}{x^{2}-2}-1-\frac{1}{2(x+1)}\right]` });
 
 q({ t: "dr6", src: "امتحان 25/1/2022 · 3", q: R`إذا كان \(z=x^{3}-5xy+3y^{2}\)، أوجد \(\dfrac{\partial z}{\partial x}\) و\(\dfrac{\partial z}{\partial y}\)`,
-  s: [[R`\frac{\partial z}{\partial x}=3x^{2}-5y`, "بالنسبة لـ x: y تتعامل كأنها ثابت، فـ 3y² مشتقتها صفر"],
-      [R`\frac{\partial z}{\partial y}=-5x+6y`, "بالنسبة لـ y: x ثابت، فـ x³ مشتقتها صفر"]],
+  s: [
+    [R`z=x^{3}-5xy+3y^{2}`, "الدالة الأصلية"],
+    [R`\frac{\partial z}{\partial x}=3x^{2}-5y`, "بالنسبة لـ x: y تتعامل كثابت، فمشتقة 3y² = 0"],
+    [R`\frac{\partial z}{\partial y}=-5x+6y`, "بالنسبة لـ y: x ثابت، ومشتقة x³ = 0"],
+  ],
   a: R`\frac{\partial z}{\partial x}=3x^{2}-5y,\qquad \frac{\partial z}{\partial y}=-5x+6y` });
 
 q({ t: "in1", src: "امتحان 25/1/2022 · 1", q: R`احسب: \[\int\left(2x^{2}-\frac{3}{x^{3}}+5\right)dx\]`,
@@ -2327,7 +2470,11 @@ q({ t: "in1", src: "امتحان 25/1/2022 · 1", q: R`احسب: \[\int\left(2x^
   a: R`\frac{2x^{3}}{3}+\frac{3}{2}x^{-2}+5x+C` });
 
 q({ t: "in1", src: "امتحان 25/1/2022 · 2", q: R`احسب: \[\int(x+5)^{3}\,dx\]`,
-  s: [[R`\int(x+5)^{3}dx=\frac{(x+5)^{4}}{4}+C`, "قاعدة القوة، ومشتقة اللي جوه = 1 فمفيش قسمة زيادة"]],
+  s: [
+    [R`\int u^{3}du=\frac{u^{4}}{4}+C`, "قاعدة القوة في التكامل: الأس يزيد واحد ونقسم على الأس الجديد"],
+    [R`u=x+5\Rightarrow du=dx`, "مشتقة اللي جوه = 1، فمفيش قسمة زيادة"],
+    [R`\int(x+5)^{3}dx=\frac{(x+5)^{4}}{4}+C`, "نعوّض ونكامل ونرجّع u"],
+  ],
   a: R`\frac{(x+5)^{4}}{4}+C` });
 
 q({ t: "in1", src: "امتحان 25/1/2022 · 3", q: R`احسب: \[\int\frac{\cos x}{\sqrt{15-\sin x}}\,dx\]`,
@@ -2405,8 +2552,11 @@ q({ t: "dr5", src: "امتحان 15/1/2023 · 2", q: R`أوجد المشتقة �
   a: R`y^{(4)}=24` });
 
 q({ t: "dr6", src: "امتحان 15/1/2023 · 3", q: R`إذا كان \(z=3x^{2}-2xy+4y^{2}\)، أوجد \(\dfrac{\partial z}{\partial x}\) و\(\dfrac{\partial z}{\partial y}\)`,
-  s: [[R`\frac{\partial z}{\partial x}=6x-2y`, "بالنسبة لـ x: y ثابت، فـ 4y² مشتقتها صفر"],
-      [R`\frac{\partial z}{\partial y}=-2x+8y`, "بالنسبة لـ y: x ثابت، فـ 3x² مشتقتها صفر"]],
+  s: [
+    [R`z=3x^{2}-2xy+4y^{2}`, "الدالة الأصلية"],
+    [R`\frac{\partial z}{\partial x}=6x-2y`, "بالنسبة لـ x: y ثابت، ومشتقة 4y² = 0"],
+    [R`\frac{\partial z}{\partial y}=-2x+8y`, "بالنسبة لـ y: x ثابت، ومشتقة 3x² = 0"],
+  ],
   a: R`\frac{\partial z}{\partial x}=6x-2y,\qquad \frac{\partial z}{\partial y}=-2x+8y` });
 
 q({ t: "in1", src: "امتحان 15/1/2023 · 1", q: R`احسب: \[\int\left(x^{5}+\frac{3}{x^{3}}+4\right)dx\]`,
