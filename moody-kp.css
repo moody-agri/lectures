@@ -1,0 +1,122 @@
+/* Moody: design for the "أهم النقط" pages (screen only) */
+@media screen{
+html[data-kp]{background:#0a0920}
+html[data-kp="botany"]{--m1:#34f5a4;--m2:#22d3ee;--m3:#d9f99d}
+html[data-kp="zoology"]{--m1:#ffb454;--m2:#ff6b8b;--m3:#c4a1ff}
+html[data-kp] body{background:radial-gradient(70% 38% at 100% 0,color-mix(in srgb,var(--m1) 22%,transparent),transparent 70%),radial-gradient(75% 40% at 0 42%,color-mix(in srgb,var(--m2) 17%,transparent),transparent 70%),radial-gradient(80% 40% at 80% 100%,color-mix(in srgb,var(--m3) 15%,transparent),transparent 70%),#0a0920;background-attachment:fixed;color:#f2f1ff}
+html[data-kp] .bg{display:none}
+/* لون لكل محاضرة */
+[data-hue="0"]{--c:#34f5a4}[data-hue="1"]{--c:#38d9ff}[data-hue="2"]{--c:#a99bff}[data-hue="3"]{--c:#ff8ac9}[data-hue="4"]{--c:#ffb454}[data-hue="5"]{--c:#f4e869}
+
+/* ===== النبات ===== */
+html[data-kp="botany"] .topbar{background:#0a0920d9;border-bottom:1px solid #ffffff1a}
+html[data-kp="botany"] .topbar .brand{font-size:13px;color:#b9b6dc}
+html[data-kp="botany"] :is(.backb,.rcbtn){background:#ffffff10;border-color:#ffffff24;font-size:12.5px;padding:7px 13px;border-radius:999px;color:#fff}
+html[data-kp="botany"] .rcbtn.on{background:var(--m1);color:#07140f}
+.home .hero2{background:linear-gradient(140deg,#ffffff14,#ffffff05);border:1px solid #ffffff1f;border-radius:28px;padding:18px 16px;margin:4px 0 14px}
+.home .hero2 h1{font-size:28px;line-height:1.45;background:linear-gradient(90deg,var(--m1),var(--m2),var(--m3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.home .eyebrow{font-size:12px;letter-spacing:0;color:var(--m1)}
+.home .hero2 .hs{font-size:13px;color:#cfccee}
+.chipx{font-size:12px;color:#fff;background:#ffffff10;border-color:#ffffff26;padding:6px 13px}
+.rmhead h2{font-size:19px}.rmhead p{font-size:11.5px;color:#a9a6cc}
+.stn{margin-bottom:12px}.stn .rail{display:none}
+.stncard{border:1.5px solid transparent;border-radius:24px;padding:16px 16px 14px 78px;overflow:hidden;background:linear-gradient(#15132f,#15132f) padding-box,linear-gradient(230deg,var(--c),#ffffff14 55%,var(--c)) border-box;box-shadow:0 10px 30px -14px var(--c)}
+.stncard:active{transform:scale(.98)}
+.stncard:after{content:attr(data-n);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:18px;display:grid;place-items:center;font-size:25px;font-weight:900;background:var(--c);color:#0a0920;box-shadow:0 0 24px -4px var(--c)}
+.stnh h3{font-size:17px}.stnm{font-size:11.5px;color:#aaa7cf}.go{font-size:12px;color:var(--c)}
+.stncard.cmpend{border:1.5px solid transparent;background:linear-gradient(#201a3d,#201a3d) padding-box,linear-gradient(90deg,var(--m1),var(--m2),var(--m3)) border-box}
+.home .legend,.foot{font-size:11.5px;color:#8f8cb5}
+html[data-kp="botany"] .botnav{background:linear-gradient(180deg,transparent,#0a0920f0 45%)}
+html[data-kp="botany"] .botnav button{background:#1b1938;border-color:#ffffff24;border-radius:999px;font-size:12.5px;padding:11px 8px;color:#fff}
+html[data-kp="botany"] .botnav button.mid{background:linear-gradient(90deg,var(--m1),var(--m2));color:#06121a;border:0}
+.searchwrap input{background:#ffffff0f;border-color:#ffffff24;border-radius:999px;font-size:14px;padding:11px 16px}
+#hits{font-size:12px;color:var(--m1)}
+.view .grid{gap:14px}
+.tile{background:#14122d;border:1px solid #ffffff17;border-radius:24px;padding:13px}
+.tile.hero{background:linear-gradient(135deg,color-mix(in srgb,var(--c,var(--m1)) 34%,#15132f),#15132f 75%);border-color:var(--c,var(--m1));padding:18px 15px}
+.hero h2,.hero h2.green{font-size:25px;color:#fff;line-height:1.5}
+.heroTop .num{background:var(--c,var(--m1));font-size:15px;border-radius:12px;padding:5px 13px}
+.heroTop .meta{font-size:11.5px;color:#d5d3f0}
+.statrow div{background:#00000038;border:0;border-radius:16px;text-align:center}.statrow b{font-size:22px;color:var(--c,var(--m1))}.statrow span{font-size:11px;color:#cbc8ea}
+.tile.topic{padding:0;border-color:color-mix(in srgb,var(--c) 40%,transparent);background:#121028}
+.thead{background:linear-gradient(90deg,color-mix(in srgb,var(--c) 6%,transparent),color-mix(in srgb,var(--c) 26%,transparent));padding:12px 13px;margin:0}
+.thead .tn{background:var(--c);font-size:13px;border-radius:50%;min-width:30px;height:30px;display:grid;place-items:center;padding:0}
+.thead h3{font-size:15px}.thead .tc{font-size:10.5px;color:#d0cdee}
+.cues{grid-template-columns:1fr;gap:9px;padding:11px}
+.cue,.cue.one{grid-column:auto;padding:0;overflow:hidden;border-radius:16px;border:1px solid #ffffff14;background:#1b1938}
+.cue b,.cue.one b{font-size:14px;color:var(--c);padding:9px 13px 7px;background:#ffffff08;border-bottom:1px dashed #ffffff1c;line-height:1.7}
+.cue span,.cue.one span{display:block;-webkit-line-clamp:unset;overflow:visible;margin:0;padding:9px 13px 11px;font-size:14.5px;line-height:1.85;color:#f4f3ff;font-weight:600}
+@media (min-width:720px){.cues{grid-template-columns:1fr 1fr}.cue.one{grid-column:span 2}}
+.plabel{font-size:13.5px;color:var(--m3)}
+.kpi,.txt,.note p{font-size:14px;line-height:1.85}
+.kpi{background:color-mix(in srgb,var(--c,var(--m1)) 14%,#121028);border:0;border-inline-start:5px solid var(--c,var(--m1));border-radius:16px;color:#fff}
+.kpi::before,.tip p::before{color:var(--m3)}
+.txt{background:#17152f;border-radius:16px;color:#e4e2fa}
+.note h4{font-size:13px;color:var(--m2)}.tip{background:#2a2442;border:1.5px dashed var(--m3)}.tip p{color:#fff}
+.figcap{font-size:11.5px;color:#b4b1d6}
+.endstk{font-size:12.5px;color:#b4b1d6}
+.tblwrap h4,.cmpfull h4{font-size:15px;color:#fff}
+.cmpfull h3{font-size:15.5px;line-height:1.7}.cmpfull .no{background:var(--c,var(--m1));font-size:13px;border-radius:10px;padding:3px 10px}.cmpfull .ref{font-size:11px;color:#a9a6cc}
+.cmphead h1{font-size:25px}.cmphead .sub{font-size:11.5px}
+.cmpfull{border-color:color-mix(in srgb,var(--c) 45%,transparent)}
+.tbl{font-size:13.5px}.tbl th{background:color-mix(in srgb,var(--c,var(--m2)) 30%,#14122d);color:#fff;font-size:12.5px}.tbl td{border-color:#ffffff14}
+
+/* ===== الحيوان ===== */
+html[data-kp="zoology"] .backbar{background:linear-gradient(180deg,#0a0920f2,transparent)}
+html[data-kp="zoology"] .back{background:linear-gradient(90deg,var(--m1),var(--m2));color:#1c0b14}
+html[data-kp="zoology"] .cover{border-radius:28px;background:linear-gradient(150deg,#3a1c3f,#1a1536 55%,#141030);border:1px solid #ffffff26}
+html[data-kp="zoology"] .cover h1{line-height:1.5}
+html[data-kp="zoology"] .cover h1 em{background:linear-gradient(90deg,var(--m1),var(--m2),var(--m3));-webkit-background-clip:text;background-clip:text;color:transparent}
+html[data-kp="zoology"] .kicker{color:var(--m1)}
+html[data-kp="zoology"] .box{background:#17142f;border-radius:20px}
+html[data-kp="zoology"] .box b{color:var(--m1);font-size:14px}html[data-kp="zoology"] .box p{font-size:13.5px}
+html[data-kp="zoology"] .sechead{border:0;text-align:center;padding:26px 14px;margin-top:22px;border-radius:26px;background:linear-gradient(120deg,#ff6b8b33,#c4a1ff26);border:1px solid #ffffff1f}
+html[data-kp="zoology"] .parthead{border:0;border-radius:999px;background:var(--pc);color:#150d20;margin:22px 0 14px;justify-content:space-between}
+html[data-kp="zoology"] .parthead small{color:#150d20b0;font-weight:800;font-size:13px}
+html[data-kp="zoology"] .lec{background:none;border:0;padding:0;margin:0 0 30px}
+html[data-kp="zoology"] .lechead{border-radius:22px;padding:14px;margin:0 0 12px;background:linear-gradient(235deg,color-mix(in srgb,var(--c) 34%,#14122d),#14122d 80%);border:1.5px solid var(--c);box-shadow:0 10px 28px -14px var(--c)}
+html[data-kp="zoology"] .lechead .num{background:var(--c);width:48px;height:48px;border-radius:17px;font-size:21px}
+html[data-kp="zoology"] .lechead h3{font-size:18px}
+html[data-kp="zoology"] .sec{margin:0 0 14px;border:1px solid color-mix(in srgb,var(--c) 38%,transparent);border-radius:22px;overflow:hidden;background:#121028;padding-bottom:3px}
+html[data-kp="zoology"] .sec>h4{margin:0 0 10px;border:0;border-radius:0;padding:11px 14px;font-size:15px;color:#fff;background:linear-gradient(90deg,color-mix(in srgb,var(--c) 6%,transparent),color-mix(in srgb,var(--c) 26%,transparent))}
+html[data-kp="zoology"] :is(.rc,.rc:nth-child(even)){padding:0;margin:0 10px 9px;border-radius:16px;overflow:hidden;border:1px solid #ffffff14;background:#1b1938}
+html[data-kp="zoology"] .rc .q{display:block;width:100%;color:var(--c);font-size:14px;padding:8px 13px 6px;background:#ffffff08;border-bottom:1px dashed #ffffff1c}
+html[data-kp="zoology"] .rc .a{width:100%;font-size:14.5px;padding:9px 13px 11px;color:#f4f3ff}
+html[data-kp="zoology"] .li:before{color:var(--c)}
+html[data-kp="zoology"] .cmp{border-radius:24px;background:#121028;border:1px solid color-mix(in srgb,var(--c) 45%,transparent);padding:14px 11px;overflow:visible}
+html[data-kp="zoology"] .cmp h3{font-size:16.5px;color:var(--c)}
+html[data-kp="zoology"] .cmp .src{font-size:11.5px}
+html[data-kp="zoology"] .cmp th{background:color-mix(in srgb,var(--c) 30%,#14122d);color:#fff;font-size:12.5px}
+html[data-kp="zoology"] .cmp table{display:table;font-size:13.5px}
+html[data-kp="zoology"] .end .badge{border-color:var(--m1)}
+
+/* الأزرار العايمة أصغر عشان ما تغطيش الكلام */
+html[data-kp] #moody-zoom{gap:4px}
+html[data-kp] #moody-zoom button{min-width:34px;height:34px;border-radius:12px;font-size:16px;border-width:1.5px}
+html[data-kp] #moody-zoom button:nth-child(2){font-size:11px!important}
+html[data-kp] :is(#moody-home,#moody-sec){font-size:11px!important;padding:3px 10px!important}
+@media (max-width:760px){
+html[data-kp="botany"] #moody-zoom{bottom:72px!important}
+html[data-kp="botany"] #moody-home{bottom:114px!important}
+html[data-kp="zoology"] #moody-zoom{bottom:10px!important}
+html[data-kp="zoology"] #moody-home{bottom:52px!important}
+}
+}
+/* مقارنات على الموبايل: كروت بدل السحب بالعرض */
+@media screen and (max-width:700px){
+html[data-kp] .tblscroll{overflow:visible}
+html[data-kp] table.cards,html[data-kp] table.cards :is(tbody,tr,td){display:block!important;width:auto!important;background:none;border:0;overflow:visible}
+html[data-kp] body table.cards thead,html[data-kp] body table.cards tbody tr.hr{display:none!important}
+html[data-kp] table.cards tbody tr{margin:0 0 11px;border:1px solid #ffffff1f;border-radius:16px;overflow:hidden;background:#1b1938}
+html[data-kp] table.cards td{padding:8px 12px!important;font-size:14px;line-height:1.8;border-top:1px dashed #ffffff17;white-space:normal}
+html[data-kp] table.cards td .lt{white-space:normal}
+html[data-kp] table.cards td:first-child{border:0;text-align:center;font-size:15px;font-weight:900;color:#0a0920!important;background:var(--c,var(--m2))!important}
+html[data-kp] table.cards td[data-l]:before{content:attr(data-l);display:block;font-size:11.5px;font-weight:900;color:var(--c,var(--m2))}
+html[data-kp] table.cards.two tbody tr{display:grid!important;grid-template-columns:1fr 1fr}
+html[data-kp] table.cards.two td:first-child{grid-column:1/-1}
+html[data-kp] table.cards.two td:not(:first-child){text-align:center;overflow-wrap:anywhere;border:0}
+html[data-kp] table.cards.two td:nth-child(2){background:#38d9ff17!important}
+html[data-kp] table.cards.two td:nth-child(2):before{color:#7ee6ff}
+html[data-kp] table.cards.two td:nth-child(3){background:#ff8ac917!important}
+html[data-kp] table.cards.two td:nth-child(3):before{color:#ffa9d8}
+}
