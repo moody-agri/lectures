@@ -12,6 +12,7 @@
   if(/^zoology-(lectures|phyla)\.html$/.test(page))link('moody-sec','zoology.html','↩ الحيوان');
   if(/^chemistry-/.test(page))link('moody-sec','chemistry.html','↩ الكيمياء');
   if(/^math-/.test(page))link('moody-sec','math.html','↩ الرياضة');
+  if(/^community-/.test(page))link('moody-sec','community.html','↩ قضايا مجتمعية');
 
   /* the old inner "home" button led to a one-card screen: send it to the real first page */
   document.addEventListener('click',function(e){
