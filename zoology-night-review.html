@@ -1,0 +1,1464 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مراجعة ليلة الامتحان – علم الحيوان</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Aref+Ruqaa:wght@700&display=swap">
+<style>
+:root{
+ --ink:#20182e; --paper:#fdfaf1; --line:#e3d9c8; --red:#c0392b; --plum:#5b3a86;
+ --teal:#0f7b6c; --gold:#c99a2e; --sky:#2f6fa8; --green:#3d7a3a; --deep:#150f26;
+}
+*{box-sizing:border-box}
+body{margin:0;background:#ded5c4;color:var(--ink);font-family:Cairo,"Noto Sans Arabic","Noto Kufi Arabic",Tahoma,sans-serif;line-height:1.78;font-size:16.5px}
+.wrap{max-width:1180px;margin:0 auto}
+.sheet{background:var(--paper);margin:16px auto;padding:28px 40px 44px 40px;position:relative;box-shadow:0 4px 18px #0002;border-radius:6px;scroll-margin-top:56px}
+.sheet:before{content:"";position:absolute;top:0;bottom:0;right:18px;width:2px;background:#e8b4b0}
+.credit{position:fixed;left:14px;bottom:12px;background:#150f26e6;color:#ffd479;font-size:12px;padding:4px 12px;border-radius:20px;letter-spacing:.3px;z-index:60}
+h1,h2,h3,h4{font-family:"Noto Kufi Arabic","Noto Naskh Arabic",sans-serif;line-height:1.5;margin:0}
+/* COVER */
+.cover{background:radial-gradient(1200px 600px at 70% 10%,#2b2350 0%,#150f26 55%,#0c0817 100%);color:#f6efe2;padding:0;overflow:hidden;border-radius:8px}
+.cover .inner{padding:52px 54px 60px;position:relative;z-index:2}
+.cover .kicker{display:inline-block;border:1px solid #ffd47966;color:#ffd479;border-radius:30px;padding:4px 18px;font-size:14px;letter-spacing:.5px}
+.cover h1{font-size:56px;margin:22px 0 6px;text-shadow:0 0 26px #ffd47944}
+.cover h2{font-size:26px;color:#c9bde8;font-weight:400;margin-bottom:26px}
+.cover .row{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.cover .chip{background:#ffffff12;border:1px solid #ffffff22;border-radius:14px;padding:10px 18px;font-size:15px;color:#e9e1f5}
+.cover .bigfish{position:absolute;left:26px;top:34px;width:200px;height:120px}
+.pen{display:flex;gap:12px;align-items:flex-start;background:#fff6df;border:2px dashed #d9b45a;border-radius:16px;padding:12px 16px;margin:16px 0;font-size:15.5px;color:#4a3a1a}
+.pen .face{flex:0 0 auto;width:54px;height:54px}
+.cover .pen{background:#ffffff10;border-color:#ffd47955;color:#f4e9cf}
+.cover .pen .face path[stroke="#b08b2e"]{stroke:#ffd479}.cover .pen .face path[fill="#ffe8b0"]{fill:#fff6df}
+/* headings */
+.sec{margin:38px 0 10px;display:flex;align-items:center;gap:14px}
+.sec .num{background:var(--red);color:#fff;border-radius:12px;min-width:52px;height:52px;padding:0 8px;display:grid;place-items:center;font-family:"Noto Kufi Arabic";font-size:20px}
+.sec .num.wide{background:var(--plum);font-size:15px;padding:0 14px}
+.sec h2{font-size:30px}
+.sec .sub{color:#7a6a58;font-size:14px}
+h3.h{margin:20px 0 6px;font-size:21px;border-right:8px solid var(--plum);padding-right:12px;color:#3a2a55}
+h4{font-size:18px;color:var(--teal);margin:16px 0 4px}
+p{margin:8px 0}
+ul{margin:6px 0;padding-right:22px}
+li{margin:2px 0}
+.latin{font-family:Georgia,serif;color:#6b4d8f;direction:ltr;unicode-bidi:isolate}
+/* cards & grids */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.card b.t{display:block;color:var(--plum);font-size:17px;margin-bottom:4px}
+.key{background:#eef7f4;border-right:6px solid var(--teal);border-radius:10px;padding:10px 16px;margin:10px 0}
+.trap{background:#fdeceb;border:1.5px solid #e2a19a;border-radius:12px;padding:10px 14px;margin:8px 0;font-size:16px}
+.trap s{color:#b23b2e;text-decoration-thickness:2px}
+.trap .fix{color:#0f6b4f;font-weight:700}
+.tip{background:#fff3d6;border-right:6px solid var(--gold);border-radius:10px;padding:8px 14px;margin:10px 0;font-size:16px}
+.warn{background:#f4eefb;border-right:6px solid var(--plum);border-radius:10px;padding:8px 14px;margin:10px 0;font-size:15.5px}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px;background:#fff}
+th{background:#2a2140;color:#fff;font-weight:700}
+th,td{border:1px solid #e0d6c6;padding:7px 10px;text-align:right;vertical-align:top}
+tbody tr:nth-child(even){background:#faf6ec}
+.tblwrap{overflow-x:auto}
+.say{color:#6a5a45;font-size:15.5px}
+.badge{display:inline-block;background:#efe6fb;color:#5b3a86;border-radius:20px;padding:1px 10px;font-size:13px;margin-left:6px}
+.stars{color:#c99a2e}
+/* index */
+.idx{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;margin-top:10px}
+.idx a{color:#3a2a55;text-decoration:none;border-bottom:1px dotted #c9b8a0;display:flex;justify-content:space-between;padding:4px 0;font-size:15.5px}
+.idx a:hover{color:var(--red)}
+.nav{position:sticky;top:0;z-index:50;background:#150f26f2;color:#fff;padding:8px 14px;display:flex;gap:8px;overflow-x:auto;font-size:13px}
+.nav a{color:#ffd479;text-decoration:none;white-space:nowrap;border:1px solid #ffffff22;border-radius:14px;padding:3px 10px}
+/* numbers */
+.num-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.num{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:15px}
+.num b{color:var(--red);font-size:17px}
+@media(max-width:820px){
+ .sheet{padding:20px 16px 40px;margin:8px}
+ table{min-width:640px}
+ .cover .bigfish{width:120px;height:72px;top:8px;left:8px}
+ .grid2,.grid3,.idx,.num-grid{grid-template-columns:1fr}
+ .cover h1{font-size:34px}.cover .inner{padding:28px 20px 34px}
+ .sec h2{font-size:22px} body{font-size:16px}
+}
+@media print{body{background:#fff}.nav,.credit{display:none}.sheet{box-shadow:none;margin:0}}
+</style></head>
+<body>
+<div class="credit">إعداد مودي</div>
+<div class="wrap">
+<!-- COVER -->
+<div class="sheet cover">
+  <svg class="bigfish" viewBox="0 0 200 120" fill="none"><path d="M8 60c26-26 62-34 96-22 14 5 26 13 36 22-10 9-22 17-36 22-34 12-70 4-96-22z" fill="#ffd479" opacity=".10"/><path d="M140 60l34-26v52z" fill="#ffd479" opacity=".10"/><circle cx="42" cy="54" r="4" fill="#ffd479" opacity=".22"/><path d="M70 38c8 14 8 30 0 44" stroke="#ffd479" stroke-opacity=".18" stroke-width="2"/></svg>
+  <div class="inner">
+    <span class="kicker">علم الحيوان · الفاينل</span>
+    <h1>مراجعة ليلة الامتحان</h1>
+    <h2>المنهج كله في ملف واحد: من أول تعريف علم الحيوان لحد الأرنب</h2>
+    <div class="pen"><svg class="face" viewBox="0 0 48 48" fill="none"><path d="M17 7h14a3 3 0 0 1 3 3v18L24 43 14 28V10a3 3 0 0 1 3-3z" fill="#ffe8b0" stroke="#b08b2e" stroke-width="2"/><path d="M14 14h20" stroke="#b08b2e" stroke-width="2"/><path d="M21 36h6L24 43z" fill="#5b3a86"/><circle cx="20" cy="23" r="1.7" fill="#3a2a1a"/><circle cx="28" cy="23" r="1.7" fill="#3a2a1a"/><path d="M20.5 28.5c2 2 5 2 7 0" stroke="#3a2a1a" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg>
+      <div>أهلاً يا مودي. الملف ده مش شرح جديد، ده «لمّة» لكل المنهج: كل قبيلة وصف وكل رقم وكل فخ امتحان. اقرأه بالترتيب، وفي الآخر عندك المقارنات والأرقام والفخاخ لو الوقت ضاق.</div>
+    </div>
+    <div class="row">
+      <div class="chip">٩ قبائل لافقارية</div>
+      <div class="chip">الحبليات والفقاريات</div>
+      <div class="chip">الطفيليات ودورات حياتها</div>
+      <div class="chip"> المقارنات اللي بتتكرر</div>
+      <div class="chip">الأرقام في صفحة واحدة</div>
+    </div>
+  </div>
+</div>
+
+<nav class="nav">
+  <a href="#plan">خطة الليلة</a>
+  <a href="#u1">١ المقدمة والخلية</a>
+  <a href="#u2">٢ التقسيم والأوليات</a>
+  <a href="#u3">٣ المفلطحة</a>
+  <a href="#u4">٤ الإسطوانية</a>
+  <a href="#u5">٥ الحلقية</a>
+  <a href="#u6">٦ الرخويات</a>
+  <a href="#u7">٧ مفصليات الأرجل</a>
+  <a href="#u8">٨ شوكيات الجلد</a>
+  <a href="#u9">٩ نصف الحبليات</a>
+  <a href="#u10">١٠ الحبليات</a>
+  <a href="#u11">١١ الأسماك</a>
+  <a href="#u12">١٢ البرمائيات</a>
+  <a href="#u13">١٣ الزواحف</a>
+  <a href="#u14">١٤ الثدييات والأرنب</a>
+  <a href="#cmp">المقارنات</a>
+  <a href="#nums">الأرقام</a>
+  <a href="#traps">الفخاخ</a>
+</nav>
+
+<!-- PLAN + INDEX -->
+<div class="sheet" id="plan">
+  <div class="sec"><div class="num wide">خطة</div><div><h2>خطة الليلة</h2><div class="sub">٤ مرات مرور، مش مرة واحدة</div></div></div>
+  <div class="grid2">
+    <div class="card"><b class="t">المرور الأول · ساعتين</b>اقرأ الوحدات ١→١٤ بالترتيب. كل وحدة صغيرة: الصفات المميزة، أمثلتها، وأهم رقم فيها. متقفش عند حاجة مش فاهمها، علّم عليها وكمّل.</div>
+    <div class="card"><b class="t">المرور الثاني · ساعة</b>صفحة المقارنات. دي اللي الأسئلة بتتولد منها: مين سيلوم حقيقي؟ مين خناث؟ مين الطور المعدي عنده إيه؟</div>
+    <div class="card"><b class="t">المرور الثالث · ٤٠ دقيقة</b>صفحة الأرقام. الأرقام بتتنسى أسرع حاجة، فخدها كلها مرة واحدة في الآخر.</div>
+    <div class="card"><b class="t">المرور الرابع · ٢٠ دقيقة</b>صفحة الفخاخ + خريطة المملكة. لو جالك سؤال «صح أم خطأ» فغالبًا هو واحد من الفخاخ دي.</div>
+  </div>
+  <div class="tip">◆ لو الوقت ضاق: خريطة المملكة + المقارنات + الأرقام + الفخاخ = ٨٠٪ من الدرجة. الوحدات للفهم والتفصيل.</div>
+  <h3 class="h">فهرس الملف</h3>
+  <div class="idx">
+    <a href="#u1"><span>١) مقدمة علم الحيوان والخلية</span><span>حسين · محاضرة ١</span></a>
+    <a href="#u2"><span>٢) تقسيم المملكة · الأوليات · الإسفنج · الجوفمعويات</span><span>حسين · محاضرة ٢</span></a>
+    <a href="#u3"><span>٣) الديدان المفلطحة</span><span>حسين · محاضرة ٣</span></a>
+    <a href="#u4"><span>٤) الديدان الإسطوانية (النيماتودا)</span><span>حسين · محاضرة ٤</span></a>
+    <a href="#u5"><span>٥) الديدان الحلقية</span><span>عبير</span></a>
+    <a href="#u6"><span>٦) الرخويات</span><span>عبير</span></a>
+    <a href="#u7"><span>٧) مفصليات الأرجل</span><span>عبير</span></a>
+    <a href="#u8"><span>٨) شوكيات الجلد</span><span>عبير</span></a>
+    <a href="#u9"><span>٩) نصف الحبليات</span><span>عبير</span></a>
+    <a href="#u10"><span>١٠) قبيلة الحبليات</span><span>هيثم · محاضرة ١</span></a>
+    <a href="#u11"><span>١١) الأسماك (غضروفية وعظمية والبلطي)</span><span>هيثم · محاضرة ٢</span></a>
+    <a href="#u12"><span>١٢) البرمائيات والضفدعة</span><span>هيثم · محاضرة ٢</span></a>
+    <a href="#u13"><span>١٣) الزواحف</span><span>هيثم · محاضرة ٣</span></a>
+    <a href="#u14"><span>١٤) الثدييات والأرنب</span><span>هيثم · محاضرة ٣</span></a>
+    <a href="#cmp"><span>المقارنات الكبرى</span><span>جداول</span></a>
+    <a href="#nums"><span>الأرقام والأمثلة</span><span>صفحة واحدة</span></a>
+    <a href="#traps"><span>فخاخ الامتحان كلها</span><span>صح/خطأ</span></a>
+    <a href="#qa"><span>أسئلة متوقعة — إجابة في سطر</span><span>سريعة</span></a>
+    <a href="#map"><span>خريطة المملكة الحيوانية</span><span>رسمة</span></a>
+  </div>
+</div>
+<!-- UNIT 1 -->
+<div class="sheet" id="u1">
+  <div class="sec"><div class="num">١</div><div><h2>مقدمة علم الحيوان والخلية</h2><div class="sub">حسين · المحاضرة ١</div></div></div>
+
+  <h3 class="h">تعريف ومصطلح</h3>
+  <ul>
+    <li><b>Zoology</b> فرع من علم الحياة <span class="latin">Biology</span>، يدرس التركيب والنشاط الحيوي (حركة، تغذية، إخراج، تكاثر)، وانتقال الصفات الوراثية، وأشكال الحياة الحيوانية وسلوكها وتطورها.</li>
+    <li>الكلمة يونانية: <span class="latin">zoion</span> = حيوان، <span class="latin">logos</span> = دراسة.</li>
+    <li>الحيوانات: غير ذاتية التغذية، قادرة على الحركة والاستجابة، مجموعة طبيعية من أصل مشترك في مملكة <span class="latin">Animalia</span>.</li>
+    <li>أصل الحيوانات: مستعمرات خلوية قديمة قبل <b>٦٠٠ مليون سنة</b>، نشأت في البحار ثم المياه العذبة والأرض والهواء، منها حر المعيشة ومنها متطفل.</li>
+  </ul>
+
+  <h3 class="h">العلماء — مين قال إيه</h3>
+  <div class="tblwrap"><table>
+    <thead><tr><th>العالم</th><th>اللي اشتهر بيه (نص المحاضرة)</th></tr></thead>
+    <tbody>
+      <tr><td>أرسطو (٣٨٤–٣٢٢ ق.م)</td><td>الأب الروحي للعلوم البيولوجية، قسّم الحيوانات بـ ٣ طرق، وألّف ٣ كتب (تاريخ الحيوانات – أجزاء الحيوانات – أجيال الحيوانات)</td></tr>
+      <tr><td>جالينوس (١٢٩–٢١٦)</td><td>سمّى علم التشريح <span class="latin">Anatomy</span> والفسيولوجي <span class="latin">Physiology</span> والباثولوجي <span class="latin">Pathology</span></td></tr>
+      <tr><td>الجاحظ (٧٧٦–٨٦٨ م)</td><td>رائد علم الحيوان عند العرب، «كتاب الحيوان» ٧ أجزاء</td></tr>
+      <tr><td>الرازي (٨٦٤–٩٢٣ م)</td><td>أول من ذكر الانتقال الوراثي بين الحيوانات</td></tr>
+      <tr><td>ابن رشد (١١٢٦–١١٩٨ م)</td><td>عارض نظرية أرسطو في البذرة والجنين</td></tr>
+      <tr><td>ابن النفيس (١٢١٣–١٢٨٨ م)</td><td>الدورة الدموية الصغرى (الرئوية)، وصف الأوعية التاجية، أثبت وجود بطينين</td></tr>
+      <tr><td>الدميري (١٣٤١–١٤٠٥ م)</td><td>«حياة الحيوان الكبرى» (جزئين) ووصف النمل الأبيض (الأرضة)</td></tr>
+      <tr><td>فيزاليوس (١٥١٤–١٥٦٤)</td><td>مؤسس علم التشريح البشري، كتاب تركيب جسم الإنسان في ٧ أجزاء</td></tr>
+      <tr><td>جسنر (١٥١٦–١٥٦٥)</td><td>موسوعة <span class="latin">Historia Animalium</span> في ٤ مجلدات، أول عمل حديث في علم الحيوان</td></tr>
+      <tr><td>هارفي (١٥٧٨–١٦٥٧)</td><td>مؤسس الفسيولوجي، اكتشف الدورة الدموية الكبرى، والقلب كمضخة</td></tr>
+      <tr><td>جون راي (١٦٢٧–١٧٠٥)</td><td>أول محاولة لتصنيف الكائنات، وأول من عرّف النوع <span class="latin">Species</span></td></tr>
+      <tr><td>ليفينهوك (١٦٣٢–١٧٢٣)</td><td>أبو الأحياء الدقيقة، ميكروسكوب بعدسة واحدة، الحيوانات المنوية وكريات الدم الحمراء، بكتيريا عصوية سنة <b>١٦٧٤</b></td></tr>
+      <tr><td>لينيوس (١٧٠٧–١٧٧٨)</td><td><span class="latin">Systema Naturae</span>، أنشأ علم التصنيف <span class="latin">Taxonomy</span> والتسمية العلمية الحديثة</td></tr>
+      <tr><td>داروين (١٨٠٩–١٨٨٢)</td><td>نظرية التطور بالانتخاب الطبيعي، «أصل الأنواع» <b>١٨٥٩</b></td></tr>
+    </tbody>
+  </table></div>
+  <div class="key"><b>أرسطو قسّم الحيوانات بـ ٣ طرق:</b> ١) الدم: ذات دم أحمر <span class="latin">Enaimia</span> (الفقاريات) وعديمة الدم <span class="latin">Anaimia</span> (اللافقاريات). ٢) بيئة المعيشة: أرضية – مائية – هوائية. ٣) الغذاء: لحوم – نبات – الاتنين.</div>
+  <div class="warn">◆ المحاضرة نفسها بتقول إن علم الوراثة الحديث «هدم» نظرية التطور وبتستشهد بأعداد الكروموسومات (إنسان ٤٦ – قرود ٤٨ – غنم ٥٤ – حصان ٦٦ – كلب ٧٨). <b>اكتب نص المحاضرة في الامتحان</b>، ومتعارضهاش مع اللي مكتوب.</div>
+
+  <h3 class="h">محطات واكتشافات</h3>
+  <ul>
+    <li><b>١٥٩٠</b> الميكروسكوب المركب — Jensen.</li>
+    <li><b>١٦٦٥</b> هوك أطلق لفظ الخلية <span class="latin">Cell</span> على وحدات الفلين.</li>
+    <li><b>١٨٣١</b> براون وصف النواة كجسم دائري.</li>
+    <li><b>١٨٤٠</b> بوركيني أطلق اسم البروتوبلازم <span class="latin">Protoplasm</span>.</li>
+    <li><b>١٩٤٦</b> الميكروسكوب الإلكتروني واتسعت الاكتشافات.</li>
+  </ul>
+
+  <h3 class="h">فروع علم الحيوان (١١ فرع)</h3>
+  <div class="grid3">
+    <div class="card"><b class="t">١. المورفولوجي <span class="latin">Morphology</span></b>الشكل الخارجي – التشريح – التشريح المقارن – الأنسجة – الخلية</div>
+    <div class="card"><b class="t">٢. الفسيولوجي <span class="latin">Physiology</span></b>وظائف أعضاء الجسم</div>
+    <div class="card"><b class="t">٣. التصنيف <span class="latin">Taxonomy</span></b>تعريف وتصنيف الحيوانات في مجموعات متجانسة</div>
+    <div class="card"><b class="t">٤. الطفيليات <span class="latin">Parasitology</span></b>الحيوانات الطفيلية</div>
+    <div class="card"><b class="t">٥. الأجنة <span class="latin">Embryology</span></b>من البويضة الملقحة حتى تمام الجنين</div>
+    <div class="card"><b class="t">٦. الوراثة <span class="latin">Genetics</span></b>انتقال الصفات بين الأجيال</div>
+    <div class="card"><b class="t">٧. البيئة <span class="latin">Ecology</span></b>الحيوان والبيئة وتأثير كل منهما</div>
+    <div class="card"><b class="t">٨. التطور <span class="latin">Evolution</span></b>منشأ الحياة والاختلافات</div>
+    <div class="card"><b class="t">٩. الغدد الصماء <span class="latin">Endocrinology</span></b>تأثير الإفرازات على الأنشطة</div>
+    <div class="card"><b class="t">١٠. السلوك <span class="latin">Ethology</span></b>السلوك في الظروف الطبيعية</div>
+    <div class="card"><b class="t">١١. التشوهات <span class="latin">Teratology</span></b>التشوهات الخلقية والنمو غير الطبيعي</div>
+    <div class="card"><b class="t">التعضّي <span class="latin">Organization</span></b>خلايا ← أنسجة ← أعضاء</div>
+  </div>
+
+  <h3 class="h">التسمية العلمية والمراتب</h3>
+  <ul>
+    <li><b>المزدوجة <span class="latin">Binomial</span> (لينيوس):</b> اسم الجنس <span class="latin">Genus</span> بحرف كبير + اسم النوع <span class="latin">Species</span> بحروف صغيرة، ويُكتب مائل أو مسطّر. مثال: <span class="latin">Homo sapiens</span>.</li>
+    <li><b>الثلاثية <span class="latin">Trinomial</span>:</b> مقطع ثالث للنوع الفرعي، مثال: <span class="latin">Felis leo leo</span>.</li>
+    <li><b>٧ مراتب من الأكبر للأصغر:</b> المملكة <span class="latin">Kingdom</span> ← القبيلة <span class="latin">Phylum</span> ← الصف <span class="latin">Class</span> ← الرتبة <span class="latin">Order</span> ← العائلة <span class="latin">Family</span> ← الجنس <span class="latin">Genus</span> ← النوع <span class="latin">Species</span>. وفي مراتب وسطية بـ تحت <span class="latin">Sub</span> أو فوق <span class="latin">Super</span>.</li>
+    <li><b>النوع:</b> الوحدة الأساسية للتقسيم — أفراد متطابقة قادرة على التزاوج وإنتاج أفراد خصبة. و<b>المملكة</b> أكبر مرتبة.</li>
+  </ul>
+  <div class="tip">◆ حيلة المحاضرة للترتيب الإنجليزي: <span class="latin">King Philip Came Over For Good Soup</span>.</div>
+
+  <h3 class="h">الخلية: بدائية ومتميزة النواة</h3>
+  <div class="tblwrap"><table>
+    <thead><tr><th>وجه المقارنة</th><th>غير مميزة النواة <span class="latin">Prokaryotic</span></th><th>مميزة النواة <span class="latin">Eukaryotic</span></th></tr></thead>
+    <tbody>
+      <tr><td>التنظيم</td><td>بسيط وبدائي</td><td>معقد</td></tr>
+      <tr><td>النواة</td><td>لا توجد نواة حقيقية (<span class="latin">Nucleoid DNA</span> حر في السيتوبلازم)</td><td>نواة حقيقية بغشاء نووي</td></tr>
+      <tr><td>الكروموسومات</td><td>لا توجد</td><td>الخيوط الكروماتينية تعمل كروموسومات</td></tr>
+      <tr><td>العضيات الغشائية</td><td>لا توجد (لا ER ولا جولجي ولا ميتوكوندريا) — يوجد ريبوسومات</td><td>توجد</td></tr>
+      <tr><td>التكاثر</td><td>انقسام أو انشطار، لا ميوزي ولا ميتوزي، والجنسي نادر</td><td>جنسي أو لاجنسي</td></tr>
+      <tr><td>الأمثلة</td><td>البكتيريا والطحالب الخضراء المزرقة (<span class="latin">Monera</span>)</td><td>الحيوانات والنباتات</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="h">الخلية الحيوانية وعضياتها</h3>
+  <ul>
+    <li>الخلية = غشاء البلازما + السيتوبلازم + النواة. <b>يغيب الجدار الخلوي السميك</b>. في جسم الإنسان البالغ <b>٢١٠</b> نوع خلية. أكبر خلية حيوانية <b>بيضة الطيور</b>، وأصغرها <b>طفيليات الدم الأولية</b>.</li>
+    <li><b>عمر الخلايا:</b> كريات بيضاء ١٣ يوم، كريات حمراء ١٢٠ يوم، خلايا الكبد ١٨ شهر، الخلايا العصبية ~١٠٠ سنة. وكل دقيقة تموت وتتولد ~٣ بلايين خلية.</li>
+    <li><b>غشاء البلازما:</b> ليبوبروتين، سمكه ٧٥–١٠٠ أنجستروم، اختياري النفاذية، يدخل بـ <span class="latin">Endocytosis</span> ويخرج بـ <span class="latin">Exocytosis</span>.</li>
+    <li><b>السيتوبلازم:</b> إكتوبلازم سطحي وأندوبلازم حبيبي، ويحتل نصف حجم الخلية.</li>
+  </ul>
+  <div class="grid2">
+    <div class="card"><b class="t">العضيات ووظيفة كل واحدة</b>
+      <ul>
+        <li><b>الشبكة الأندوبلازمية:</b> خشن عليه ريبوسومات ← تخليق البروتين ونقله؛ ناعم ← دهون وسكريات عديدة.</li>
+        <li><b>الريبوسومات:</b> مصانع البروتين، وحدتان، ٣–٣٠ على خيط <span class="latin">m-RNA</span>. الهيموجلوبين مثال.</li>
+        <li><b>الليسوسومات:</b> إنزيمات محللة تهضم الجزيئات الداخلة.</li>
+        <li><b>الميتوكوندريا:</b> إنتاج الطاقة = «بيوت الطاقة» / المراكز التنفسية.</li>
+        <li><b>جهاز جولجي:</b> اكتُشف ١٨٩٨ في الخلايا العصبية (كاميليو جولجي)، نقل وتحويل كيميائي، مهم في البنكرياس الإفرازي.</li>
+        <li><b>السنتروسوم:</b> جسمان أسطوانيان (سنتريول)، ينظم قطبي المغزل، <b>يغيب في الخلايا العصبية</b> لأنها لا تنقسم.</li>
+        <li><b>البلاستيدات:</b> في بعض الأوليات ذات التغذية النباتية فقط.</li>
+        <li><b>الفراغات:</b> منقبضة وغذائية في الأوليات.</li>
+        <li><b>الأهداب والأسواط:</b> نفس التركيب، تختلف في الطول.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">النواة</b>
+      <ul>
+        <li>مركز التحكم، بغشاء مزدوج (الغلاف النووي)، نواة واحدة عادة، وقد توجد نواتان (خلايا الكبد والطلائية السطحية)، وعدة أنوية في خلايا العظم، و<b>تغيب في كريات الدم الحمراء في الإنسان</b>.</li>
+        <li><b>مكوناتها ٤:</b> الغشاء النووي – النوية – الشبكة الكروماتينية – العصارة النووية.</li>
+        <li><b>مواقع النواة:</b> مركزية (العضلات القلبية والغدد العرقية) – قاعدية (الطلائية العمودية في الأمعاء) – طرفية (الدهنية والعضلات الهيكلية) – لامركزية (البلازما و<span class="latin">Monocytes</span>).</li>
+        <li>النوية: بروتين + <span class="latin">RNA</span>، تساعد في تكوين الريبوسومات.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<!-- UNIT 2 -->
+<div class="sheet" id="u2">
+  <div class="sec"><div class="num">٢</div><div><h2>تقسيم المملكة · الأوليات · الإسفنج · الجوفمعويات</h2><div class="sub">حسين · المحاضرة ٢</div></div></div>
+
+  <h3 class="h">معايير التقسيم التلاتة</h3>
+  <div class="grid3">
+    <div class="card"><b class="t">١) التناظر <span class="latin">Symmetry</span></b>
+      <ul>
+        <li><b>عديم:</b> الإسفنج.</li>
+        <li><b>كروي:</b> نادر في الحيوان — <span class="latin">Volvox</span>، البيض، بداية الجنين.</li>
+        <li><b>دائري/شعاعي:</b> الجوفمعويات (هيدرا، قنديل، شقائق النعمان) ويرقات شوكيات الجلد.</li>
+        <li><b>جانبي:</b> الحلقيات والمفصليات والحبليات — يسهّل الحركة الانسيابية والاتجاهية.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">٢) الطبقات الجنينية</b>
+      <ul>
+        <li>الإكتودرم ← العصبي والجلد. الإندودرم ← الهضمي وملحقاته. الميزودرم ← العضلات والحركة والإخراج والتناسل.</li>
+        <li><b>عديمة الطبقات:</b> الإسفنجيات.</li>
+        <li><b>ثنائية:</b> الجوفمعويات (بينهما ميزوجليا).</li>
+        <li><b>ثلاثية:</b> من المفلطحة لحد الحبليات.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">٣) فراغ الجسم <span class="latin">Coelom</span></b>
+      <ul>
+        <li><b>عديم السيلوم:</b> المفلطحة (ميزودرم مليان خلايا برانشيمية).</li>
+        <li><b>سيلوم كاذب:</b> الإسطوانية — بين الميزودرم والإندودرم وغير مبطن بنسيج طلائي.</li>
+        <li><b>سيلوم حقيقي:</b> الرخويات والحلقيات والمفصليات وما بعدها — داخل الميزودرم ومبطن بالغشاء البريتوني <span class="latin">Peritoneum</span>.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="key">وظائف السيلوم: وسادة للأعضاء تحميها من الصدمات، وتسهّل حركة وانحناء الجسم. وهو أهم محور لتقسيم الثلاثية الطبقات.</div>
+
+  <h3 class="h">تقسيم المملكة</h3>
+  <ul>
+    <li><b>تحت مملكة وحيدة الخلية <span class="latin">Protozoa</span>:</b> جسم من خلية واحدة أو كتلة بروتوبلازم، تُسمّى <span class="latin">Acellular</span>، منها فردي ومنها مستعمرات. وتشمل قبيلة الأوليات.</li>
+    <li><b>تحت مملكة عديدة الخلايا <span class="latin">Metazoa</span>:</b> تبدأ من الزيجوت وتنقسم لتكوّن الأنسجة. و٩ قبائل: المساميات – الجوفمعويات – المفلطحة – الإسطوانية – الحلقية – الرخويات – مفصليات الأرجل – شوكيات الجلد – الحبليات.</li>
+  </ul>
+
+  <h3 class="h">قبيلة الأوليات <span class="latin">Protozoa</span></h3>
+  <ul>
+    <li>خلية واحدة تقوم بكل الوظائف، مجهرية، تفضل البيئات الرطبة. فسيولوجيًا وحدة مستقلة، ومورفولوجيًا تشبه خلية من حيوان عديد الخلايا.</li>
+    <li><b>المستعمرات:</b> حقيقية (أفراد متصلة بقنوات بروتوبلازمية) أو كاذبة <span class="latin">Pseudocolony</span> (سيقان مادة غير حية).</li>
+    <li><b>التنفس:</b> بالانتشار من جدار الجسم. <b>الإخراج:</b> فتحة مؤقتة أو دائمة <span class="latin">Cytogene</span> + الفجوة المنقبضة.</li>
+    <li><b>في التربة:</b> تنتشر في الطبقة السطحية وتقل بالعمق، وتنشط بزيادة الرطوبة، والتربة الخصبة فيها أنواع أكثر.</li>
+    <li><b>الحركة:</b> أسواط (١–٨، وقد يمتد على <span class="latin">Undulating membrane</span>) – أهداب – أقدام كاذبة – خيوط بروتوبلازمية <span class="latin">Myonemes</span> منقبضة.</li>
+    <li><b>التغذية:</b> ذاتية (اليوجلينا) وغير ذاتية بحويصلة غذائية. <b>الإخراج الإسموزي:</b> الفجوة المنقبضة (في الأميبا بلا مكان محدد، وفي البراميسيوم تحت الغشاء).</li>
+    <li><b>التكاثر:</b> لاجنسي (ثنائي – عديد – تبرعم) وجنسي (جاميطات متشابهة/غير متشابهة، اقتران كما في البراميسيوم). <b>لا يوجد تطور جنيني</b>.</li>
+    <li><b>التحوصل <span class="latin">Encystment</span>:</b> بسبب قلة الغذاء أو الجفاف أو الضغط الأسموزي أو الحرارة، بسحب الأهداب والأسواط وإفراز جدار مقاوم من جهاز جولجي.</li>
+  </ul>
+
+  <h4>الصفوف الأربعة (حسب عضو الحركة)</h4>
+  <div class="tblwrap"><table>
+    <thead><tr><th>الصف</th><th>عضو الحركة</th><th>أمثلة</th><th>الأمراض والنقاط</th></tr></thead>
+    <tbody>
+      <tr><td><b>الأميبيات</b> <span class="latin">Sarcodina</span></td><td>أقدام كاذبة</td><td><span class="latin">Amoeba proteus</span> (حرة) – <span class="latin">Entamoeba histolytica</span> – <span class="latin">E. gingivalis</span></td><td>دوسنتاريا أميبية تصيب الأمعاء الغليظة وتُكوّن خراجات وتحلل في الكبد، وتنتقل ببلع الحويصلات أو بالذباب. أميبا الفم تسبب <span class="latin">Pyorrhea</span> و٥٪ من فوق الأربعين مصابين.</td></tr>
+      <tr><td><b>السوطيات</b> <span class="latin">Mastigophora</span></td><td>أسواط</td><td><span class="latin">Euglena viridis</span> – <span class="latin">Volvox aureus</span> – <span class="latin">Trichomonas</span> – <span class="latin">Giardia</span> – <span class="latin">Leishmania</span> – <span class="latin">Trypanosoma</span></td><td>الجيارديا تصيب ١٥٪ من سكان العالم والأطفال خاصة. الليشمانيا ناقلها ذباب الرمل <span class="latin">Phlebotomus</span>. مرض النوم <span class="latin">T. brucei</span> تنقله ذبابة تسي تسي.</td></tr>
+      <tr><td><b>الجرثوميات</b> <span class="latin">Sporozoa</span></td><td>لا توجد (متطفلة)</td><td><span class="latin">Eimeria stiedae</span> – <span class="latin">Plasmodium</span></td><td>الأيميريا: كوكسيديا كبدية في الأرانب، <b>عائل واحد</b>، الطور المعدي أوؤسيست فيه ٤ سبوروزويتات، سجّلها ليفينهوك. البلازموديوم: عائلان (أنثى أنوفيلس ثم الإنسان)، الطور المعدي سبوروزويت.</td></tr>
+      <tr><td><b>الهدبيات</b> <span class="latin">Ciliophora</span></td><td>أهداب</td><td><span class="latin">Paramecium</span> – <span class="latin">Vorticella</span> – <span class="latin">Balantidium coli</span></td><td>نواتان (كبيرة خضرية وصغيرة تناسلية). البلانتيديوم هو الهدبي المرضي الوحيد للإنسان: الطور المعدي حويصلات، والمصدر الماء الملوث، يعيش في القولون والأعور، ١٪ من سكان العالم.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="warn">◆ اليوجلينا: مغزلية، بلعوم قمعي وسوط واحد، بقعة عينية حمراء، برامليوم مخزن، فراغ خزان، تغذية نباتية. والفولفوكس: مستعمرة كروية، جاميطات مذكرة بسوطين ومؤنثة بلا أسواط وتبقى ملتصقة.</div>
+
+  <h3 class="h">قبيلة المساميات (الإسفنجيات) <span class="latin">Porifera</span></h3>
+  <ul>
+    <li><b>٥٠٠٠ نوع بحري و١٥٠ نوع ماء عذب</b>، مختلفة الأشكال والألوان.</li>
+    <li><b>عديمة التناظر</b> (وبعض الأنواع لها شعاعي)، الجسم مجموعة خلايا في مادة جيلاتينية بها بلورات هيكلية (كالسيوم وسيليكا أو كولاجين)، وتتأثر بالبيئة جدًا.</li>
+    <li>الجسم شبكة قنوات ومسام تتيح تيار ماء للتغذية بالترشيح، ومنه التنفس والإخراج.</li>
+    <li>الأطوار الكاملة <b>ثابتة</b> <span class="latin">Sessile</span>، والمتحرك هو الأجنة فقط. <b>لا أجهزة إخراجية ولا تنفسية ولا عضلية ولا عصبية، ولا أنسجة أو أعضاء متخصصة.</b></li>
+    <li>توفّر مأوى لحيوانات أخرى (تكافل)، وبعض القشريات تزرع إسفنج على جسمها للاختفاء <span class="latin">Camouflage</span>.</li>
+  </ul>
+
+  <h3 class="h">قبيلة الجوفمعويات (اللاسعات) <span class="latin">Cnidaria</span></h3>
+  <ul>
+    <li><b>أكثر من ١٠٠٠٠ نوع</b>، معظمها بحري، في المناطق الساحلية والشعب المرجانية، مائية مفترسة، لا تصلح غذاءً للإنسان.</li>
+    <li><b>تناظر دائري + ثنائية الطبقات:</b> إكتودرم (بشرة) وإندودرم (معوي <span class="latin">Gastroderm</span>) وبينهما ميزوجليا. لا فراغ جسم، لكن <b>فراغ معوي</b> بفتحة واحدة تعمل فمًا وشرجًا (<span class="latin">Hypostome</span>) ومزودة بملامس.</li>
+    <li>الهضم خارج الخلايا في الفراغ المعوي + داخلها في الإندودرم. <b>لا جهاز عصبي مركزي</b> بل خلايا عصبية، وأعين بسيطة <span class="latin">Ocelli</span> وأعضاء توازن <span class="latin">Statocysts</span> وعضلات منقبضة.</li>
+    <li><b>خلايا لاسعة <span class="latin">Cnidocytes</span></b> للصيد والدفاع، و<b>تعدد الأشكال</b>: أنبولي <span class="latin">Polyp</span> مثبت وميدوزي <span class="latin">Medusa</span> سابح.</li>
+  </ul>
+  <div class="grid2">
+    <div class="card"><b class="t">صف الهيدرا <span class="latin">Hydrozoa</span></b>
+      <ul>
+        <li><b>هيدرا المياه العذبة:</b> طولها ٢–٣ سم، على بشرة أوراق النباتات المائية، قرص قدمي، هيبوستوم، ملامس ٦–٨، فراغ معوي، وبراعم كروية (مبيض أو خصية). تتغذى بالقشريات الدقيقة والحشرات. لاجنسي بالتبرعم، وجنسي بحوصلة تنطلق وتسكن الشتاء.</li>
+        <li><b>الأوبيليا:</b> مستعمرة متفرعة: جذر <span class="latin">Hydrorhiza</span> وساق <span class="latin">Hydrocaulus</span> وأنابيب <span class="latin">Zooids</span>، مغطاة بـ <span class="latin">Perisarc</span>. الجنسي بميدوزا تُنتج جاميطات، واليرقة <span class="latin">Planula</span> تثبت نفسها.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">صف قنديل البحر <span class="latin">Scyphozoa</span></b>
+      <ul>
+        <li>فنجانية بحرية، القطر يصل ٢٠ متر والملامس ٦٠–٧٠ متر (كما في المحاضرة)، ضحلة وعميقة.</li>
+        <li><b>٩٥–٩٦٪ من جسمه ماء</b>، يتحرك بانقباضات متناغمة، الأجناس منفصلة، الإخصاب داخلي دائمًا.</li>
+        <li>أمثلة: <span class="latin">Aurelia</span> و<span class="latin">Cassiopeia</span>.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="pen"><svg class="face" viewBox="0 0 48 48" fill="none"><path d="M17 7h14a3 3 0 0 1 3 3v18L24 43 14 28V10a3 3 0 0 1 3-3z" fill="#ffe8b0" stroke="#b08b2e" stroke-width="2"/><path d="M14 14h20" stroke="#b08b2e" stroke-width="2"/><path d="M21 36h6L24 43z" fill="#5b3a86"/><circle cx="20" cy="23" r="1.7" fill="#3a2a1a"/><circle cx="28" cy="23" r="1.7" fill="#3a2a1a"/><path d="M20.5 28.5c2 2 5 2 7 0" stroke="#3a2a1a" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg><div>لو السؤال قال «حيوان ثنائي الطبقات» اكتب <b>الجوفمعويات</b> فورًا، ولو قال «عديم الطبقات» اكتب <b>الإسفنج</b>. ولو قال «عديم التناظر» فبرضه الإسفنج.</div></div>
+</div>
+<!-- UNIT 3 -->
+<div class="sheet" id="u3">
+  <div class="sec"><div class="num">٣</div><div><h2>الديدان المفلطحة <span class="latin">Platyhelminthes</span></h2><div class="sub">حسين · المحاضرة ٣ — ٢٠٠٠٠+ نوع</div></div></div>
+
+  <h3 class="h">الصفات العامة (١٣ نقطة، دي اللي بتتحول لأسئلة)</h3>
+  <ul>
+    <li>أقل الديدان رقيًا، يُعتقد نشأتها من الجوفمعويات. الجسم منضغط من أعلى لأسفل (ورقة أو شريط)، من مليمترات لأمتار.</li>
+    <li><b>أول قبيلة يظهر فيها أعضاء وأجهزة متخصصة.</b></li>
+    <li>ثلاثية الطبقات – تناظر جانبي – <b>عديمة السيلوم</b> <span class="latin">Acoelomates</span>.</li>
+    <li><b>هضمي غير كامل:</b> يبدأ بالفم ولا ينتهي بالشرج، وقد يغيب في الشريطية.</li>
+    <li><b>إخراجي:</b> قنوات جانبية + <b>خلايا لهبية <span class="latin">Flame Cells</span></b> تنتهي بثقب إخراجي <span class="latin">Nephridiopore</span>.</li>
+    <li><b>عصبي بسيط:</b> زوج عقد أمامية + حبلان عصبيان + بقع عينية.</li>
+    <li><b>لا تنفس</b> (انتشار جلدي) و<b>لا جهاز دوري</b> و<b>لا هيكلي</b> (حركة بالعضلات أو الأهداب).</li>
+    <li>ظهور ما يشبه الرأس <span class="latin">Cephalization</span> وتراكيب تثبيت (<span class="latin">Suckers</span>) للمعيشة التطفلية.</li>
+    <li><b>خناث</b> ما عدا البلهارسيا، والإخصاب داخلي. المتطفلة لها عائل أو أكثر ودورة غير مباشرة.</li>
+  </ul>
+
+  <h3 class="h">الصفوف التلاتة</h3>
+  <div class="tblwrap"><table>
+    <thead><tr><th>وجه المقارنة</th><th>التربيلاريا <span class="latin">Turbellaria</span></th><th>الورقية <span class="latin">Trematoda</span></th><th>الشريطية <span class="latin">Cestoda</span></th></tr></thead>
+    <tbody>
+      <tr><td>المعيشة</td><td>حرة (غير متطفلة)</td><td>متطفلة</td><td>معوية إجبارية التطفل</td></tr>
+      <tr><td>الشكل</td><td>مفلطحة ٥ مم – نصف متر</td><td>كورقة نبات مبططة (<span class="latin">Flukes</span>)</td><td>شريطية: رأس <span class="latin">Scolex</span> + أسلات</td></tr>
+      <tr><td>التثبيت</td><td>بلا ممصات</td><td>ممصات</td><td>ممصات وخطاطيف في الرأس</td></tr>
+      <tr><td>الهضمي</td><td>قناة بسيطة، فم بطني، بلا شرج</td><td>موجود وغير كامل</td><td><b>غائب</b> — تغذية بالامتصاص</td></tr>
+      <tr><td>أمثلة</td><td><span class="latin">Planaria</span></td><td><span class="latin">Fasciola – Clonorchis – Heterophyes – Schistosoma</span></td><td><span class="latin">Taenia saginata – T. solium – Hymenolepis nana – Diphyllobothrium latum</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h4>١) التربيلاريا — البلاناريا <span class="latin">Planaria sp.</span></h4>
+  <ul>
+    <li>ماء عذب، تفترس ديدان وقشريات صغيرة، تتحرك بأهداب طلائية أو بانقباض العضلات، ولها <b>قدرة على التجدد</b>.</li>
+    <li>الطول ٣–١٥ مم، الطرف الأمامي أعرض بفصين جانبيين، زوج أعين، فم بيضاوي على الخط الوسطي البطني في الثلث الخلفي يليه الفتحة التناسلية.</li>
+    <li>القناة الهضمية ٣ أفرع (ردب أمامي وردبان خلفيان) تنتهي مسدودة. الإخراج قناتان طوليتان. <b>التطور مباشر.</b></li>
+  </ul>
+
+  <h4>٢) الورقية <span class="latin">Trematoda</span> — أطوار دورة الحياة</h4>
+  <div class="key"><b>الترتيب:</b> دودة كاملة ← بيضة ← ميراسيديوم ← أسبوروسيست ← ريديا ← سركاريا ← ميتاسركاريا. <b>الريديا والميتاسركاريا يغيبان في البلهارسيا، والطور المعدي فيها هو السركاريا.</b></div>
+  <div class="grid2">
+    <div class="card"><b class="t">الدودة الكبدية <span class="latin">Fasciola</span></b>
+      <ul>
+        <li><span class="latin">F. gigantica</span> دودة الماشية الكبدية، منتشرة في مصر ونادرًا تصيب الإنسان. و<span class="latin">F. hepatica</span> دودة الغنم الكبدية تصيب الأغنام والماعز. المرض: <b>تعفن الكبد <span class="latin">Liver rot</span></b>.</li>
+        <li>خنثى لكن تلقيح خلطي لا ذاتي، تعيش في القنوات المرارية.</li>
+        <li>الميراسيديوم يعيش ٢٤ ساعة فقط إن لم يجد القوقع الوسيط <span class="latin">Limnea</span>.</li>
+        <li>الماشية تبتلع الميتاسركاريا مع الحشائش، والدورة ~<b>٣–٤ شهور</b>.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">الكبدية الصينية <span class="latin">Clonorchis sinensis</span></b>
+      <ul>
+        <li>جنوب شرق آسيا، <b>٣ عوائل</b>: قوقع <span class="latin">Parafossarulus</span> ← أسماك <span class="latin">Cyprinidae</span> (ميتاسركاريا في القشور أو العضلات) ← الإنسان بالأسماك النيئة.</li>
+        <li>الدورة ~<b>٤ أسابيع</b> في الظروف المثالية.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">المتقزمة <span class="latin">Heterophyes heterophyes</span></b>
+      <ul>
+        <li><b>أصغر دودة مفلطحة تتطفل على الإنسان</b> (١–٢ مم)، في الأمعاء الدقيقة مدفونة في الخملات، ويعتقد أن <b>ثلث المصريين</b> مصابون.</li>
+        <li>العائل الأول قوقع <span class="latin">Pironella conica</span> (بحيرات المنزلة والبرلس ومريوط، مياه نصف ملحية)، والثاني سمك البوري أو البلطي، والنهائي الإنسان.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">البلهارسيا <span class="latin">Schistosoma</span></b>
+      <ul>
+        <li>مرض البلهارسيا، <b>٢٠٠ مليون</b> مصاب في أفريقيا وأمريكا الجنوبية والشرق الأدنى، و<b>١٣ نوعًا</b> في أفريقيا.</li>
+        <li>الاكتشاف: <b>تيودور بلهارس ١٨٥١</b> في مصر، وجد ذكورًا فقط أول الأمر ثم الإناث، وميّز نوعين من البويضات (بول وبراز).</li>
+        <li><b>الأجناس منفصلة</b>، والذكر يلتف مكوّنًا <b>قناة الاحتضان <span class="latin">Gynecophoral canal</span></b> للأنثى الأسطوانية.</li>
+        <li>الأنثى تضع <b>٣٠٠ بيضة/يوم</b>، والبيض هو الطور المسبب للأعراض (بول دموي، إسهال دموي، قروح، تليف كبد).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="tblwrap"><table>
+    <thead><tr><th>النوع</th><th>مكان وضع البيض</th><th>شكل البيضة</th><th>القوقع الوسيط</th></tr></thead>
+    <tbody>
+      <tr><td><span class="latin">S. haematobium</span></td><td>الأوردة البابية قرب المثانة</td><td>شوكية طرفية</td><td><span class="latin">Bulinus trancatus</span></td></tr>
+      <tr><td><span class="latin">S. mansoni</span></td><td>قرب المستقيم</td><td>شوكية جانبية</td><td><span class="latin">Biomphalaria alexandrina</span></td></tr>
+      <tr><td><span class="latin">S. japonicum</span></td><td>الصين واليابان — الديدان أصغر، البيض مع البراز</td><td>شوكية جانبية</td><td><span class="latin">Oncomelania hupensis</span></td></tr>
+      <tr><td><span class="latin">S. bovis</span></td><td>تصيب الماشية</td><td>—</td><td>قوقع <span class="latin">Bulinus</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h4>٣) الشريطية <span class="latin">Cestoda</span></h4>
+  <ul>
+    <li>أكثر من <b>١٠٠٠ نوع</b>، رأس <span class="latin">Scolex</span> بلا فم + عنق <span class="latin">Neck</span> خلاياه تنقسم دائمًا لتكوين الأسلات، طول الأسلة ٣–٥ مم وعددها <b>٢٠٠٠–٤٠٠٠</b>، وكل أسلة بعد الإخصاب بها ~<b>٥٠٠٠٠ بيضة</b>.</li>
+  </ul>
+  <div class="tblwrap"><table>
+    <thead><tr><th>النوع</th><th>العائل الوسيط / مكان الطور اليرقي</th><th>الطور المعدي</th><th>العدوى وأهم نقطة</th></tr></thead>
+    <tbody>
+      <tr><td><span class="latin">Taenia saginata</span> (الأبقار)</td><td>الأبقار — العضلات البين عضلية، إصابة <b>٢٠٪</b></td><td>الدودة المثانية <span class="latin">Cysticercus</span></td><td>لحم بقري غير مطهو. الطول &gt; ١٠ أمتار، ٤ ممصات <b>بلا خطاطيف</b>، ٢٠٠٠+ أسلة، وتصل للطور الكامل في ٢–٣ أسابيع</td></tr>
+      <tr><td><span class="latin">Taenia solium</span> (الخنزير)</td><td>الخنازير — و<b>الإنسان عائل وسطي ونهائي</b></td><td><span class="latin">Cysticercus</span></td><td>لحم خنزير غير مطهو، والأطوار اليرقية قد تصل للعضلات و<b>المخ والعين</b> — أخطر</td></tr>
+      <tr><td><span class="latin">Hymenolepis nana</span> (المتقزمة)</td><td>الحشرات والفئران (<b>٣٠٪</b> من الفئران حاملة)</td><td>البيض / اليرقة</td><td>تلوث الغذاء أو <b>عدوى ذاتية</b> أو حشرات، ١–٤ سم، تصيب الأطفال بشدة</td></tr>
+      <tr><td><span class="latin">Diphyllobothrium latum</span> (الأسماك)</td><td>القشريات والأسماك</td><td>أطوار يرقية في السمك</td><td>أسماك نيئة أو غير مطهية، الطول يصل <b>٢٠ سم</b> (كما في المحاضرة)</td></tr>
+    </tbody>
+  </table></div>
+  <div class="tip">◆ علامة الفرق: أي دودة ورقيّة = ممصات + هضمي غير كامل. أي شريطية = رأس بخطاطيف + <b>لا هضمي خالص</b>. وأي سؤال عن «الطور المعدي» في البلهارسيا = السركاريا.</div>
+</div>
+<!-- UNIT 4 -->
+<div class="sheet" id="u4">
+  <div class="sec"><div class="num">٤</div><div><h2>الديدان الإسطوانية (النيماتودا)</h2><div class="sub">حسين · المحاضرة ٤</div></div></div>
+
+  <h3 class="h">الصفات العامة</h3>
+  <ul>
+    <li>خيطية ممدودة، <b>غير مقسمة لحلقات</b>، ثلاثية الطبقات، متماثلة الجانبين، تعيش في كل البيئات.</li>
+    <li><b>سيلوم كاذب</b> <span class="latin">Pseudocoelomate</span> بين الميزودرم والإندودرم، ممتلئ بسائل (تجويف حول حشوي) ينشأ من البلاستيولا.</li>
+    <li><b>قناة هضمية كاملة:</b> فم ← بلعوم عضلي ← أمعاء طويلة غير عضلية ← مستقيم قصير ← شرج.</li>
+    <li><b>لا تنفس ولا جهاز دوري.</b> الإخراج: خلايا غدية أو جهاز قنوي، بثقب واحد خلف الفم.</li>
+    <li>جدار الجسم: جلد سميك ناعم + <b>طبقة عضلية طولية فقط</b> (لا دائرية) ← لذلك تتحرك حركات علوية وسفلية لا جانبية.</li>
+    <li>عصبي: حلقة حول المريء + ٦ أحبال أمامية و٦ خلفية.</li>
+    <li><b>الجنسان منفصلان عادة</b>، أعضاء تناسلية خيطية، بيض بغطاء سميك. الدورة مباشرة ونادرًا غير مباشرة (الفلاريا).</li>
+  </ul>
+
+  <h3 class="h">التقسيم حسب مكان التطفل</h3>
+  <div class="tblwrap"><table>
+    <thead><tr><th>وجه المقارنة</th><th>نيماتودا الأمعاء</th><th>نيماتودا الأنسجة</th></tr></thead>
+    <tbody>
+      <tr><td>مكان التطفل</td><td>الأمعاء</td><td>الأنسجة (أوعية ليمفاوية — تحت الجلد)</td></tr>
+      <tr><td>العائل الوسطي</td><td>لا يوجد</td><td>يوجد</td></tr>
+      <tr><td>الدورة</td><td>مباشرة</td><td>غير مباشرة</td></tr>
+      <tr><td>أمثلة</td><td><span class="latin">Ascaris – Ancylostoma – Enterobius – Trichinella</span></td><td><span class="latin">Wuchereria bancrofti – Onchocerca volvulus – Loa</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="h">نيماتودا الأمعاء</h3>
+  <div class="grid2">
+    <div class="card"><b class="t">الأسكارس <span class="latin">Ascaris lumbricoides</span></b>
+      <ul>
+        <li>من أكبر الديدان المعوية، في الأمعاء الدقيقة، في كل العالم ما عدا البارد والجاف. أنواع أخرى: <span class="latin">A. megalocephala</span> (خيول) و<span class="latin">A. suum</span> (خنازير).</li>
+        <li><b>الأنثى ٢٠–٣٥ سم والذكر ١٥–٣٠ سم</b>، الذكر نهايته مقوسة وبها شوكتا جماع.</li>
+        <li>على الجسم ٤ خطوط: قناتان إخراجيتان على الجانبين وحبلان عصبيان ظهري وبطني. الفم بثلاث شفيات عضلية.</li>
+        <li>الأنثى تضع <b>٢٠٠ ألف بيضة/يوم</b>، والبيض يبقى حيًا <b>٦ سنوات</b>. الطور المعدي: بيضة بها يرقة ثانية <span class="latin">Rhabditiform</span>.</li>
+        <li>الدورة: أمعاء ← دم/ليمف ← قلب ← رئتان ← قصبة ← بلعوم ← أمعاء. البلوغ بعد <b>٨–٩ أسابيع</b> من البلع (الدورة ~شهرين).</li>
+        <li>خطورتها: التهاب رئوي حاد بأعداد كبيرة، انسداد أمعاء، وخروج الديدان من الشرج أو البلعوم.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">الأنكلستوما <span class="latin">Ancylostoma duodenale</span></b>
+      <ul>
+        <li>أشد خطرًا من الأسكارس، في الأمعاء الدقيقة ملتصقة بالغشاء المخاطي وتمتص دمًا كثيرًا.</li>
+        <li>الذكر ١٠ مم والأنثى ١٣ مم، نهاية الأنثى مدببة والذكر جراب تناسلي عريض.</li>
+        <li>الأنثى <b>٢٥–٣٥ بيضة/يوم</b> (رقم المحاضرة — اكتبه كما هو)، والبيض يفقس في التربة في <b>٤٨ ساعة</b>.</li>
+        <li>الطور المعدي: يرقة <span class="latin">Filariform</span> تخترق الجلد (بين أصابع القدم) ← دم ← قلب ← رئة ← قصبة ← بلعوم ← أمعاء.</li>
+        <li>في الأطفال: تأخر نمو عقلي وبدني وإجهاد مستمر.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">الدودة الدبوسية <span class="latin">Enterobius vermicularis</span></b>
+      <ul>
+        <li>الأكثر شيوعًا رغم أنها لا تسبب أعراضًا خطيرة، في الأمعاء الغليظة والمستقيم والأعور. <b>٣٠٪ من الأطفال و١٦٪ من البالغين</b>.</li>
+        <li>الإناث تهاجر ليلًا لوضع البيض عند الشرج ← حكة ← البيض على الأظافر ← عدوى ذاتية. البيض يصبح معدٍ في <b>٦ ساعات</b>، ويتحمل الرطوبة أسبوعين.</li>
+        <li>الذكر يموت بعد التزاوج ويخرج مع البراز.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">التريكينا <span class="latin">Trichinella spiralis</span></b>
+      <ul>
+        <li>من أصغر الأنواع، تسبب <b><span class="latin">Trichinosis</span></b>، في الأمعاء الدقيقة للإنسان والخنازير والفئران.</li>
+        <li><b>تلد أفرادًا حية لا بيضًا</b>، تخترق الأمعاء والدم لتصل للعضلات الهيكلية.</li>
+        <li>العدوى: لحم خنزير غير مطهو به يرقات متحوصلة، وتنسلخ <b>٤ انسلاخات</b> في <b>٢–٧ أيام</b> لتصبح بالغة. العائل هنا وسطي ونهائي معًا.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="h">نيماتودا الأنسجة (الفلاريا)</h3>
+  <ul>
+    <li><b>٢٥٠ مليون</b> مصاب بالفلاريا في المناطق المدارية. الإناث تضع صغارًا <span class="latin">Microfilaria</span> وهي الطور المعدي، وتحتاج عائلًا وسطيًا.</li>
+  </ul>
+  <div class="tblwrap"><table>
+    <thead><tr><th>وجه المقارنة</th><th><span class="latin">Wuchereria bancrofti</span></th><th><span class="latin">Onchocerca volvulus</span></th></tr></thead>
+    <tbody>
+      <tr><td>مكان الدودة البالغة</td><td>القنوات والعقد الليمفاوية (كتل نتوئية، النصف السفلي من الجسم)</td><td>تحت الجلد (نتوءات)</td></tr>
+      <tr><td>عدد المصابين</td><td>أكثر من <b>١٢٠ مليون</b></td><td>حوالي <b>٣٠ مليون</b></td></tr>
+      <tr><td>الناقل</td><td>بعوض — في مصر <span class="latin">Culex pipiens</span>، يتغذى ليلًا</td><td>ذباب <span class="latin">Simulium spp.</span></td></tr>
+      <tr><td>المرض</td><td><b>داء الفيل <span class="latin">Elephantiasis</span></b></td><td><b>عمى الأنهار</b> — ثاني أسباب العمى بعد التراكوما</td></tr>
+      <tr><td>ملاحظات</td><td>الميكروفيلاريا في الدم من <b>١٠ مساءً إلى ٢ صباحًا</b></td><td>عمر الأنثى <b>١٥–١٨ سنة</b>، والدورة ~<b>٣٠ شهرًا</b>، وتنتشر في جنوب مصر (كما في المحاضرة)</td></tr>
+    </tbody>
+  </table></div>
+  <div class="pen"><svg class="face" viewBox="0 0 48 48" fill="none"><path d="M17 7h14a3 3 0 0 1 3 3v18L24 43 14 28V10a3 3 0 0 1 3-3z" fill="#ffe8b0" stroke="#b08b2e" stroke-width="2"/><path d="M14 14h20" stroke="#b08b2e" stroke-width="2"/><path d="M21 36h6L24 43z" fill="#5b3a86"/><circle cx="20" cy="23" r="1.7" fill="#3a2a1a"/><circle cx="28" cy="23" r="1.7" fill="#3a2a1a"/><path d="M20.5 28.5c2 2 5 2 7 0" stroke="#3a2a1a" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg><div>أسرع طريقة للفرق بين الأربعة: <b>الأسكارس</b> بيضة بتراب، <b>الأنكلستوما</b> يرقة بتخترق الجلد، <b>الدبوسية</b> ليل وحكة وعدوى ذاتية، <b>التريكينا</b> لحم خنزير وتلد يرقات حية.</div></div>
+</div>
+
+<!-- UNIT 5 -->
+<div class="sheet" id="u5">
+  <div class="sec"><div class="num">٥</div><div><h2>الديدان الحلقية <span class="latin">Annelida</span></h2><div class="sub">عبير</div></div></div>
+
+  <h3 class="h">الصفات العامة</h3>
+  <ul>
+    <li>أجسام مقسمة إلى <b>حلقات/عقل</b>، في المياه العذبة والمالحة وبعضها أرضي، والقليل متطفل خارجيًا.</li>
+    <li>ثلاثية الطبقات، <b>سيلوم حقيقي</b>، متماثلة الجانبين، <b>جلد غير كيتيني</b>.</li>
+    <li>عضلات جيدة: <b>دائرية وطولية</b>. قناة هضمية <b>كاملة</b> من الفم للشرج. عصبي: زوج عقد مخية.</li>
+    <li><b>جهاز دوري مقفل</b>، إخراج بـ<b>زوج نفريديا لكل عقلة</b>، تنفس بالانتشار (أرضية) أو بالخياشيم (مائية).</li>
+    <li>خناث أو أجناس منفصلة، النمو مباشر أو طور <span class="latin">Trochosphere</span>.</li>
+  </ul>
+  <div class="key">حيلة «ح-س-ق-م-د»: حلقات – سيلوم حقيقي – قناة هضمية كاملة – مقفل (دوري) – دائرية وطولية (عضلات).</div>
+
+  <h3 class="h">الصفوف التلاتة</h3>
+  <ul>
+    <li><b>قليلة الأشواك <span class="latin">Oligochaeta</span>:</b> دودة الأرض — أشواك قليلة غير محمولة على نتوءات، بلا لوامس، دائمًا خناث، <b>سرج <span class="latin">Clitellum</span></b>، بيض في شرنقة، <b>نمو مباشر بلا أطوار يرقية</b>.</li>
+    <li><b>عديدة الأشواك <span class="latin">Polychaeta</span></b> و<b>العلق <span class="latin">Hirudinea</span></b>. والأول والثاني يُعرفان بـ<span class="latin">Chaetopoda</span> = ذوات الأشواك.</li>
+  </ul>
+
+  <h3 class="h">دودة الأرض <span class="latin">Allolobophora caliginosa</span></h3>
+  <div class="grid2">
+    <div class="card"><b class="t">الشكل والأرقام</b>
+      <ul>
+        <li>ليلية النشاط في تربة رطبة خصبة، تتنفس بالجلد، الطول <b>١٥–٣٠ سم</b>، السطح الظهري أغمق.</li>
+        <li>الفم على الجانب البطني للعقلة الأولى، الشرج في العقلة الأخيرة.</li>
+        <li><b>السرج ٢٦–٣٤</b> (يختفي التعقيل وتكون البشرة غدية سميكة)، و<b>عرفا البلوغ ٣١–٣٣</b>.</li>
+        <li><b>قبل الفم <span class="latin">Prostomium</span> ليس عقلة</b>، والعقلة الأولى = حول الفم <span class="latin">Peristomium</span>.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">الفتحات</b>
+      <ul>
+        <li>الفم: العقلة ١. الشرج: الأخيرة.</li>
+        <li><b>♀ تناسلية على ١٤</b> (المبيضان في ١٣) و<b>♂ على ١٥</b> (الخصيتان في ١٠–١١).</li>
+        <li>المستودعات المنوية: بين ٩–١٠ و١٠–١١. الحلمات السفادية ٣ أزواج على ٩ و١٠ و١١.</li>
+        <li>الثقوب الظهرية بين العقل من ٨/٩ للنهاية (ترطيب الجلد وتوصيل السيلوم بالخارج).</li>
+        <li>ثقوب النفريديا: زوج على كل عقلة ما عدا الثلاث الأولى والأخيرة. الأشواك: <b>٤ أزواج</b> على كل عقلة ما عدا الأولى والأخيرة.</li>
+      </ul>
+    </div>
+  </div>
+  <h4>جدار الجسم والقطاع العرضي</h4>
+  <ul>
+    <li><b>من الخارج للداخل:</b> كيوتيكل رقيق ← بشرة (طلائية عمودية) ← عضلات دائرية ← عضلات طولية.</li>
+    <li>السيلوم: يفصل الجدار عن الأمعاء، يتصل بالخارج بالثقوب الظهرية، مبطن بطبقة سيلومية خارجية وطبقة حشوية صفراء حول الأمعاء، وبه سائل وكريات سيلومية.</li>
+    <li>الأمعاء محاطة بالخلايا الصفراء، وفي جدارها الظهري <b>الثنية المعوية <span class="latin">Typhlosole</span></b> (تزيد مساحة الامتصاص).</li>
+    <li><b>الحبل العصبي البطني مزدوج مصمت تحت الأمعاء</b>، والوعاء الظهري فوقها.</li>
+    <li><b>٤ أوعية دموية رئيسية:</b> ظهري (فوق الأمعاء) – تيفلوسولي (في الثنية) – بطني (أسفل الأمعاء) – تحت عصبي (أسفل الحبل العصبي).</li>
+  </ul>
+  <div class="tip">◆ «العصب في الأرض والدم في السما» — والحبل العصبي تحت الأمعاء. وترتيب الأوعية من فوق لتحت: ظهري ← تيفلوسولي ← بطني ← تحت عصبي.</div>
+</div>
+<!-- UNIT 6 -->
+<div class="sheet" id="u6">
+  <div class="sec"><div class="num">٦</div><div><h2>الرخويات <span class="latin">Mollusca</span></h2><div class="sub">عبير</div></div></div>
+
+  <h3 class="h">الصفات العامة</h3>
+  <ul>
+    <li>ثلاثية الطبقات، سيلومية، <b>أجسام رخوة غير مقسمة</b>. أغلبها بحري وبعضها عذب وقليل أرضي.</li>
+    <li>هضمي كامل أنبوبي + غدد. تنفس بالخياشيم (مائية) أو <b>فراغ البرنس كحجرة رئوية</b> (أرضية). إخراج بكلية أو كليتين.</li>
+    <li>الدوري: قلب عضلي <b>حجرتين أو ثلاث</b> + شرايين وأوردة، والصبغة <b>الهيموسيانين</b> ← الدم أزرق.</li>
+    <li>أجناس منفصلة وبعضها خناث، إخصاب داخلي أو خارجي، تطور مباشر أو بطور يرقي، ومعظمها بيوض.</li>
+    <li><b>الخطة العامة: صدفة + برنس <span class="latin">Mantle</span> + قدم <span class="latin">Foot</span></b>، وفراغ البرنس به أعضاء التنفس والشرج والكليتان، والبرنس هو اللي يفرز الصدفة.</li>
+    <li>أهمية: حلقات في السلاسل الغذائية البحرية، المحار واللؤلؤ، وقيمة غذائية وطبية.</li>
+  </ul>
+
+  <h3 class="h">الصفوف الخمسة</h3>
+  <div class="tblwrap"><table>
+    <thead><tr><th>الصف</th><th>أهم ما يميزه</th><th>مثال</th></tr></thead>
+    <tbody>
+      <tr><td><b>عديدات الألواح</b> <span class="latin">Polyplacophora</span></td><td>بلا رأس وبلا عيون، جسم منضغط بين صدفتين جانبيتين متمفصلتين ظهريًا ورباط ظهري، قدم إسفينية للحفر والالتصاق بالصخور</td><td>الكيتون</td></tr>
+      <tr><td><b>ثنائية الألواح</b> <span class="latin">Bivalvia</span></td><td>صدفتان، <b>بلا رأس</b>، قدم إسفينية، ندبات العضلات على السطح الداخلي، تغذية بالترشيح، الصدفة بروتين وكربوهيدرات وكربونات كالسيوم</td><td>المحار والأويستر</td></tr>
+      <tr><td><b>زورقية القدم</b> <span class="latin">Scaphopoda</span></td><td>صدفة أنبوبية مفتوحة الطرفين، قدم مدببة للحفر، لوامس مهدبة تجمع الغذاء</td><td>الأصداف السنية</td></tr>
+      <tr><td><b>البطنقدميات</b> <span class="latin">Gastropoda</span></td><td>رأس وقدم، صدفة لولبية، <b>٤ لوامس</b> والعينان على الزوج الخلفي الكبير، تنفس برئة، كتلة حشوية ملتفة (عديمة التماثل)</td><td>قوقع الحدائق <span class="latin">Helix aspera</span> — بزاقات البحر</td></tr>
+      <tr><td><b>الرأسقدميات</b> <span class="latin">Cephalopoda</span></td><td>أرقى الرخويات، جسم قمعي ببرنس عضلي وزعنفتين، <b>١٠ أذرع بمصات</b>، حركة نفاثة، كيس حبر، <b>دوري مقفل</b></td><td>الحبار والأخطبوط</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="h">نقاط بتتسأل في الصفوف</h3>
+  <div class="grid2">
+    <div class="card"><b class="t">المحار واللؤلؤ</b>
+      <ul>
+        <li>يدخل الماء من <b>المزراق الشهيقي</b> إلى تجويف البرنس ← يمر على الخياشيم (تبادل غازات + تصفية الغذاء بحركة هدبية) ← يخرج من <b>المزراق الزفيري</b>.</li>
+        <li><b>اللؤلؤة:</b> جسم غريب يستقر بين البرنس والصدفة فتفرز حوله طبقات صدفية. وأجود اللآلئ من أويستر شرق آسيا.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">قوقع الحدائق</b>
+      <ul>
+        <li>ليلي، ينزلق على مخاط من غدة في مقدم القدم، وفي الجو الجاف يفرز غطاءً مؤقتًا على فوهة الصدفة.</li>
+        <li>الصدفة كلسية ظهرية، الرأس به ٤ لوامس، الفم بطني أسفل الرأس، <b>الشرج على يمين الفتحة التنفسية</b>، والفتحة التنفسية في تجويف على ظهر الجانب الأيمن من الطوق <span class="latin">Collar</span>.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">الحبار والأخطبوط</b>
+      <ul>
+        <li>حركة نفاثة: سحب الماء لتجويف البرنس ثم دفعه بقوة من مزراق أنبوبي تحت العنق.</li>
+        <li><b>كيس الحبر</b> يتصل بالأمعاء ويطلق سائلًا داكنًا كستار دخان للهروب.</li>
+        <li>صدفة داخلية للصلابة، وعينان مميزتان، وأجناس منفصلة.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">اللي بيتنسى</b>
+      <ul>
+        <li>الدم أزرق لوجود <b>النحاس</b> في الهيموسيانين.</li>
+        <li>البرنس يعمل حاجتين: يفرز الصدفة + يكوّن فراغ التنفس والإخراج.</li>
+        <li>الدوري مفتوح في كل الرخويات <b>ما عدا الرأسقدميات</b>.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- UNIT 7 -->
+<div class="sheet" id="u7">
+  <div class="sec"><div class="num">٧</div><div><h2>مفصليات الأرجل <span class="latin">Arthropoda</span></h2><div class="sub">عبير — أكبر قبائل المملكة عددًا</div></div></div>
+
+  <h3 class="h">الصفات العامة</h3>
+  <ul>
+    <li>ثلاثية الطبقات، متماثلة الجانبين، سيلومية. الجسم مقسم لحلقات، وكل حلقة تحمل زوجًا أو أكثر من <b>زوائد مفصلية</b> تتحور لأجزاء فم أو قرون استشعار أو أرجل.</li>
+    <li><b>هيكل خارجي كيتيني</b> صلب ينسلخ مع الكبر. هضمي كامل. <b>دوري مفتوح</b>.</li>
+    <li>التنفس: خياشيم (مائية) – كتب رئوية (العقرب) – ثغور وقصبات هوائية (الحشرات).</li>
+    <li>الإخراج: <b>غدد خضراء</b> (الجمبري) – <b>غدد حرقفية</b> (العقرب) – <b>أنابيب ملبيجي</b> (الحشرات وعديدات الأرجل).</li>
+    <li>عصبي متطور: عقد تتحور لمخ + حبل بطني + أعضاء حس. أجناس منفصلة وبعضها خناث. <b>تبدل شكلي <span class="latin">Metamorphosis</span></b>.</li>
+  </ul>
+
+  <div class="tblwrap"><table>
+    <thead><tr><th>الصف</th><th>مناطق الجسم</th><th>الأرجل</th><th>التنفس</th><th>الإخراج</th><th>مثال</th></tr></thead>
+    <tbody>
+      <tr><td><b>عديدات الأرجل</b> <span class="latin">Myriapoda</span></td><td>رأس + جذع</td><td>زوج أو زوجان لكل حلقة</td><td>قصبات هوائية</td><td>ملبيجي</td><td>أم ٤٤ – الأيولس</td></tr>
+      <tr><td><b>الحشرات</b> <span class="latin">Insecta</span></td><td>رأس – صدر – بطن</td><td>٣ أزواج على الصدر + أجنحة</td><td>قصبات + ثغور</td><td>ملبيجي</td><td>الصرصار – النحل</td></tr>
+      <tr><td><b>العنكبوتيات</b> <span class="latin">Arachnida</span></td><td>رأس صدر + بطن</td><td>٤ أزواج (بلا قرون استشعار)</td><td>كتب رئوية / قصبات</td><td>حرقفية + ملبيجي</td><td>العقرب – العنكبوت – القراد</td></tr>
+      <tr><td><b>القشريات</b> <span class="latin">Crustacea</span></td><td>رأس – صدر – بطن</td><td>عديدة (مشي/سباحة)</td><td>خياشيم</td><td>غدد خضراء</td><td>الجمبري – السلطعون</td></tr>
+    </tbody>
+  </table></div>
+  <div class="tip">◆ عدد الأرجل: حشرة ٦ / عنكبوت ٨ / جمبري ١٠ / عديدات الأرجل مئات.</div>
+
+  <h3 class="h">عديدات الأرجل</h3>
+  <div class="grid2">
+    <div class="card"><b class="t">ذوات المائة رجل <span class="latin">Chilopoda</span></b>
+      <ul>
+        <li>برية مفترسة ليلية، الجسم <b>مفلطح</b>، من ١٥ إلى ١٨١ عقلة.</li>
+        <li>الرأس: قرنا استشعار + زوج فكوك أمامية + زوجان خلفية. الحلقة الأولى بها <b>مخالب مفصلية سامة</b>.</li>
+        <li>لكل حلقة <b>زوج واحد</b> من الأرجل. تتغذى على ديدان الأرض والحشرات. مثال: <span class="latin">Scolopendra</span> (أم ٤٤).</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">ذوات الألف رجل <span class="latin">Diplopoda</span></b>
+      <ul>
+        <li>الجسم <b>أسطواني</b>، آكلات عشب ومواد نباتية لينة وحيوانات ميتة.</li>
+        <li>كل حلقة <b>زوجان</b> من الزوائد ما عدا أول ٣–٤ حلقات بزوج واحد.</li>
+        <li>سلسلة غدد تُفرز سوائل كريهة الرائحة لطرد الأعداء. مثال: <span class="latin">Julus</span> (الأيولس).</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="h">الحشرات <span class="latin">Insecta</span></h3>
+  <ul>
+    <li><b>٣ مناطق:</b> رأس (زوج قرون استشعار + عيون بسيطة ومركبة + أجزاء فم) – صدر (٣ أزواج أرجل + زوج أو زوجان أجنحة) – بطن (غالبًا ١٠ حلقات + قرون شرجية وآلة وضع بيض).</li>
+    <li>هضمي كامل، دوري مفتوح، تنفس بقصبات تفتح بـ<b>الثغور التنفسية</b> على جانبي الحلقات الصدرية والبطنية، إخراج بملبيجي، عصبي: مخ + حبل بطني.</li>
+    <li>مثال الدراسة: الصرصار الأمريكي <span class="latin">Periplaneta americana</span>.</li>
+  </ul>
+
+  <h3 class="h">العنكبوتيات <span class="latin">Arachnida</span></h3>
+  <ul>
+    <li>الجسم منطقتان: <b>رأس صدر <span class="latin">Prosoma</span></b> (٦ حلقات) و<b>بطن <span class="latin">Opisthosoma</span></b> (١٣ حلقة تقريبًا، وقد ينتهي بتلسون). <b>لا قرون استشعار</b>، والعيون <b>بسيطة</b>، و٤ أزواج أرجل مشي.</li>
+    <li>أمامي: فكوك <span class="latin">Chelicerae</span> + ملامس <span class="latin">Pedipalps</span>. الرتب: العقارب – العناكب – القراد والحلم.</li>
+  </ul>
+  <div class="grid2">
+    <div class="card"><b class="t">العقرب <span class="latin">Buthus sp.</span></b>
+      <ul>
+        <li><b>Prosoma (٦):</b> درقة ظهرية بأعين بسيطة، كلابات + ملامس ملقطية كبيرة + ٤ أزواج أرجل.</li>
+        <li><b>Mesosoma (٧):</b> الغطاء والفتحة التناسلية على ١، <b>أمشاط على ٢</b>، و<b>٤ أزواج ثغور تنفسية على ٣–٦</b> تؤدي للكتب الرئوية.</li>
+        <li><b>Metasoma (٥):</b> الذيل، الشرج في نهايته، وينتهي بـ<b>تلسون</b> بشوكة وغدتين سامتين. ~٣٠٠ نوع، تنشط ليلًا.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">العناكب والقراد</b>
+      <ul>
+        <li><b>العناكب <span class="latin">Araneida</span>:</b> رأس صدر + بطن غير مقسم يفصل بينهما خصر، فكوك غير مقلمة تنتهي بغدة سامة، الملامس تتحور في الذكر لنقل المنوي، و<b>الغازلات</b> قرب نهاية البطن. مثال: <span class="latin">Lycosa</span>.</li>
+        <li><b>الحلم <span class="latin">Acarina</span>:</b> ميكروسكوبي، رأس كاذب <span class="latin">Gnathosoma</span> + جسم <span class="latin">Idiosoma</span>؛ أمثلة: <span class="latin">Tetranychus urticae</span> – <span class="latin">Dermanyssus gallinae</span> – <span class="latin">Dermatophagoides</span>.</li>
+        <li><b>القراد:</b> <b>اللين <span class="latin">Argasidae</span></b> بلا درقة والرأس الكاذب بطني والثغر بين الرجل ٣ و٤؛ <b>الجامد <span class="latin">Ixodidae</span></b> بدرقة <span class="latin">Scutum</span> (كاملة في الذكر وأمامية في الأنثى) والثغر خلف الرجل ٤. أمثلة: <span class="latin">Rhipicephalus – Boophilus – Hyalomma</span>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="h">القشريات <span class="latin">Crustacea</span></h3>
+  <ul>
+    <li>هيكل كيتيني ينسلخ، الجسم رأس وصدر وبطن، <b>زوجان من قرون الاستشعار</b>، أرجل عديدة بوظائف مختلفة (مشي – سباحة – تقطيع). تنفس بالخياشيم وإخراج بالغدد الخضراء.</li>
+    <li>الجمبري <b>يعوّض الأجزاء المبتورة</b> من أرجله. والأقسام: <span class="latin">Malacostraca</span> (الجمبري والسلطعون والكريل) – <span class="latin">Branchiopoda</span> – <span class="latin">Maxillopoda</span> (مجدافيات الأرجل) – <span class="latin">Ostracoda</span> (منذ ٥٠٠ مليون سنة، بصدفة من جزأين).</li>
+    <li><b>دورة حياة الجمبري:</b> بيضة (تحملها الأنثى تحت بطنها) ← <b>نوبليوس</b> ← نوبليوس تالية ← <b>ميسيس</b> ← ما بعد اليرقة ← شاب ← بالغ (يهاجر للأعماق ليتكاثر). واليرقة النوبليوس لها <b>٣ أزواج زوائد</b> فقط ولا تشبه البالغ.</li>
+  </ul>
+  <div class="warn">◆ ملاحظة الملف: اتبع «Classes» (٤ صفوف) كما في ملف القسم، لا «Sub Phylum». وفي شرائح العنكبوتيات مكتوب «عيون مركبة» لكن الصح في ملف القسم والرسومات <b>بسيطة</b> — اكتب بسيطة.</div>
+</div>
+<!-- UNIT 8 -->
+<div class="sheet" id="u8">
+  <div class="sec"><div class="num">٨</div><div><h2>شوكيات الجلد <span class="latin">Echinodermata</span></h2><div class="sub">عبير — ~٧٠٠٠ نوع، كلها بحرية</div></div></div>
+
+  <h3 class="h">الصفات العامة</h3>
+  <ul>
+    <li>كلها بحرية، هياكلها الجيرية معروفة كحفريات من العصر الكامبري. <b>هيكل داخلي <span class="latin">Endoskeleton</span></b> من صفائح جيرية (كربونات كالسيوم) تحمل أشواكًا تحيط بها بشرة رخوة ← وظيفة دفاعية.</li>
+    <li>البالغ <b>تماثل شعاعي بلا رأس ولا مخ</b>، واليرقة <b>جانبية</b> تسبح ثم تتحول.</li>
+    <li><b>أقدام أنبوبية <span class="latin">Tube feet</span></b> + <b>جهاز وعائي مائي</b> مغلق يعمل في الحركة والتغذية والتنفس.</li>
+    <li>عصبي: حلقة مركزية فوق الفم وأعصاب شعاعية بدون مخ. تنفس بـ<b>الخياشيم الجلدية</b>. إخراج ودوران بسيطان، والسائل السيلومي هو الناقل.</li>
+    <li>تكاثر جنسي (أجناس منفصلة، إخصاب خارجي غالبًا) ولاجنسي <b>بالتجدد</b>.</li>
+  </ul>
+  <div class="key"><b>٥ صفوف:</b> الزنبقيات <span class="latin">Crinoidea</span> – النجميات <span class="latin">Asteroidea</span> – الثعبانيات <span class="latin">Ophiuroidea</span> – القنفذيات <span class="latin">Echinoidea</span> – الخياريات <span class="latin">Holothuroidea</span>.</div>
+
+  <h3 class="h">نجم البحر <span class="latin">Asteroidea</span></h3>
+  <div class="grid2">
+    <div class="card"><b class="t">الشكل والحياة</b>
+      <ul>
+        <li>أكثر من <b>٢٠٠٠ نوع</b>، جسم مبطط و<b>٥ أذرع</b> سميكة (بعض الأنواع حتى ٤٠).</li>
+        <li>القرص المركزي فيه معظم الأعضاء. <b>السطح الظهري محدب وعليه الشرج</b>، و<b>السفلي (الفمي) يحمل الفم</b>.</li>
+        <li>مفترس: يخرج <b>المعدة القلبية</b> ليهضم المحار خارج الجسم ثم يسحبه.</li>
+        <li>أشواك قصيرة + <b><span class="latin">Pedicellariae</span></b> تشبه الملقط تحافظ على نظافة الجسم من الطفيليات والطحالب. والخياشيم الجلدية نتوءات ظهرية للتنفس.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">الجهاز الوعائي المائي — مسار الماء</b>
+      <ul>
+        <li>١) الصفيحة الغربالية <span class="latin">Madreporite</span> (قرص ظهري) ← ٢) القناة الحجرية <span class="latin">Stone canal</span> ← ٣) القناة الحلقية <span class="latin">Ring canal</span> حول الفم ← ٤) القنوات الشعاعية <span class="latin">Radial canals</span> في كل ذراع ← ٥) قنوات جانبية ← ٦) <b>الأمبولة <span class="latin">Ampulla</span></b> ثم القدم الأنبوبي.</li>
+        <li>انقباض الأمبولة يدفع الماء للقدم فتتمدد، والممصات القرصية تساعد على المشي والتشبث وفتح أصداف الفريسة.</li>
+      </ul>
+    </div>
+  </div>
+  <ul>
+    <li><b>الهضم:</b> فم ← معدة قلبية ← معدة بوابية ← أعورين في كل ذراع ← مستقيم ← شرج ظهري. وكل ذراع به زوج غدد هضمية وبراعم تناسلية.</li>
+    <li><b>الحواس:</b> بلا دماغ، حلقة حول الفم وأعصاب شعاعية، وبقعة عينية بسيطة في طرف كل ذراع.</li>
+    <li><b>لا قلب ولا دم حقيقي</b> — السائل السيلومي ينقل الغذاء والأكسجين.</li>
+  </ul>
+</div>
+
+<!-- UNIT 9 -->
+<div class="sheet" id="u9">
+  <div class="sec"><div class="num">٩</div><div><h2>نصف الحبليات <span class="latin">Hemichordata</span></h2><div class="sub">عبير — دودة البلوط</div></div></div>
+  <ul>
+    <li>مرتبطة بالحبليات، وتُعتبر <b>صلة الوصل</b> بين الحبليات واللافقاريات (وشوكيات الجلد).</li>
+    <li>بحرية رخوة دودية، في جحور على شكل <b>حرف U</b> في قيعان رملية أو طينية.</li>
+    <li><b>٣ مناطق:</b> خرطوم أمامي مرن <span class="latin">Proboscis</span> ← طوق قصير <span class="latin">Collar</span> ← جذع طويل <span class="latin">Trunk</span>. الفم على الناحية البطنية للخرطوم عند قاعدته.</li>
+    <li>الجذع ٣ مناطق: أمامية بفتحات خياشيم، ثم تناسلية، ثم بطنية بها الأمعاء. الشرج في آخر الجذع.</li>
+    <li><b>غير مقسم لحلقات</b>، وبه <b>حبل ظهري</b> وحبل عصبي ظهري. اليرقات تشبه يرقات شوكيات الجلد ← سبب الربط.</li>
+    <li>أجناس منفصلة، وأحيانًا تبرعم. مثال: <span class="latin">Balanoglossus sp.</span></li>
+  </ul>
+  <div class="tip">◆ «ج-ط-خ»: جذع ← طوق ← خرطوم (من الخلف للأمام).</div>
+</div>
+
+<!-- UNIT 10 -->
+<div class="sheet" id="u10">
+  <div class="sec"><div class="num">١٠</div><div><h2>قبيلة الحبليات <span class="latin">Chordata</span></h2><div class="sub">هيثم · المحاضرة ١</div></div></div>
+
+  <h3 class="h">الصفات الستة</h3>
+  <ul>
+    <li>تضم الفقاريات (أسماك، برمائيات، زواحف، طيور، ثدييات) + الحبليات الأولية. <b>أرقى القبائل</b> وتلي شوكيات الجلد في سلم التطور.</li>
+    <li>متماثلة الجانبين، ثلاثية الطبقات، سيلومية.</li>
+    <li><b>١) الحبل الظهري <span class="latin">Notochord</span>:</b> تحت الحبل العصبي مباشرة، وظيفته هيكلية (ترتبط به العضلات)، مرن لأن خلاياه بها فراغات بسائل غليظ. يبقى في الأولية، ويختفي في العليا ويحل محله <b>الجمجمة والعمود الفقري</b>.</li>
+    <li><b>٢) الحبل العصبي الظهري المجوف:</b> أنبوبة بقناة مركزية <span class="latin">Central canal</span> تنشأ من انغماد الاكتودرم، ومقدمتها تنتفخ = المخ. <b>في اللافقاريات: بطني مصمت.</b></li>
+    <li><b>٣) الثقوب الخيشومية:</b> في جدار البلعوم، تدعمها عوارض. دائمة في الأسماك، وجنينية تختفي في الأرضيات وتحل الرئة محلها. <b>لا توجد في اللافقاريات.</b></li>
+    <li><b>٤) جهاز دوري مغلق:</b> القلب <b>بطني</b> في الحبليات وظهرية في اللافقاريات. الدم في الوعاء الظهري من الأمام للخلف، وفي البطني من الخلف للأمام.</li>
+    <li><b>٥) الذيل بعد الشرج:</b> الشرج قبل النهاية الخلفية (في اللافقاريات العليا الشرج في آخر الجسم).</li>
+  </ul>
+
+  <h3 class="h">التقسيم (أساسه الحبل الظهري)</h3>
+  <div class="tblwrap"><table>
+    <thead><tr><th>وجه المقارنة</th><th>نصف حبليات</th><th>ذيل حبليات</th><th>رأس حبليات</th><th>الفقاريات</th></tr></thead>
+    <tbody>
+      <tr><td>مكان الحبل الظهري</td><td>الجزء الأمامي فقط</td><td>منطقة الذيل (اليرقة)</td><td>طول الجسم من الرأس للذيل</td><td>يمتد لمنتصف المخ ثم يحل محله العمود الفقري</td></tr>
+      <tr><td>المثال</td><td><span class="latin">Balanoglossus</span></td><td><span class="latin">Ascidia</span> (الأسيديا)</td><td><span class="latin">Amphioxus</span> (السهيم)</td><td>الأسماك، الطيور، الثدييات…</td></tr>
+      <tr><td>الرقي</td><td>أولية</td><td>أولية</td><td>أولية</td><td>راقية</td></tr>
+      <tr><td>أهم ما يميزه</td><td>خرطوم · طوق · جذع</td><td>غلالة + بلعوم شبكي</td><td>نموذجي، ٥–٧ سم</td><td>مخ كبير + جمجمة</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="h">تحت القبائل بالتفصيل</h3>
+  <div class="grid2">
+    <div class="card"><b class="t">نصف حبليات</b>خرطوم – طوق – جذع، الحبل الظهري أمامي فقط. <span class="latin">Balanoglossus</span>: من ٢–٣ سم إلى ٢٫٥ متر، يحفر بالخرطوم في الرمل، والفم مفتوح دائمًا يفصل الغذاء. جنسان منفصلان وإخراج بالنفريدات.</div>
+    <div class="card"><b class="t">ذيل حبليات — الأسيديا</b>بحرية مثبتة غالبًا، فرادى أو مستعمرات بالتبرعم. البالغ <b>كيس بغلالة <span class="latin">Tunic</span></b> بفتحتين: فمية يدخل منها الماء وبهوية يخرج منها، وبلعوم شبكي بثقوب <span class="latin">Stigmata</span>. <b>الحبل والعصب والخياشيم في اليرقة فقط</b> ثم تضمر.</div>
+    <div class="card"><b class="t">رأس حبليات — الأمفيوكس</b><span class="latin">Amphioxus lanceolatus</span>: سهمي مدبب الطرفين، <b>٥–٧ سم</b>، مدفون في الرمل لا يبرز إلا الفم، جلده نصف شفاف، وله <b>٤ زعانف</b> (ظهرية وذيلية وبطنية وجانبية) لكنها ضعيفة فلا يسبح بنشاط. حبليات أولية نموذجية بالصفات الثلاث كاملة.</div>
+    <div class="card"><b class="t">الفقاريات — الهيكل</b>~<b>٢٠٠٠٠ نوع</b>. الحبل الظهري جنيني ثم فقرات من <b>الميزودرم</b> تكوّن العمود الفقري، والمخ في صندوق الجمجمة <span class="latin">Cranium</span> الذي يتصل به المحافظ الشمية والبصرية والسمعية والفكوك والجهاز اللامي. زوجان من الأطراف. الجلد ومشتقاته: قشور (أسماك وزواحف) – غدد (برمائيات) – ريش (طيور) – شعر (ثدييات).</div>
+  </div>
+  <div class="grid2">
+    <div class="card"><b class="t">الأعصاب والغدد الصماء</b>
+      <ul>
+        <li><b>١٠ أزواج أعصاب مخية</b> في الدنيا و<b>١٢ زوجًا</b> في العليا (زواحف + طيور + ثدييات).</li>
+        <li>الأعصاب الشوكية بين الفقرات، ولكل عصب <b>جذر علوي حسي</b> و<b>سفلي محرك</b>.</li>
+        <li><b>السمبثاوي:</b> سلسلة عقد على جانبي الحبل، تنظّم النشاط <b>اللاإرادي</b>.</li>
+        <li>الغدد الصماء (درقية، نخامية، أدرينالية) تفرز هرمونات <b>بلا قنوات</b> تنتقل بالدم، وتتحكم في التحول الغذائي والنمو والتكاثر.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">أسئلة «علّل» الجاهزة</b>
+      <ul>
+        <li><b>يختفي الحبل الظهري في العليا؟</b> لأن العمود الفقري والجمجمة أقدر على حفظ كيان الجسم.</li>
+        <li><b>العصب أنبوبي؟</b> لأنه ينشأ من انغماد الاكتودرم فتتكون أنبوبة لها قناة مركزية.</li>
+        <li><b>تختفي الثقوب الخيشومية في الأرضيات؟</b> لأنها تتنفس بالرئات.</li>
+        <li><b>ضم ذيل حبليات للحبليات؟</b> لأن يرقاتها فقط بها حبل ظهري وعصبي وخياشيم.</li>
+        <li><b>نصف حبليات حلقة وصل؟</b> حبل ظهري وعصبي ظهري + يرقات تشبه يرقات شوكيات الجلد.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="pen"><svg class="face" viewBox="0 0 48 48" fill="none"><path d="M17 7h14a3 3 0 0 1 3 3v18L24 43 14 28V10a3 3 0 0 1 3-3z" fill="#ffe8b0" stroke="#b08b2e" stroke-width="2"/><path d="M14 14h20" stroke="#b08b2e" stroke-width="2"/><path d="M21 36h6L24 43z" fill="#5b3a86"/><circle cx="20" cy="23" r="1.7" fill="#3a2a1a"/><circle cx="28" cy="23" r="1.7" fill="#3a2a1a"/><path d="M20.5 28.5c2 2 5 2 7 0" stroke="#3a2a1a" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg><div>ثبتت في دماغك: <b>«حبليات = حبل»</b>. ولو السؤال قال «حلقة الاتصال» فهي <b>نصف حبليات</b>، ولو قال «حبليات أولية نموذجية» فهي <b>رأس حبليات</b>.</div></div>
+</div>
+<!-- UNIT 11 -->
+<div class="sheet" id="u11">
+  <div class="sec"><div class="num">١١</div><div><h2>الأسماك</h2><div class="sub">هيثم · المحاضرة ٢</div></div></div>
+
+  <h3 class="h">صف الأسماك — الصفات المميزة</h3>
+  <ul>
+    <li><b>١)</b> تنفس بالخياشيم الغنية بالشعيرات، وتبقى مدى الحياة. <b>٢)</b> الحركة بالزعانف: مزدوجة (صدرية وحوضية) وفردية (ظهرية وذيلية وأحيانًا بطنية)، تدعمها أشعة من الأدمة. القشور: مينائية في الغضروفية وعظمية في العظمية.</li>
+    <li><b>٣)</b> القلب على شكل <b>حرف S</b>: أذين + بطين + جيب وريدي + مخروط شرياني.</li>
+    <li><b>٤)</b> <b>خط جانبي</b> حساس: قناة طولية في البشرة بها انتفاخات حسية متصلة بالجهاز العصبي، تميّز تغيّر الضغط.</li>
+    <li><b>٥)</b> <b>مثانة هوائية</b> في العظمية: كيس من القناة الهضمية، بتغيّر حجم الغاز تغوص وتطفو بمجهود أقل.</li>
+    <li><b>٦)</b> الأجناس منفصلة عادة، بيض يُخصّب في الماء، وبعضها تلد أجنّة حية.</li>
+  </ul>
+
+  <h3 class="h">الغضروفية <span class="latin">Chondrichthyes</span> × العظمية <span class="latin">Osteichthyes</span></h3>
+  <div class="tblwrap"><table>
+    <thead><tr><th>وجه المقارنة</th><th>الغضروفية</th><th>العظمية</th></tr></thead>
+    <tbody>
+      <tr><td>الهيكل</td><td>غضروفي لا يتعظم (قد تترسب أملاح كالسيوم)</td><td>عظمي، فقرات واضحة، بقايا حبل ظهري غالبًا</td></tr>
+      <tr><td>الجلد</td><td>سميك بقشور قرصية وغدد مخاطية</td><td>غدد مخاطية وقشور أدمية (بعضها عارٍ)</td></tr>
+      <tr><td>الفم</td><td><b>بطني</b>، أسنان كثيرة مينائية، فتحتا الأنف <b>غير متصلتين</b> بالفم، وفكان علوي وسفلي</td><td><b>طرفي</b> غالبًا، فكوك كاملة تتمفصل مع الجمجمة، كيسان شميان ظهريان، عيون كبيرة <b>بلا جفون</b></td></tr>
+      <tr><td>الخياشيم</td><td><b>٥–٧ أزواج</b>، لكل خيشوم فتحته الخاصة</td><td>في <b>غرفة عامة يغطيها غطاء</b> <span class="latin">Operculum</span></td></tr>
+      <tr><td>القلب</td><td>غرفتان + جيب وريدي + مخروط شرياني، <b>دم وريدي فقط</b></td><td>غرفتان بدم وريدي + <b>٤ أزواج أقواس أورطية</b></td></tr>
+      <tr><td>المثانة الهوائية</td><td><b>لا توجد</b></td><td>عادة توجد (عوم)</td></tr>
+      <tr><td>الذيل</td><td>—</td><td>متماثل الفصين</td></tr>
+      <tr><td>أخرى</td><td>١٠ أزواج أعصاب رأسية، دم بارد، إخصاب <b>داخلي</b>، المناسل مزدوجة وتفتح في المجمع، بيّاضة أو بيّوضة ولودة</td><td>١٠ أزواج أعصاب رأسية، كرات حمراء بيضاوية بنواة</td></tr>
+    </tbody>
+  </table></div>
+  <div class="key"><b>الغضروفية تتقدم على اللافكيات في ٤ حاجات (ق-ز-ف-ت):</b> قشور + زوجان من الزعانف الجانبية + فكوك متحركة بأسنان مينائية + أعضاء تكاثر مزدوجة بقنوات.</div>
+  <div class="tip">◆ أطوال الغضروفية: كلب السمك <span class="latin">Squalus</span> <b>١ متر</b> — معظم القروش <b>٢٫٤ م</b> — القرش الحوت <span class="latin">Rhincodon typus</span> <b>١٣ مترًا</b> (أكبر الفقاريات الحية عدا بعض الحيتان).<br>
+  أطوال العظمية: الجوبي الفلبيني <b>١٠ مم</b> (الأصغر) — معظم الأسماك أقل من متر — الهاليبوت <b>٢٫٧ م</b> — سمكة الشمس (موال) <b>٩٠٠ كجم</b>.</div>
+
+  <h3 class="h">البلطي النيلي <span class="latin">Tilapia nilotica</span></h3>
+  <div class="grid2">
+    <div class="card"><b class="t">الشكل الخارجي</b>
+      <ul>
+        <li>٣ مناطق: رأس + جذع + ذيل، منضغط الجانبين، قشور دائرية.</li>
+        <li><b>زعانف مزدوجة:</b> صدريتان وحوضيتان. <b>مفردة:</b> ظهرية طويلة + شرجية (بطنية) + ذيلية. المجموع <b>٧ زعانف</b>.</li>
+        <li>الفم طرفي بأسنان صغيرة حادة، وزائدتان غشائيتان تفتحانه وتغلقانه أثناء التنفس. فتحتا الأنف أعلى الفم. عينان كبيرتان <b>بلا جفون</b>. خطان جانبيان.</li>
+        <li>على الناحية البطنية: الشرج ثم <b>الفتحة البولية التناسلية واحدة في الذكر</b>، أما الأنثى فالتناسلية منفصلة عن البولية.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">الجهاز الدوري</b>
+      <ul>
+        <li>القلب في التامور: أذين + بطين + جيب وريدي، والأبهر البطني ينتفخ في بدايته = <b>البصيلة الشريانية</b>.</li>
+        <li><b>المسار:</b> جيب وريدي ← أذين ← بطين ← بصيلة ← أبهر بطني ← <b>٤ أوعية خيشومية واردة</b> ← خياشيم (تبادل غازات) ← <b>٤ أزواج صادرة</b> ← أبهر ظهري جانبي ← <b>حلقة رأسية</b> ← شرايين أمامية وأبهر ظهري متوسط ← الجسم ← <b>وريدان كبيران</b> ← الجيب الوريدي.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">التنفس</b>
+      <ul>
+        <li>الخياشيم في غرفة عامة بغطاء. الخيشوم = صف مزدوج من الخيوط، كل خيط به صفائح عرضية دقيقة بها شعيرات بين الشرايين الواردة والصادرة.</li>
+        <li>قوس خيشومي غضروفي + <b>أسنان خيشومية</b> تحمي الخيشوم من الجسيمات وتمنع مرور الطعام للخارج.</li>
+        <li><b>المضخة:</b> الغطاء مقفول والفم يتسع ← الماء يدخل (ماصة) ← الفم ينقبض بصمامات مقفولة والغرف تنقبض ← الماء يخرج من فتحتي الغطاء (كابسة).</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">ميكانيكية التيار المضاد</b>
+      <ul>
+        <li>الدم يسري في الصفائح <b>عكس</b> اتجاه الماء، فيقابل دائمًا ماءً غنيًا بالأكسجين ← <b>أكسجة كاملة</b>.</li>
+        <li>لو كان الاتجاه واحدًا لتوازن الأكسجين وتوقف أخذه مبكرًا.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="warn">◆ الرسمة الداخلية: القلب خلف الخياشيم، والمثانة الهوائية أعلى القناة الهضمية. الأسماء اللي بتتسأل: <span class="latin">gills, heart, liver, stomach, intestine, swim bladder, kidney, gonad, urinary bladder, anus, brain, spinal cord, gill arch, gill raker, gill filaments</span>.</div>
+</div>
+
+<!-- UNIT 12 -->
+<div class="sheet" id="u12">
+  <div class="sec"><div class="num">١٢</div><div><h2>البرمائيات والضفدعة</h2><div class="sub">هيثم · المحاضرة ٢</div></div></div>
+
+  <h3 class="h">البرمائيات × الأسماك</h3>
+  <div class="grid2">
+    <div class="card"><b class="t">مختلفة في (أ-ذ-ج-ف-ق)</b>
+      <ul>
+        <li><b>أ</b>صابع: طرف خماسي الأصابع + أذن وسطى.</li>
+        <li><b>ذ</b>يل: الزعنفة الذيلية لا تدعمها أشعة صلبة.</li>
+        <li><b>ج</b>لد: أملس خالٍ من القشور، وله وظيفة تنفسية.</li>
+        <li><b>ف</b>هقة: الجمجمة تتمفصل مع الفقرة الأولى <b>بنتوءين</b>.</li>
+        <li><b>ق</b>لب: <b>أذينان منفصلان</b> + بطين واحد + جيب وريدي ومخروط شرياني.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">متشابهة في</b>
+      <ul>
+        <li>صغارها تتنفس بالخياشيم وقد تكون لها زعانف فردية.</li>
+        <li>الخط الجانبي الحساس في الصغار.</li>
+        <li><b>١٠ أزواج</b> من الأعصاب الرأسية.</li>
+        <li>نشأت من سلف يشبه الأسماك في العصر <b>الديفوني</b>، وهي باكورة رباعيات الأقدام.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="h">صفات صف البرمائيات (٩)</h3>
+  <ul>
+    <li>جلد رطب غدي <b>بلا قشور</b> — زوجان من الأطراف (لا زعانف مزدوجة) وأصابع ٤–٥ — فتحتا الأنف <b>متصلتان</b> بتجويف الفم، عيون بجفون متحركة، طبلة الأذن خارجية، أسنان صغيرة، ولسان قابل للامتداد.</li>
+    <li>الهيكل معظمه عظم، والأضلاع إن وُجدت <b>غير متصلة بالقص</b>.</li>
+    <li>القلب: أذينان + بطين، كرات حمراء بيضاوية بنواة.</li>
+    <li>التنفس: خياشيم ورئتان وجلد وبطانة الفم، كلٌّ على حدة أو مجتمعة. أحبال صوتية في الضفادع.</li>
+    <li>١٠ أزواج أعصاب رأسية، دم بارد، إخصاب خارجي أو داخلي، غالبًا بيّوضة بطور يرقي مائي. المثال: <span class="latin">Bufo regularis</span>.</li>
+  </ul>
+
+  <h3 class="h">الضفدعة <span class="latin">Bufo regularis</span></h3>
+  <div class="grid2">
+    <div class="card"><b class="t">خارجيًا</b>
+      <ul>
+        <li>الرأس والجذع ملتحمان، جلد رطب ناعم، فم عرضي متسع، فتحتا أنف أفقيتان، عينان كبيرتان كرويتان، وخلف كل عين <b>طبلة الأذن <span class="latin">Tympanum</span></b>.</li>
+        <li><b>لكل عين ٣ جفون</b>، منها الغشاء الرامش <span class="latin">Nictitating membrane</span> الشفاف.</li>
+        <li><b>اليد ٤ أصابع (<span class="latin">Manus</span>) والرجل ٥ (<span class="latin">Pes</span>).</b></li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">الجلد</b>
+      <ul>
+        <li>بشرة وأدمة، يمتص الماء ويتنفس. <b>يتجدد كل شهر في الصيف</b> فينشق عند الظهر ويبتلعه الضفدع.</li>
+        <li>غدد مخاطية كثيرة صغيرة (ترطيب ولمعان)، و<b>غدد سامة</b> قليلة كبيرة بإفراز أبيض شبه قلوي لاذع.</li>
+        <li>التلوين: خلايا سوداء، خلايا صفراء، وحاملات جوانين، واللون قريب من الوسط المحيط للحماية.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">الهيكل والهضم</b>
+      <ul>
+        <li>الهيكل نموذجي لرباعيات الأقدام: غضروفي في اليرقة ثم عظمي، ويبقى الغضروف عند نهايات العظام والمفاصل وأجزاء من الجمجمة والأحزمة.</li>
+        <li><b>لا غدد لعابية</b> ← الطعام ينزلق بالمخاط.</li>
+        <li>فم ← بلعوم ← مريء قصير ← معدة (تخزين وهضم) ← <b>الصمام البوابي</b> ← أمعاء دقيقة (معظم الهضم والامتصاص، بمساعدة الكبد والبنكرياس) ← أمعاء غليظة ← مجمع.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">الدوري</b>
+      <ul>
+        <li>أذينان + بطين + جيب وريدي + مخروط شرياني، وبالصمامات يمنع السريان العكسي.</li>
+        <li>الجيب الوريدي يدفع في <b>الأذين الأيمن</b>، والرئتان تصبان في <b>الأذين الأيسر</b>، ثم البطين يدفع للصمام الحلزوني.</li>
+        <li><b>الصمام الحلزوني:</b> الفاسد ← القوس الرئوي الجلدي، والنضيف ← السباتي والجهازي.</li>
+        <li><b>٣ أقواس:</b> سباتي (رأس) – جهازي (جسم وأحشاء) – رئوي جلدي (رئة وجلد).</li>
+        <li><b>وريديًا:</b> ٢ أجوف أمامي + أجوف خلفي أوسط ← الجيب الوريدي. و٣ مسارات خاصة: <b>رئويان</b> للأذين الأيسر، <b>كبدي بابي</b>، <b>كلوي بابي</b> (غير موجود في الفقاريات العليا).</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">التنفس</b>
+      <ul>
+        <li>رئتان + جلد + بطانة الفم. الرئتان كيسان رقيقان بثنيات داخلية (حويصلات) مبطنة بشعيرات، وقصبة قصيرة وحنجرة بأحبال صوتية ← <b>النقيق</b>.</li>
+        <li><b>الشهيق:</b> الفم مقفول والمنخار مفتوح وأرضية الفم تنزل ← يدخل الهواء. ثم المنخار يُقفل والأرضية ترتفع ← الهواء للرئتين عبر المزمار.</li>
+        <li><b>الزفير:</b> عضلات البطن + انكماش جدر الرئة.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">الإخراج والتناسل</b>
+      <ul>
+        <li>كليتان طويلتان بنيتان ← حالب ← مجمع (أو مثانة بولية).</li>
+        <li><b>الذكر:</b> خصيتان ← كليتان ← وعاء يعمل ناقلًا وحالبًا معًا ← مجمع.</li>
+        <li><b>الأنثى:</b> مبيضان ← تجويف الجسم ← قناتا المبيض ← مجمع، و<b>حالبان مستقلان</b> عن قناتي المبيض.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="warn">◆ الرسمة الداخلية للضفدعة (المنظر الداخلي): أسنان سقف الفم <span class="latin">Vomerine teeth</span> – أسنان الفك <span class="latin">Maxillary teeth</span> – فتحتا الأنف الداخليتان <span class="latin">Internal nares</span> – اللسان <span class="latin">Tongue</span> – المريء <span class="latin">Esophagus</span> – الرئتان <span class="latin">Lungs</span> – الكبد ٣ فصوص – القلب (المخروط الشرياني <span class="latin">Truncus arteriosus</span> والأذينان والبطين) – المعدة – الحوصلة الصفراوية – البنكرياس – الكلية – الأمعاء الدقيقة (<span class="latin">Duodenum, Jejunum, Ileum</span>) – الأمعاء الغليظة – الطحال <span class="latin">Spleen</span> – المثانة البولية – المجمع <span class="latin">Cloaca</span>.</div>
+  <div class="tip">◆ «يد ٤ ورجل ٥» و«تحت يدخل .. فوق يضغط» و«يمين فاسد ← رئوي جلدي، يسار نضيف ← سباتي وجهازي».</div>
+</div>
+<!-- UNIT 13 -->
+<div class="sheet" id="u13">
+  <div class="sec"><div class="num">١٣</div><div><h2>الزواحف <span class="latin">Reptilia</span></h2><div class="sub">هيثم · المحاضرة ٣</div></div></div>
+
+  <h3 class="h">الصفات (٨)</h3>
+  <ul>
+    <li>ثعابين وسلاحف وتماسيح وسحالي. <b>أول فقاريات تكيّفت للحياة الجافة</b>، والاسم من طريقة الحركة (الزحف).</li>
+    <li>جلد <b>قرني جاف</b> بحراشيف أو صفائح، <b>خالٍ من الغدد تقريبًا</b>، يقاوم فقدان الرطوبة.</li>
+    <li>زوجان من الأطراف، لكل طرف <b>٥ أصابع</b> بمخالب قرنية (سلاحف مائية = مجاديف، وقد تغيب في الثعابين).</li>
+    <li>الهيكل كله عظم، والجمجمة لها <b>لقمة قفوية واحدة</b> تتصل بالفقرة الأولى.</li>
+    <li>القلب: أذينان + <b>بطين واحد مقسم انقسامًا غير كامل</b>، وفي <b>التماسيح بطينان منفصلان</b>. زوج واحد من الأقواس الأورطية. كرات حمراء بيضاوية محدبة الوجهين بنواة.</li>
+    <li>التنفس بالرئات. <b>١٢ زوجًا</b> من الأعصاب الرأسية، <b>ولا خطوط جانبية</b>.</li>
+    <li>دم بارد. الإخصاب <b>داخلي</b>، والبيض يوضع خارجًا غالبًا (وبعض الثعابين تحتفظ به)، ولا يوجد تحول: الصغار تشبه البالغ.</li>
+  </ul>
+
+  <h3 class="h">ليه الزواحف أرقى من البرمائيات؟ (٥ أسباب)</h3>
+  <ul>
+    <li><b>١)</b> جلد جاف عليه قشور يناسب البيئة الجافة. <b>٢)</b> أطراف معدّة للحركة السريعة على الأرض. <b>٣)</b> <b>فصل أكثر</b> للدم المؤكسج عن غير المؤكسج. <b>٤)</b> البيض له قشور وأغشية تحمي الجنين وتقاوم الجفاف. <b>٥)</b> تلقيح وإخصاب داخلي.</li>
+  </ul>
+
+  <h3 class="h">الهضمي والتنفس</h3>
+  <ul>
+    <li>غدد لعابية ترطّب الفم وتحتوي عصارة هاضمة، وفي الثعابين السامة أصبح الإفراز <b>سمًّا</b>. والقناة تنتهي في <b>المجمع</b> الذي تفتح فيه أعضاء البول والتناسل (مخرج واحد لتلات أجهزة).</li>
+    <li>لا خياشيم عاملة (تظهر في الجنين فقط). الرئات أكبر وبها <b>حواجز داخلية</b> تزيد السعة. المسار: أنف خارجي ← فتحتان داخليتان ← فراغ الفم ← مزمار ← رئتان.</li>
+    <li><b>فرق مهم:</b> ضغط الهواء إلى الرئتين يتم بـ<b>الضلوع والعضلات بين الضلوع</b>، لا بأرضية الفم كما في البرمائيات.</li>
+  </ul>
+
+  <h3 class="h">الدوري</h3>
+  <ul>
+    <li>أذينان وبطين منقسم جزئيًا (كليًا في التماسيح). <b>الجيب الوريدي التصق بالأذين الأيمن</b> ولم يعد مستقلًا، و<b>المخروط الشرياني غير موجود</b>.</li>
+    <li><b>لا جهاز دوري جلدي</b> (لعدم وجود تنفس جلدي)، ويوجد <b>كبدي بابي وكلوي بابي</b>.</li>
+  </ul>
+  <div class="warn">◆ ملاحظة الملف: في النص الأصلي «من أذينين … الوريدي» ترتيبها ملخبط والمقصود غالبًا الجيب الوريدي، و«المفرّق الشرياني» = المخروط الشرياني. راجعها مع الدكتور لو هتتسأل في اللفظ.</div>
+</div>
+
+<!-- UNIT 14 -->
+<div class="sheet" id="u14">
+  <div class="sec"><div class="num">١٤</div><div><h2>الثدييات والأرنب</h2><div class="sub">هيثم · المحاضرة ٣</div></div></div>
+
+  <h3 class="h">مميزات صف الثدييات</h3>
+  <ul>
+    <li>أرقى المجموعات، والاسم من <b>الغدد الثديية</b> التي تفرز اللبن. تسكن من القطب للصحاري.</li>
+    <li><b>شعر</b> من البشرة + غدد <b>دهنية وعرقية ولبنية</b>.</li>
+    <li><b>لقمتان قفويتان</b> (الزواحف لقمة واحدة)، <b>٧ فقرات عنق</b> عادة.</li>
+    <li>أسنان من أنواع مختلفة حسب التغذية، لسان مرن، وأذن بصيوان خارجي.</li>
+    <li>٤ أطراف (تختفي الخلفية في الحيتان وأبقار البحر)، ٥ أصابع عادة، تنتهي بمخالب أو أظافر أو حوافر، مع وسادات لحمية.</li>
+    <li>القلب <b>٤ غرف</b>، ويبقى <b>القوس الأورطي الأيسر فقط</b>، والكرات الحمراء <b>مستديرة بلا نواة</b>.</li>
+    <li>تنفس بالرئات فقط + حنجرة بأحبال صوتية.</li>
+    <li><b>الحجاب الحاجز:</b> حاجز عضلي مركزه وتري يفصل الصدري عن البطني. الصدر: <b>٣ غرف سيلومية</b> (تامور القلب وسطًا + غرفتان بلوريتان للرئتين)، والبطن: غرفة واحدة حول الأحشاء.</li>
+    <li>انفصال مجرى الهضم عن البولي التناسلي (فتحة شرج + فتحة بولية تناسلية) <b>ما عدا البيّاضة</b>، وتوجد مثانة بولية.</li>
+    <li><b>١٢ زوجًا</b> من الأعصاب الرأسية، دم <b>حار ثابت الحرارة</b>، إخصاب داخلي، بيض صغير بلا قشرة في الرحم، واللبن بعد الولادة.</li>
+  </ul>
+  <div class="key"><b>تنظيم الحرارة:</b> عزل (شعر + دهن تحت الجلد) + <b>انفصال تام للدم</b> في القلب ← حرارة ثابتة ← ميتابوليزم سريع ← طعام كثير ← أسنان متميزة، ومخ ومخيخ كبيران وحواس متقدمة (تعلّم وذاكرة واعية).</div>
+
+  <h3 class="h">الأرنب <span class="latin">Oryctolagus cuniculus</span></h3>
+  <div class="grid2">
+    <div class="card"><b class="t">خارجيًا + الأسنان</b>
+      <ul>
+        <li>شعر كثيف (فرو)، عينان بجفن علوي وسفلي و<b>غشاء رامش</b>، صيوان أذن كبير، رقبة واضحة.</li>
+        <li><b>الطرف الأمامي أقصر وبـ٥ أصابع، والخلفي بـ٤</b>، وكلها بمخالب قرنية.</li>
+        <li>على السطح البطني للأنثى <b>٤ أو ٥ أزواج</b> غدد ثديية، وفي المؤخرة الشرج والفتحة البولية التناسلية.</li>
+        <li>الأسنان: قواطع – <b>فرجة <span class="latin">Diastema</span></b> – ضروس أمامية – ضروس خلفية. القواطع <b>ذات لب دائم <span class="latin">Permanent pulp</span></b>: تتآكل وتنمو باستمرار لأن الجذر مفتوح بفتحة تمرر الأوعية والأعصاب.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">الهضمي</b>
+      <ul>
+        <li>فم بغدد لعابية وأسنان ولسان عضلي ولسان مزمار ← مريء <b>يخترق الحجاب الحاجز</b> ← معدة <b>جزء فؤادي كبير وبوابي صغير</b> ← الانقباض البوابي ← أمعاء دقيقة ← <b>الجسم الكروي</b> عند التقاء الدقيقة بالأعور ← أعور + زائدة دودية (بكتيريا تهضم السليلوز) ← قولون ← مستقيم ← شرج.</li>
+        <li>كبد <b>٥ فصوص</b> + حوصلة صفراوية + بنكرياس + طحال.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">التنفسي وحركة التنفس</b>
+      <ul>
+        <li>أنف ← فراغ الفم ← مزمار بلسان مزمار (يقفله وقت البلع) ← حنجرة (عضو الصوت، أحبال صوتية من الغضروف الطرجهالي) ← قصبة بحلقات <b>غير تامة الاستدارة</b> ← شعبتان ← أنابيب دقيقة ← <b>حويصلات هوائية</b> <span class="latin">Alveoli</span>.</li>
+        <li>الرئة نسيج إسفنجي، <b>اليمنى ٤ فصوص واليسرى فصان</b>، وكل رئة في كيس بلوري.</li>
+        <li><b>الشهيق:</b> الحجاب يستقيم (من التحدب) + الضلوع للأمام ← يتسع الكيس البلوري ← يدخل الهواء. <b>الزفير:</b> حركة عكسية.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">الدوري</b>
+      <ul>
+        <li>٤ غرف في التامور (كالطيور). من البطين الأيسر: <b>قوس أورطي أيسر</b> يعطي <b>الشريان عديم الاسم</b> (بقايا القوس الأيمن) ومنه السباتيان العامان وتحت الترقوي الأيمن، ثم أبهر ظهري ثم ذيلي.</li>
+        <li>الأوردة: ٢ وداجيان + ٢ تحت ترقويان ← <b>أجوف أمامي (زوج)</b>، وأجوف خلفي من الذيل والطرفين والكليتين والمنسلين والعضلات. <b>كبدي بابي موجود وكلوي بابي لا</b>.</li>
+        <li>كل الدم غير المؤكسج يصب في <b>الأذين الأيمن</b> عبر ٣ أجوفات (٢ أمامي + ١ خلفي).</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">الإخراجي</b>الكلى اليمنى <b>أمام</b> اليسرى قليلًا ← حالب ← مثانة عضلية ← مجرى البول (يفتح عند الفتحة البولية التناسلية في الأنثى، ويمر في القضيب في الذكر).</div>
+    <div class="card"><b class="t">التناسلي</b>
+      <ul>
+        <li><b>الذكر:</b> خصيتان في كيس الصفن ← بربخ ← قناة ناقلة (مع الأوعية والأعصاب = <b>الحبل المنوي</b>) ← مجرى بولي تناسلي ← القضيب. والوعاءان الناقلان يصبان في <b>الرحم المذكر</b> (ظهر المثانة)، وحوله <b>بروستاتا ← كوبر ← عجانية</b>.</li>
+        <li><b>الأنثى:</b> مبيضان خلف الكليتين ← قمع (بوق فالوب) ← قناة البيض ← <b>رحمان</b> يلتحمان في جسم الرحم ← مهبل بين المثانة والمستقيم.</li>
+        <li>التلقيح داخلي في الجزء الأمامي من قناة البيض، ثم الرحم ← أغشية جنينية ← <b>مشيمة</b>، ويمكن تلقيح أكثر من بويضة (الرحمان).</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="h">الهيكل والأسنان في الثدييات</h3>
+  <ul>
+    <li>الجمجمة مستديرة صندوق صلب بعظام ملتحمة و<b>دروز <span class="latin">Sutures</span></b>، والفك السفلي يتمفصل على <b>عظم الصدغ مباشرة</b>، وحجاجان كبيران، وثقب كبير خلفي، ولقمتان قفويتان.</li>
+    <li>العمود الفقري <b>٥ مناطق:</b> عنقية – صدرية – قطنية – عجزية (ملتحمة للحوض) – ذيلية، وبين الفقرات أقراص غضروفية. الضلوع والقفص الصدري سلة مرنة. الحزام الصدري (لوح + ترقوة) يتصل بالصدر بالعضلات، والحوضي يلتحم بالعجز.</li>
+    <li><b>الأسنان:</b> غير متجانسة <span class="latin">Heterodont</span> (قواطع تقطيع – أنياب – ضروس أمامية طحن – ضروس خلفية طحن). الضروس الخلفية <b>ليس لها أصل لبني</b>. الثدييات <b>ثنائية التسنين <span class="latin">Diphyodont</span></b>، والفقاريات الدنيا عديدة التسنين <span class="latin">Polyphyodont</span>.</li>
+    <li><b>الأطراف:</b> قد تتحور لجناحين (الخفافيش)، وتختفي الخلفية في الحيتان وأبقار البحر. عند اختفاء الأصابع يختفي الإبهام أولًا (الكركدن ٤ أصابع كما في الملف، والحصان إصبعان — والمعروف علميًا ٣ و١، راجعها مع الدكتور).</li>
+    <div class="warn">◆ رسمة هيكل الأرنب (٢٢ اسمًا): <span class="latin">Skull</span> – عنقية <span class="latin">Cervical</span> – صدرية <span class="latin">Thoracic</span> – قطنية <span class="latin">Lumbar</span> – عجزية <span class="latin">Sacrum</span> – ذيلية <span class="latin">Tail</span> – الضلوع <span class="latin">Ribs</span> – القص <span class="latin">Sternum</span> – اللوح <span class="latin">Scapula</span> – الحوض <span class="latin">Pelvis</span> – العضد <span class="latin">Humerus</span> – الكعبرة <span class="latin">Radius</span> – الزند <span class="latin">Ulna</span> – رسغ اليد <span class="latin">Carpals</span> – مشط اليد <span class="latin">Metacarpals</span> – السلاميات <span class="latin">Phalanges</span> – الفخذ <span class="latin">Femur</span> – الرضفة <span class="latin">Patella</span> – القصبة <span class="latin">Tibia</span> – الشظية <span class="latin">Fibula</span> – رسغ القدم <span class="latin">Tarsals</span> – مشط القدم <span class="latin">Metatarsals</span>.</div>
+    <li><b>تعظّم العظام الطويلة:</b> ٣ مراكز — جسم العظم <span class="latin">Diaphysis</span> + كردوسان <span class="latin">Epiphysis</span>؛ لا تلتحم إلا في البالغ، وعند الالتحام يتوقف الطول.</li>
+  </ul>
+</div>
+<!-- COMPARISONS -->
+<div class="sheet" id="cmp">
+  <div class="sec"><div class="num wide">مقارنات</div><div><h2>المقارنات الكبرى</h2><div class="sub">الصفحة اللي بتيجي منها معظم الأسئلة</div></div></div>
+
+  <h3 class="h">١) القبائل كلها في جدول واحد</h3>
+  <div class="tblwrap"><table>
+    <thead><tr><th>القبيلة</th><th>التناظر</th><th>الطبقات</th><th>الفراغ</th><th>الدوري</th><th>الإخراج</th><th>التنفس</th></tr></thead>
+    <tbody>
+      <tr><td>الأوليات</td><td>متنوعة</td><td>خلية واحدة</td><td>—</td><td>لا يوجد</td><td>فجوة منقبضة / Cytogene</td><td>انتشار</td></tr>
+      <tr><td>الإسفنج</td><td>عديم</td><td>عديم الطبقات</td><td>لا يوجد</td><td>لا يوجد</td><td>بتیار الماء</td><td>بتیار الماء</td></tr>
+      <tr><td>الجوفمعويات</td><td>شعاعي</td><td>ثنائي</td><td>فراغ معوي فقط</td><td>لا يوجد</td><td>انتشار</td><td>انتشار</td></tr>
+      <tr><td>المفلطحة</td><td>جانبي</td><td>ثلاثي</td><td>عديم السيلوم</td><td>لا يوجد</td><td>خلايا لهبية</td><td>انتشار جلدي</td></tr>
+      <tr><td>الإسطوانية</td><td>جانبي</td><td>ثلاثي</td><td>سيلوم كاذب</td><td>لا يوجد</td><td>خلايا غدية / قنوي</td><td>لا يوجد (لاهوائي)</td></tr>
+      <tr><td>الحلقية</td><td>جانبي</td><td>ثلاثي</td><td>حقيقي</td><td><b>مقفل</b></td><td>نفريديا</td><td>جلدي / خياشيم</td></tr>
+      <tr><td>الرخويات</td><td>جانبي (البطنقدميات غير متماثلة)</td><td>ثلاثي</td><td>حقيقي</td><td>مفتوح (مقفل في الرأسقدميات)</td><td>كلية/كليتان</td><td>خياشيم / رئة برنسية</td></tr>
+      <tr><td>المفصليات</td><td>جانبي</td><td>ثلاثي</td><td>حقيقي</td><td>مفتوح</td><td>خضراء / حرقفية / ملبيجي</td><td>خياشيم / كتب رئوية / قصبات</td></tr>
+      <tr><td>شوكيات الجلد</td><td>شعاعي (البالغ)</td><td>ثلاثي</td><td>حقيقي</td><td>بسيط (سائل سيلومي)</td><td>بسيط</td><td>خياشيم جلدية</td></tr>
+      <tr><td>نصف الحبليات</td><td>جانبي</td><td>ثلاثي</td><td>حقيقي</td><td>—</td><td>نفريدات</td><td>خياشيم</td></tr>
+      <tr><td>الحبليات</td><td>جانبي</td><td>ثلاثي</td><td>حقيقي</td><td><b>مقفل، قلب بطني</b></td><td>كلية</td><td>خياشيم / رئات</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="h">٢) الديدان التلاتة</h3>
+  <div class="tblwrap"><table>
+    <thead><tr><th>وجه المقارنة</th><th>مفلطحة</th><th>إسطوانية</th><th>حلقية</th></tr></thead>
+    <tbody>
+      <tr><td>الشكل</td><td>مفلطحة ظهريًا بطنيًا</td><td>أسطوانية خيطية غير مقسمة</td><td>مقسمة لحلقات</td></tr>
+      <tr><td>الفراغ</td><td>عديم السيلوم</td><td>سيلوم كاذب</td><td>سيلوم حقيقي</td></tr>
+      <tr><td>الهضمي</td><td>غير كامل (أو غائب)</td><td><b>كامل</b></td><td><b>كامل</b></td></tr>
+      <tr><td>الدوري</td><td>لا يوجد</td><td>لا يوجد</td><td>مقفل</td></tr>
+      <tr><td>الإخراج</td><td>خلايا لهبية</td><td>خلايا غدية/قنوي</td><td>نفريديا لكل عقلة</td></tr>
+      <tr><td>الجنس</td><td>خناث (ما عدا البلهارسيا)</td><td>منفصلان</td><td>خناث (وبعضها منفصل)</td></tr>
+      <tr><td>الجلد</td><td>رخو مهدب</td><td>سميك ناعم</td><td>غير كيتيني</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="h">٣) الفقاريات: من السمكة للثديي</h3>
+  <div class="tblwrap"><table>
+    <thead><tr><th>وجه المقارنة</th><th>غضروفية</th><th>عظمية</th><th>برمائيات</th><th>زواحف</th><th>ثدييات</th></tr></thead>
+    <tbody>
+      <tr><td>الجلد</td><td>قشور قرصية سميك</td><td>قشور أدمية + غدد</td><td>رطب غدي بلا قشور</td><td>قرني جاف بحراشيف</td><td>شعر + غدد دهنية وعرقية ولبنية</td></tr>
+      <tr><td>الأطراف</td><td>زعانف</td><td>زعانف</td><td>٤ أطراف بأصابع ٤–٥</td><td>٤ أطراف بـ٥ أصابع بمخالب</td><td>٤ أطراف (تختفي الخلفية في الحيتان)</td></tr>
+      <tr><td>القلب</td><td>غرفتان، دم وريدي</td><td>غرفتان، دم وريدي</td><td>أذينان + بطين</td><td>أذينان + بطين مقسم (التمساح ٤)</td><td><b>٤ غرف</b></td></tr>
+      <tr><td>التنفس</td><td>٥–٧ أزواج خياشيم بفتحات</td><td>غرفة عامة بغطاء</td><td>رئتان + جلد + بطانة الفم</td><td>رئتان بحواجز، والضغط بالضلوع</td><td>رئتان + حويصلات، والضغط بالحجاب والضلوع</td></tr>
+      <tr><td>المثانة الهوائية</td><td>لا</td><td>عادة توجد</td><td>لا (رئتان)</td><td>لا</td><td>لا</td></tr>
+      <tr><td>الأعصاب الرأسية</td><td>١٠</td><td>١٠</td><td>١٠</td><td><b>١٢</b></td><td><b>١٢</b></td></tr>
+      <tr><td>الكرات الحمراء</td><td>بيضاوية بنواة</td><td>بيضاوية بنواة</td><td>بيضاوية بنواة</td><td>بيضاوية محدبة بنواة</td><td><b>مستديرة بلا نواة</b></td></tr>
+      <tr><td>اللقمة القفوية</td><td>—</td><td>—</td><td>نتوءان (فهقة)</td><td><b>واحدة</b></td><td><b>لقمتان</b></td></tr>
+      <tr><td>الحرارة</td><td>بارد</td><td>بارد</td><td>بارد</td><td>بارد</td><td><b>حار ثابت</b></td></tr>
+      <tr><td>الإخصاب</td><td>داخلي</td><td>خارجي غالبًا</td><td>خارجي/داخلي + طور يرقي</td><td>داخلي + بيض بقشور</td><td>داخلي + مشيمة ولبن</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="h">٤) تطور القلب والأقواس</h3>
+  <ul>
+    <li><b>سمكة:</b> أذين + بطين + جيب وريدي + مخروط شرياني، <b>دم وريدي فقط</b>، دورة واحدة.</li>
+    <li><b>برمائيات:</b> أذينان + بطين، والصمام الحلزوني يفرز الدم، و<b>٣ أقواس</b> (سباتي – جهازي – رئوي جلدي) + جهاز كلوي بابي.</li>
+    <li><b>زواحف:</b> الجيب الوريدي التصق بالأذين الأيمن، لا مخروط شرياني، لا دوري جلدي، بطين مقسم جزئيًا (كليًا في التماسيح)، وكلوي بابي موجود.</li>
+    <li><b>ثدييات:</b> ٤ غرف، <b>القوس الأيسر فقط</b>، لا كلوي بابي، وكل غير المؤكسج في الأذين الأيمن.</li>
+  </ul>
+
+  <h3 class="h">٥) الطفيليات: الطور المعدي والعائل (مهم جدًا)</h3>
+  <div class="tblwrap"><table>
+    <thead><tr><th>الطفيل</th><th>الطور المعدي</th><th>العائل الوسيط / الناقل</th><th>العدوى</th></tr></thead>
+    <tbody>
+      <tr><td><span class="latin">Entamoeba histolytica</span></td><td>حويصلة</td><td>—</td><td>بلع الحويصلات أو الذباب</td></tr>
+      <tr><td><span class="latin">Plasmodium</span></td><td>سبوروزويت</td><td>أنثى أنوفيلس (لافقاري)</td><td>لدغ البعوض</td></tr>
+      <tr><td><span class="latin">Eimeria stiedae</span></td><td>أوؤسيست به ٤ سبوروزويتات</td><td><b>لا يوجد</b> (عائل واحد: الأرانب)</td><td>تغذية على الأوؤسيست</td></tr>
+      <tr><td><span class="latin">Balantidium coli</span></td><td>حويصلات</td><td>—</td><td>ماء أو غذاء ملوث</td></tr>
+      <tr><td><span class="latin">Fasciola</span></td><td>ميتاسركاريا</td><td>قوقع <span class="latin">Limnea</span></td><td>حشائش بها ميتاسركاريا</td></tr>
+      <tr><td><span class="latin">Clonorchis</span></td><td>ميتاسركاريا</td><td>قوقع ← سمك <span class="latin">Cyprinidae</span></td><td>سمك نيء</td></tr>
+      <tr><td><span class="latin">Heterophyes</span></td><td>ميتاسركاريا</td><td><span class="latin">Pironella</span> ← بوري/بلطي</td><td>سمك غير مطهو</td></tr>
+      <tr><td><span class="latin">Schistosoma</span></td><td><b>سركاريا</b></td><td>قوقع <span class="latin">Bulinus</span> / <span class="latin">Biomphalaria</span></td><td>اختراق الجلد</td></tr>
+      <tr><td><span class="latin">Taenia saginata</span></td><td><span class="latin">Cysticercus</span></td><td>أبقار (عضلات)</td><td>لحم بقري غير مطهو</td></tr>
+      <tr><td><span class="latin">Taenia solium</span></td><td><span class="latin">Cysticercus</span></td><td>خنازير (+ الإنسان)</td><td>لحم خنزير غير مطهو</td></tr>
+      <tr><td><span class="latin">Hymenolepis nana</span></td><td>بيض/يرقة</td><td>حشرات وفئران</td><td>تلوث غذاء + عدوى ذاتية</td></tr>
+      <tr><td><span class="latin">Diphyllobothrium</span></td><td>يرقات في السمك</td><td>قشريات وأسماك</td><td>سمك نيء</td></tr>
+      <tr><td><span class="latin">Ascaris</span></td><td>بيضة بيرقة <span class="latin">Rhabditiform</span></td><td>لا يوجد</td><td>بلع البيض (تراب/خضروات)</td></tr>
+      <tr><td><span class="latin">Ancylostoma</span></td><td>يرقة <span class="latin">Filariform</span></td><td>لا يوجد</td><td><b>اختراق الجلد</b></td></tr>
+      <tr><td><span class="latin">Enterobius</span></td><td>بيضة بجنين (٦ ساعات)</td><td>لا يوجد</td><td>بلع البيض + عدوى ذاتية</td></tr>
+      <tr><td><span class="latin">Trichinella</span></td><td>يرقات متحوصلة</td><td>لا يوجد (العائل وسطي ونهائي)</td><td>لحم خنزير غير مطهو</td></tr>
+      <tr><td><span class="latin">Wuchereria</span></td><td>ميكروفيلاريا</td><td>بعوض <span class="latin">Culex</span></td><td>لدغ البعوض ليلًا</td></tr>
+      <tr><td><span class="latin">Onchocerca</span></td><td>ميكروفيلاريا</td><td>ذباب <span class="latin">Simulium</span></td><td>لدغ الذباب</td></tr>
+    </tbody>
+  </table></div>
+</div>
+<!-- NUMBERS -->
+<div class="sheet" id="nums">
+  <div class="sec"><div class="num wide">أرقام</div><div><h2>الأرقام والأمثلة — صفحة واحدة</h2><div class="sub">كل رقم في المنهج، مجمّع في الآخر زي ما طلبت</div></div></div>
+
+  <h3 class="h">أرقام عامة والخلية</h3>
+  <div class="num-grid">
+    <div class="num">أصل الحيوانات: <b>٦٠٠ مليون سنة</b></div>
+    <div class="num">أنواع خلايا جسم الإنسان: <b>٢١٠</b></div>
+    <div class="num">عمر الكريات البيضاء: <b>١٣ يومًا</b></div>
+    <div class="num">عمر الكريات الحمراء: <b>١٢٠ يومًا</b></div>
+    <div class="num">خلايا الكبد: <b>١٨ شهرًا</b></div>
+    <div class="num">الخلايا العصبية: <b>~١٠٠ سنة</b></div>
+    <div class="num">موت/توالد الخلايا: <b>٣ بلايين/دقيقة</b></div>
+    <div class="num">سمك غشاء البلازما: <b>٧٥–١٠٠ أنجستروم</b></div>
+    <div class="num">ريبوسومات على خيط m-RNA: <b>٣–٣٠</b></div>
+    <div class="num">جولجي اكتُشف: <b>١٨٩٨</b></div>
+    <div class="num">هوك لفظ الخلية: <b>١٦٦٥</b></div>
+    <div class="num">بوركيني البروتوبلازم: <b>١٨٤٠</b></div>
+    <div class="num">ليفينهوك البكتيريا العصوية: <b>١٦٧٤</b></div>
+    <div class="num">داروين «أصل الأنواع»: <b>١٨٥٩</b></div>
+    <div class="num">المراتب التقسيمية: <b>٧</b></div>
+    <div class="num">فروع علم الحيوان: <b>١١</b></div>
+    <div class="num">كروموسومات: إنسان <b>٤٦</b> – قرود <b>٤٨</b> – غنم <b>٥٤</b> – حصان <b>٦٦</b> – كلب <b>٧٨</b></div>
+  </div>
+
+  <h3 class="h">اللافقاريات</h3>
+  <div class="num-grid">
+    <div class="num">الإسفنج: <b>٥٠٠٠</b> بحري و<b>١٥٠</b> عذب</div>
+    <div class="num">الجوفمعويات: <b>١٠٠٠٠+</b> نوع</div>
+    <div class="num">هيدرا: <b>٢–٣ سم</b>، ملامس <b>٦–٨</b></div>
+    <div class="num">قنديل البحر: قطر <b>٢٠ م</b>، ملامس <b>٦٠–٧٠ م</b>، جسمه <b>٩٥–٩٦٪</b> ماء</div>
+    <div class="num">المفلطحة: <b>٢٠٠٠٠+</b> نوع</div>
+    <div class="num">بلاناريا: <b>٣–١٥ مم</b>؛ التربيلاريا <b>٥ مم – نصف متر</b></div>
+    <div class="num">المتقزمة: <b>١–٢ مم</b>، ثلث المصريين</div>
+    <div class="num">البلهارسيا: <b>٢٠٠ مليون</b> مصاب، <b>١٣</b> نوعًا في أفريقيا، <b>٣٠٠ بيضة/يوم</b>، اكتشاف <b>١٨٥١</b></div>
+    <div class="num">الشريطية: <b>١٠٠٠+</b> نوع، أسلات <b>٢٠٠٠–٤٠٠٠</b>، <b>٥٠٠٠٠ بيضة</b> للأسلة، الأسلة <b>٣–٥ مم</b></div>
+    <div class="num">الأبقار الشريطية: <b>&gt;١٠ م</b>، إصابة الأبقار <b>٢٠٪</b>، بلوغ <b>٢–٣ أسابيع</b></div>
+    <div class="num">المتقزمة الشريطية: <b>١–٤ سم</b>، فئران <b>٣٠٪</b></div>
+    <div class="num">دودة الأسماك الشريطية: <b>٢٠ سم</b> (كما في المحاضرة)</div>
+    <div class="num">الأسكارس: ♀ <b>٢٠–٣٥ سم</b> / ♂ <b>١٥–٣٠ سم</b>، <b>٢٠٠ ألف بيضة/يوم</b>، بيض حي <b>٦ سنوات</b>، بلوغ <b>٨–٩ أسابيع</b></div>
+    <div class="num">الأنكلستوما: ♂ <b>١٠ مم</b> / ♀ <b>١٣ مم</b>، <b>٢٥–٣٥ بيضة/يوم</b>، فقس <b>٤٨ ساعة</b></div>
+    <div class="num">الدبوسية: <b>٣٠٪</b> أطفال و<b>١٦٪</b> بالغين، البيض معدٍ في <b>٦ ساعات</b>، يتحمل <b>أسبوعين</b></div>
+    <div class="num">التريكينا: انسلاخات <b>٤</b> في <b>٢–٧ أيام</b></div>
+    <div class="num">الفلاريا: <b>٢٥٠ مليون</b> مصاب؛ <span class="latin">Wuchereria</span> <b>١٢٠ مليون</b>، ميكروفيلاريا <b>١٠م–٢ص</b>؛ <span class="latin">Onchocerca</span> <b>٣٠ مليون</b>، أنثى <b>١٥–١٨ سنة</b>، دورة <b>٣٠ شهرًا</b></div>
+    <div class="num">دودة الأرض: <b>١٥–٣٠ سم</b>، السرج <b>٢٦–٣٤</b>، عرفا البلوغ <b>٣١–٣٣</b>، ♀<b>١٤</b> ♂<b>١٥</b>، مستودعات <b>٩–١١</b>، أشواك <b>٤ أزواج</b>، أوعية <b>٤</b></div>
+    <div class="num">الرخويات: قلب <b>٢–٣ حجرات</b>، الحبار <b>١٠ أذرع</b>، القوقع <b>٤ لوامس</b></div>
+    <div class="num">مفصليات: حشرة <b>٦ أرجل</b>، عنكبوت <b>٨</b>، جمبري <b>١٠</b>، أم ٤٤ <b>١٥–١٨١</b> عقلة، بطن الحشرة <b>١٠</b> حلقات</div>
+    <div class="num">العقرب: Prosoma <b>٦</b> – Mesosoma <b>٧</b> – Metasoma <b>٥</b>، و<b>~٣٠٠</b> نوع</div>
+    <div class="num">العناكب: بطن <b>١٣</b> حلقة تقريبًا؛ Ostracoda منذ <b>٥٠٠ مليون سنة</b></div>
+    <div class="num">شوكيات الجلد: <b>٧٠٠٠</b> نوع، نجم البحر <b>٢٠٠٠+</b> و<b>٥ أذرع</b> (حتى ٤٠)</div>
+    <div class="num">الحبليات: الفقاريات <b>~٢٠٠٠٠</b> نوع، الأمفيوكس <b>٥–٧ سم</b>، البالانوجلوس <b>٢–٣ سم → ٢٫٥ م</b></div>
+  </div>
+
+  <h3 class="h">الفقاريات</h3>
+  <div class="num-grid">
+    <div class="num">كلب السمك <b>١ م</b> – القروش <b>٢٫٤ م</b> – القرش الحوت <b>١٣ م</b></div>
+    <div class="num">الجوبي <b>١٠ مم</b> – الهاليبوت <b>٢٫٧ م</b> – موال <b>٩٠٠ كجم</b></div>
+    <div class="num">البلطي: <b>٧ زعانف</b>، <b>٤</b> أوعية واردة و<b>٤</b> صادرة</div>
+    <div class="num">الضفدعة: يد <b>٤</b> ورجل <b>٥</b>، <b>٣</b> جفون، <b>٣</b> أقواس</div>
+    <div class="num">الزواحف: <b>٥</b> أصابع، <b>١٢</b> زوج أعصاب، لقمة <b>واحدة</b></div>
+    <div class="num">الثدييات: <b>٧</b> فقرات عنق، <b>٤</b> غرف قلب، <b>١٢</b> زوج أعصاب، لقمتان</div>
+    <div class="num">الأرنب: ♀ <b>٤–٥</b> أزواج غدد ثديية، كبد <b>٥</b> فصوص، رئة يمنى <b>٤</b> ويسرى <b>٢</b>، <b>٥</b> مناطق عمود فقري</div>
+    <div class="num">العظام الطويلة: <b>٣</b> مراكز تعظّم</div>
+  </div>
+  <div class="tip">◆ الأرقام اللي بتتكرر في الأسئلة أكتر من غيرها: ٦٠٠ مليون سنة · ٢١٠ نوع خلية · ٧ مراتب · ٢٠ ألف نوع مفلطحة · ٢٠٠ ألف بيضة أسكارس · ٢٠٠ مليون بلهارسيا · ٢٦–٣٤ سرج · ♀١٤/♂١٥ · ٧ فقرات عنق · ١٠ و١٢ زوج أعصاب.</div>
+</div>
+
+<!-- TRAPS -->
+<div class="sheet" id="traps">
+  <div class="sec"><div class="num wide">فخاخ</div><div><h2>فخاخ الامتحان</h2><div class="sub">الجملة الغلط ← التصحيح</div></div></div>
+  <p class="say">كل سطر هنا جملة «صح أم خطأ» جاهزة. الغلط مشطوب والصح جنبه.</p>
+
+  <h3 class="h">المقدمة والخلية</h3>
+  <div class="grid2">
+    <div class="trap"><s>الخلية الحيوانية فيها جدار سميك.</s> <span class="fix">الصح: يغيب فيها الجدار الخلوي السميك.</span></div>
+    <div class="trap"><s>البكتيريا خلاياها حقيقية النواة.</s> <span class="fix">الصح: غير مميزة النواة.</span></div>
+    <div class="trap"><s>الميتوكوندريا مصانع البروتين.</s> <span class="fix">الصح: الميتوكوندريا بيوت الطاقة، والريبوسومات مصانع البروتين.</span></div>
+    <div class="trap"><s>السنتروسوم موجود في الخلايا العصبية.</s> <span class="fix">الصح: يغيب لأنها لا تنقسم.</span></div>
+    <div class="trap"><s>كريات الدم الحمراء في الإنسان لها نواة.</s> <span class="fix">الصح: النواة تغيب فيها.</span></div>
+    <div class="trap"><s>النوع أكبر مرتبة تقسيمية.</s> <span class="fix">الصح: المملكة أكبر، والنوع الوحدة الأساسية.</span></div>
+    <div class="trap"><s>أرسطو قسّم الحيوانات بطريقتين.</s> <span class="fix">الصح: ٣ طرق (الدم – البيئة – الغذاء).</span></div>
+    <div class="trap"><s>بيضة الطيور أصغر خلية حيوانية.</s> <span class="fix">الصح: أكبر خلية، وأصغرها طفيليات الدم الأولية.</span></div>
+  </div>
+
+  <h3 class="h">التقسيم والأوليات والجوفمعويات</h3>
+  <div class="grid2">
+    <div class="trap"><s>الإسفنج حيوان ثنائي الطبقات.</s> <span class="fix">الصح: عديم الطبقات، والجوفمعويات هي الثنائية.</span></div>
+    <div class="trap"><s>الديدان المفلطحة لها سيلوم حقيقي.</s> <span class="fix">الصح: عديمة الفراغ السيلومي.</span></div>
+    <div class="trap"><s>الديدان الإسطوانية عديمة الفراغ السيلومي.</s> <span class="fix">الصح: لها سيلوم كاذب.</span></div>
+    <div class="trap"><s>الهدبيات تتحرك بالأقدام الكاذبة.</s> <span class="fix">الصح: بالأهداب، والأقدام الكاذبة للأميبيات.</span></div>
+    <div class="trap"><s>طفيل <span class="latin">Eimeria stiedae</span> له عائلان.</s> <span class="fix">الصح: عائل واحد (الأرانب).</span></div>
+    <div class="trap"><s>السوطيات ليس لها عضو حركة.</s> <span class="fix">الصح: الأسواط عضو حركتها، والجرثوميات بلا حركة.</span></div>
+  </div>
+
+  <h3 class="h">الديدان</h3>
+  <div class="grid2">
+    <div class="trap"><s>المفلطحة لها جهاز دوري.</s> <span class="fix">الصح: لا دوري ولا تنفسي (انتشار جلدي).</span></div>
+    <div class="trap"><s>الجهاز الهضمي كامل وينتهي بالشرج.</s> <span class="fix">الصح: غير كامل، يبدأ بالفم ولا ينتهي بالشرج.</span></div>
+    <div class="trap"><s>كل الديدان الورقية منفصلة الجنس.</s> <span class="fix">الصح: خناث ما عدا البلهارسيا.</span></div>
+    <div class="trap"><s>الميتاسركاريا هي الطور المعدي في البلهارسيا.</s> <span class="fix">الصح: السركاريا، وتغيب الريديا والميتاسركاريا.</span></div>
+    <div class="trap"><s>الدودة الشريطية لها قناة هضمية.</s> <span class="fix">الصح: الهضمي غائب في <span class="latin">Cestoda</span>.</span></div>
+    <div class="trap"><s>الديدان الإسطوانية مقسمة لحلقات.</s> <span class="fix">الصح: خيطية مستديرة غير مقسمة.</span></div>
+    <div class="trap"><s>الإسطوانية لها فراغ جسمي حقيقي.</s> <span class="fix">الصح: كاذب.</span></div>
+    <div class="trap"><s>جنسا الإسطوانية خناث.</s> <span class="fix">الصح: منفصلان عادة.</span></div>
+    <div class="trap"><s>نيماتودا الأمعاء لها عائل وسطي.</s> <span class="fix">الصح: لا، والدورة مباشرة.</span></div>
+    <div class="trap"><s>الأنكلستوما تعدي بابتلاع البيض.</s> <span class="fix">الصح: باختراق الجلد بيرقة <span class="latin">Filariform</span>.</span></div>
+    <div class="trap"><s>التريكينيلا من لحم بقري.</s> <span class="fix">الصح: لحم خنزير غير مطهو.</span></div>
+    <div class="trap"><s>جلد الحلقية كيتيني.</s> <span class="fix">الصح: غير كيتيني.</span></div>
+    <div class="trap"><s>الدوري في الحلقية مفتوح.</s> <span class="fix">الصح: مقفل.</span></div>
+    <div class="trap"><s>في قليلة الأشواك أطوار يرقية.</s> <span class="fix">الصح: النمو مباشر.</span></div>
+    <div class="trap"><s><span class="latin">Prostomium</span> عقلة من عقل الجسم.</s> <span class="fix">الصح: فص أمام الفم وليس عقلة.</span></div>
+    <div class="trap"><s>الفتحة الذكرية على العقلة ١٤.</s> <span class="fix">الصح: ♂ على ١٥ و♀ على ١٤.</span></div>
+  </div>
+
+  <h3 class="h">الرخويات والمفصليات وشوكيات الجلد</h3>
+  <div class="grid2">
+    <div class="trap"><s>الدوري في كل الرخويات مفتوح.</s> <span class="fix">الصح: مقفل في الرأسقدميات.</span></div>
+    <div class="trap"><s>دم الرخويات أحمر.</s> <span class="fix">الصح: أزرق بالهيموسيانين.</span></div>
+    <div class="trap"><s>عينا القوقع على اللوامس الصغيرة.</s> <span class="fix">الصح: على الزوج الخلفي الكبير.</span></div>
+    <div class="trap"><s>الصدفة تفرزها القدم.</s> <span class="fix">الصح: يفرزها البرنس.</span></div>
+    <div class="trap"><s>العنكبوتيات حشرات.</s> <span class="fix">الصح: منطقتان وبلا قرون استشعار.</span></div>
+    <div class="trap"><s>الدوري في المفصليات مقفل.</s> <span class="fix">الصح: مفتوح.</span></div>
+    <div class="trap"><s>عيون العنكبوتيات مركبة.</s> <span class="fix">الصح: بسيطة.</span></div>
+    <div class="trap"><s>القراد الجامد بلا درقة.</s> <span class="fix">الصح: اللين بلا درقة، والجامد له <span class="latin">Scutum</span>.</span></div>
+    <div class="trap"><s>الحشرة لها ٨ أرجل.</s> <span class="fix">الصح: ٦ على الصدر.</span></div>
+    <div class="trap"><s>لشوكيات الجلد مخ.</s> <span class="fix">الصح: بلا مخ، حلقة عصبية حول الفم.</span></div>
+    <div class="trap"><s>تماثل البالغ في شوكيات الجلد جانبي.</s> <span class="fix">الصح: شعاعي في البالغ وجانبي في اليرقة.</span></div>
+    <div class="trap"><s>الشرج في نجم البحر على السطح السفلي.</s> <span class="fix">الصح: الفم سفلي والشرج علوي.</span></div>
+    <div class="trap"><s>لنجم البحر قلب ودم حقيقي.</s> <span class="fix">الصح: لا قلب ولا دم، والسائل السيلومي ينقل.</span></div>
+    <div class="trap"><s>نصف الحبليات حبليات كاملة.</s> <span class="fix">الصح: ملامح حبليات فقط.</span></div>
+    <div class="trap"><s>جسم نصف الحبليات مقسم لحلقات.</s> <span class="fix">الصح: غير مقسم.</span></div>
+    <div class="trap"><s>يرقة نصف الحبليات تشبه يرقة الحلقيات.</s> <span class="fix">الصح: تشبه يرقات شوكيات الجلد.</span></div>
+  </div>
+
+  <h3 class="h">الحبليات والفقاريات</h3>
+  <div class="grid2">
+    <div class="trap"><s>الجنسان متحدان في البالانوجلوس.</s> <span class="fix">الصح: منفصلان.</span></div>
+    <div class="trap"><s>العصب في اللافقاريات ظهري مجوف.</s> <span class="fix">الصح: بطني مصمت.</span></div>
+    <div class="trap"><s>الحبل الظهري يبقى في كل الحبليات العليا.</s> <span class="fix">الصح: يختفي ويحل محله العمود الفقري.</span></div>
+    <div class="trap"><s>الأمفيوكس يسبح بنشاط بزعانفه.</s> <span class="fix">الصح: لا يسبح بنشاط لضعفها.</span></div>
+    <div class="trap"><s>الأسماك الغضروفية لها مثانة هوائية.</s> <span class="fix">الصح: لا توجد.</span></div>
+    <div class="trap"><s>الأضلاع في البرمائيات متصلة بالقص.</s> <span class="fix">الصح: غير متصلة.</span></div>
+    <div class="trap"><s>يعود الدم المؤكسج للجيب الوريدي في البلطي.</s> <span class="fix">الصح: غير المؤكسج هو اللي يعود.</span></div>
+    <div class="trap"><s>الأجناس في الغضروفية متحدة (خناث).</s> <span class="fix">الصح: منفصلة.</span></div>
+    <div class="trap"><s>قلب التمساح بطين واحد.</s> <span class="fix">الصح: بطينان منفصلان.</span></div>
+    <div class="trap"><s>كرات الدم الحمراء في الثدييات بنواة.</s> <span class="fix">الصح: مستديرة بلا نواة.</span></div>
+    <div class="trap"><s>الزواحف لها دورة جلدية.</s> <span class="fix">الصح: لا يوجد دوري جلدي لعدم التنفس الجلدي.</span></div>
+    <div class="trap"><s>ضغط الهواء في الزواحف بأرضية الفم.</s> <span class="fix">الصح: بالضلوع وعضلاتها.</span></div>
+  </div>
+</div>
+<!-- MAP -->
+<div class="sheet" id="map">
+  <div class="sec"><div class="num wide">خريطة</div><div><h2>خريطة المملكة الحيوانية</h2><div class="sub">لو حفظت الرسمة دي، حفظت الترتيب كله</div></div></div>
+  <svg viewBox="0 0 1100 620" width="100%" style="max-width:1100px;display:block;margin:0 auto">
+    <style>
+      .rt{font-family:"Noto Kufi Arabic",sans-serif;font-weight:700}
+      .sm{font-family:"Noto Sans Arabic",sans-serif}
+    </style>
+    <rect x="430" y="10" width="240" height="62" rx="14" fill="#150f26"/>
+    <text x="550" y="38" text-anchor="middle" fill="#ffd479" class="rt" font-size="20">المملكة الحيوانية</text>
+    <text x="550" y="60" text-anchor="middle" fill="#e9e1f5" class="sm" font-size="13">Animalia</text>
+    <line x1="550" y1="72" x2="550" y2="96" stroke="#8a7fb0" stroke-width="2"/>
+    <line x1="180" y1="96" x2="920" y2="96" stroke="#8a7fb0" stroke-width="2"/>
+    <rect x="80" y="96" width="200" height="46" rx="10" fill="#c0392b"/>
+    <text x="180" y="124" text-anchor="middle" fill="#fff" class="rt" font-size="15">وحيدة الخلية Protozoa</text>
+    <rect x="820" y="96" width="200" height="46" rx="10" fill="#0f7b6c"/>
+    <text x="920" y="124" text-anchor="middle" fill="#fff" class="rt" font-size="15">عديدة الخلايا Metazoa</text>
+    <line x1="180" y1="142" x2="180" y2="160" stroke="#8a7fb0" stroke-width="2"/>
+    <line x1="920" y1="142" x2="920" y2="160" stroke="#8a7fb0" stroke-width="2"/>
+    <text x="180" y="182" text-anchor="middle" fill="#4a3a2a" class="sm" font-size="13">الأوليات: أميبيات · سوطيات · جرثوميات · هدبيات</text>
+    <text x="920" y="182" text-anchor="middle" fill="#4a3a2a" class="sm" font-size="13">٩ قبائل (تحت)</text>
+
+    <g class="sm" font-size="13">
+      <rect x="470" y="200" width="440" height="44" rx="10" fill="#fff" stroke="#c0392b" stroke-width="2"/>
+      <text x="690" y="228" text-anchor="middle" fill="#20182e">المساميات Porifera — عديم تناظر وعديم الطبقات · بلا أجهزة</text>
+      <rect x="470" y="252" width="440" height="44" rx="10" fill="#fff" stroke="#c0392b" stroke-width="2"/>
+      <text x="690" y="280" text-anchor="middle" fill="#20182e">الجوفمعويات Cnidaria — شعاعي · ثنائي · خلايا لاسعة</text>
+      <rect x="470" y="304" width="440" height="44" rx="10" fill="#fff" stroke="#5b3a86" stroke-width="2"/>
+      <text x="690" y="332" text-anchor="middle" fill="#20182e">المفلطحة Platyhelminthes — عديم السيلوم · خلايا لهبية</text>
+      <rect x="470" y="356" width="440" height="44" rx="10" fill="#fff" stroke="#5b3a86" stroke-width="2"/>
+      <text x="690" y="384" text-anchor="middle" fill="#20182e">الإسطوانية Nematoda — سيلوم كاذب · هضمي كامل · منفصلان</text>
+      <rect x="470" y="408" width="440" height="44" rx="10" fill="#fff" stroke="#0f7b6c" stroke-width="2"/>
+      <text x="690" y="436" text-anchor="middle" fill="#20182e">الحلقية Annelida — سيلوم حقيقي · دوري مقفل · نفريديا</text>
+      <rect x="470" y="460" width="440" height="44" rx="10" fill="#fff" stroke="#0f7b6c" stroke-width="2"/>
+      <text x="690" y="488" text-anchor="middle" fill="#20182e">الرخويات Mollusca — صدفة + برنس + قدم · دم أزرق</text>
+      <rect x="470" y="512" width="440" height="44" rx="10" fill="#fff" stroke="#c99a2e" stroke-width="2"/>
+      <text x="690" y="540" text-anchor="middle" fill="#20182e">المفصليات Arthropoda — هيكل كيتيني · دوري مفتوح · تبدل</text>
+      <rect x="470" y="564" width="440" height="44" rx="10" fill="#fff" stroke="#c99a2e" stroke-width="2"/>
+      <text x="690" y="592" text-anchor="middle" fill="#20182e">شوكيات الجلد Echinodermata — شعاعي · جهاز وعائي مائي</text>
+    </g>
+    <line x1="470" y1="222" x2="450" y2="222" stroke="#c9b8a0"/>
+    <line x1="450" y1="222" x2="450" y2="586" stroke="#c9b8a0"/>
+    <g class="sm" font-size="13">
+      <rect x="40" y="520" width="400" height="88" rx="12" fill="#150f26"/>
+      <text x="240" y="546" text-anchor="middle" fill="#ffd479" class="rt" font-size="15">نصف الحبليات Hemichordata</text>
+      <text x="240" y="568" text-anchor="middle" fill="#e9e1f5">حبل ظهري أمامي · خرطوم/طوق/جذع</text>
+      <text x="240" y="590" text-anchor="middle" fill="#e9e1f5">حلقة الوصل مع شوكيات الجلد</text>
+    </g>
+    <line x1="440" y1="564" x2="450" y2="564" stroke="#c9b8a0"/>
+    <rect x="40" y="390" width="400" height="110" rx="12" fill="#fff" stroke="#150f26" stroke-width="2"/>
+    <text x="240" y="416" text-anchor="middle" fill="#20182e" class="rt" font-size="15">الحبليات Chordata</text>
+    <text x="240" y="440" text-anchor="middle" fill="#4a3a2a">حبل ظهري · عصب ظهري مجوف · خياشيم</text>
+    <text x="240" y="462" text-anchor="middle" fill="#4a3a2a">ذيل حبليات · رأس حبليات · فقاريات</text>
+    <text x="240" y="484" text-anchor="middle" fill="#0f7b6c">أسماك → برمائيات → زواحف → ثدييات</text>
+  </svg>
+  <div class="pen"><svg class="face" viewBox="0 0 48 48" fill="none"><path d="M17 7h14a3 3 0 0 1 3 3v18L24 43 14 28V10a3 3 0 0 1 3-3z" fill="#ffe8b0" stroke="#b08b2e" stroke-width="2"/><path d="M14 14h20" stroke="#b08b2e" stroke-width="2"/><path d="M21 36h6L24 43z" fill="#5b3a86"/><circle cx="20" cy="23" r="1.7" fill="#3a2a1a"/><circle cx="28" cy="23" r="1.7" fill="#3a2a1a"/><path d="M20.5 28.5c2 2 5 2 7 0" stroke="#3a2a1a" stroke-width="1.7" fill="none" stroke-linecap="round"/></svg><div>لو نسيت الترتيب في اللجنة، امشي على السلم: إسفنج ← جوفمعويات ← ديدان (مفلطحة ثم إسطوانية ثم حلقية) ← رخويات ← مفصليات ← شوكيات الجلد ← حبليات. كل خطوة فيها «ترقية»: طبقات، سيلوم، دوري، جهاز عصبي.</div></div>
+</div>
+
+
+<!-- QUICK QA -->
+<div class="sheet" id="qa">
+  <div class="sec"><div class="num wide">أسئلة</div><div><h2>أسئلة متوقعة — إجابة في سطر</h2><div class="sub">الأسئلة المعلَّمة بالأرجح في ملف الأسئلة الشفوية</div></div></div>
+  <div class="grid2">
+    <div class="card"><b class="t">عامة وتصنيف</b>
+      <ul>
+        <li>الصفة الأساسية للحبليات؟ <b>الحبل الظهري</b>.</li>
+        <li>تلي الحبليات في سلم التطور؟ <b>شوكيات الجلد</b>.</li>
+        <li>حلقة الاتصال بين اللافقاريات والفقاريات؟ <b>نصف حبليات</b>.</li>
+        <li>أساس تقسيم الحبليات؟ <b>الحبل الظهري</b>.</li>
+        <li>معايير تقسيم الحيوانات؟ <b>التناظر – الطبقات – السيلوم – عدد الخلايا</b>.</li>
+        <li>مراتب التقسيم بالترتيب؟ <b>مملكة ← قبيلة ← صف ← رتبة ← عائلة ← جنس ← نوع</b>.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">اللافقاريات</b>
+      <ul>
+        <li>صفوف الأوليات وعضو حركة كل منها؟ <b>أقدام كاذبة – أسواط – بلا حركة – أهداب</b>.</li>
+        <li>الطور المعدي في البلهارسيا؟ <b>السركاريا</b> (تغيب الريديا والميتاسركاريا).</li>
+        <li>الطور المعدي في الأسكارس؟ <b>بيضة بيرقة Rhabditiform</b>.</li>
+        <li>الأنكلستوما تعدي إزاي؟ <b>يرقة Filariform تخترق الجلد</b>.</li>
+        <li>سبب داء الفيل وناقله؟ <b>Wuchereria + بعوض Culex</b>.</li>
+        <li>أين الفتحات التناسلية في دودة الأرض؟ <b>♀١٤ و♂١٥</b>.</li>
+        <li>عدد الأوعية في القطاع العرضي؟ <b>٤</b>.</li>
+        <li>دم الرخويات لونه أزرق ليه؟ <b>الهيموسيانين</b>.</li>
+        <li>مسار الماء في الجهاز الوعائي المائي؟ <b>غربالية ← حجرية ← حلقية ← شعاعية ← جانبية ← أمبولة</b>.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">الفقاريات</b>
+      <ul>
+        <li>علّل: يتأكسج الدم أكسجة كاملة في الخياشيم؟ <b>التيار المضاد</b>.</li>
+        <li>اسم انتفاخ الأبهر البطني؟ <b>البصيلة الشريانية</b>.</li>
+        <li>دور الصمام الحلزوني؟ <b>الفاسد للرئوي الجلدي والنضيف للسباتي والجهازي</b>.</li>
+        <li>الأقواس التلاتة؟ <b>سباتي – جهازي – رئوي جلدي</b>.</li>
+        <li>ليه الضفدعة بتنقّ؟ <b>الهواء يهز الأحبال الصوتية</b>.</li>
+        <li>أصل سم الثعابين؟ <b>إفراز الغدد اللعابية</b>.</li>
+        <li>بقايا القوس الأيمن في الأرنب؟ <b>الشريان عديم الاسم</b>.</li>
+        <li>ليه قواطع الأرنب تنمو باستمرار؟ <b>الجذر مفتوح بفتحة للأوعية والأعصاب</b>.</li>
+        <li>ليه العظام بتوقف طول في البالغ؟ <b>التحام المراكز التلاتة</b>.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">علّل بسرعة</b>
+      <ul>
+        <li>الإسفنج مش ثنائي الطبقات؟ <b>عديم الطبقات</b>.</li>
+        <li>الحلقية أرقى من الخيطية؟ <b>سيلوم حقيقي + عقل + دوري مقفل</b>.</li>
+        <li>مفصليات تنسلخ؟ <b>الهيكل الكيتيني لا ينمو</b>.</li>
+        <li>دودة الأرض ليلية؟ <b>تجنب الجفاف لأنها تتنفس بالجلد</b>.</li>
+        <li>الزواحف أرقى من البرمائيات؟ <b>جلد – أطراف – قلب – بيض – إخصاب داخلي</b>.</li>
+        <li>الثدييات تاكل كتير؟ <b>الميتابوليزم سريع</b>.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- LAST TEN -->
+<div class="sheet">
+  <div class="sec"><div class="num wide">آخر</div><div><h2>آخر ١٠ دقايق قبل ما تدخل</h2><div class="sub">قائمة سريعة بالعين بس</div></div></div>
+  <div class="grid2">
+    <div class="card"><b class="t">لو جالك «علّل»</b>
+      <ul>
+        <li>علّم على السبب ← اللي بيحصل ← النتيجة.</li>
+        <li>مثال: يختفي الحبل الظهري؟ ← العمود الفقري أقدر ← يحفظ كيان الجسم.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">لو جالك «قارن»</b>
+      <ul>
+        <li>ارسم جدول بعمودين على طول، وابدأ بالصفات اللي أنت متأكد منها.</li>
+        <li>أشهر مقارنات: غضروفية/عظمية · برمائيات/زواحف · زواحف/ثدييات · ديدان التلاتة · صفوف كل قبيلة.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">لو جالك «سمِّ على الرسمة»</b>
+      <ul>
+        <li>ابدأ بالقلب في السمكة، وبالحبل العصبي في القطاع العرضي، وبالمناطق في العقرب والحشرة.</li>
+        <li>الأسماء الإنجليزي هي اللي بتتكتب على الرسومات — راجعها في الوحدات.</li>
+      </ul>
+    </div>
+    <div class="card"><b class="t">لو جالك «صح أم خطأ»</b>
+      <ul>
+        <li>افتح صفحة الفخاخ في دماغك: كل جملة فيها «دايمًا / كل / فقط» غالبًا غلط.</li>
+        <li>استثناءات مهمة: البلهارسيا منفصلة الأجناس · التمساح ٤ غرف · البيّاضة فتحة واحدة · الرأسقدميات دوري مقفل.</li>
+      </ul>
+    </div>
+  </div>
+  <p style="text-align:center;margin-top:26px;color:#7a6a58">بالتوفيق يا مودي — الملف ده من المحتوى اللي بعتّه، مفيش حاجة من برّه.</p>
+</div>
+</div>
+</body></html>
