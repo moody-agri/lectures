@@ -2,17 +2,54 @@
 (function(){
   var $=function(s){return document.querySelector(s)};
   var page=(location.pathname.split('/').pop()||'index.html');
+  /* one compact row, same place on every page: home · section · zoom */
   var css=document.createElement('style');
-  css.textContent='#moody-home,#moody-sec{position:fixed;left:12px;z-index:2147483000;background:linear-gradient(160deg,#24306b,#111838);color:#fff;border:2px solid #ffd166;border-radius:999px;padding:5px 14px;font:900 13px/1.7 Cairo,Tahoma,sans-serif;text-decoration:none;box-shadow:0 4px 14px #0006;direction:rtl}#moody-home{bottom:66px}#moody-sec{bottom:112px}@media (pointer:coarse) and (min-width:700px){#moody-home,#moody-sec{font-size:36px!important;padding:8px 32px!important;border-width:5px!important;left:30px!important}#moody-home{bottom:120px!important}#moody-sec{bottom:220px!important}}@media print{#moody-home,#moody-sec{display:none!important}}#oralbtn{left:auto!important;right:12px!important;bottom:14px!important;transform:none!important}';
+  css.textContent='#moody-dock{position:fixed;left:10px;bottom:10px;z-index:2147483000;display:flex;direction:ltr;gap:6px;align-items:center}'
+  +'#moody-dock>*{position:static!important;display:flex!important;align-items:center;justify-content:center;box-sizing:border-box!important;height:38px!important;margin:0!important;padding:0 12px!important;background:linear-gradient(160deg,#24306b,#111838)!important;color:#fff!important;border:2px solid #ffd166!important;border-radius:999px!important;font:900 12.5px/1 Cairo,Tahoma,sans-serif!important;text-decoration:none!important;box-shadow:0 4px 14px #0006;direction:rtl;white-space:nowrap;cursor:pointer}'
+  +'#moody-dock>button{width:38px;padding:0!important;font-size:15px!important}body.moody-zopen #moody-dock>button{background:#ffd166!important}'
+  +'body #moody-zoom{display:none!important;left:10px!important;bottom:calc(var(--mbase,10px) + 46px)!important}body.moody-zopen #moody-zoom{display:flex!important}'
+  +'@media (pointer:coarse) and (min-width:700px){#moody-dock,body #moody-zoom{zoom:2.4}}@media print{#moody-dock,body #moody-zoom{display:none!important}}'
+  +'#oralbtn{left:auto!important;right:12px!important;bottom:14px!important;transform:none!important}'
+  +(page==='zoology-phyla-map.html'?'.deck{height:calc(100dvh - 66px)!important;margin-bottom:50px!important}':'')
+  +(page==='home-economics-flashcards.html'?'body .wrap{padding-bottom:58px!important;box-sizing:border-box}':'')
+  +(page==='home-economics-oral-exam-detailed.html'?'#backbtn{display:none!important}':'')
+  +(/^zoology-(comparisons|night-review)\.html$/.test(page)?'body .credit{left:auto!important;right:12px!important}body #top{bottom:52px!important}':'');
   document.body.appendChild(css);
-  function link(id,href,text){if($('#'+id))return;var a=document.createElement('a');a.id=id;a.href=href;a.target='_top';a.textContent=text;document.body.appendChild(a)}
-  link('moody-home','index.html','🏠 الصفحة الأولى');
-  if(/^rural-(?!sociology)/.test(page))link('moody-sec','rural-sociology.html','↩ المجتمع الريفي');
-  if(/^home-economics(-review|-oral)?\.html$/.test(page))link('moody-sec','home-econ.html','↩ الاقتصاد المنزلي');
-  if(/^zoology-(lectures|phyla)\.html$/.test(page))link('moody-sec','zoology.html','↩ الحيوان');
-  if(/^chemistry-/.test(page))link('moody-sec','chemistry.html','↩ الكيمياء');
-  if(/^math-/.test(page))link('moody-sec','math.html','↩ الرياضة');
-  if(/^community-/.test(page))link('moody-sec','community.html','↩ قضايا مجتمعية');
+  var dock=document.getElementById('moody-dock')||document.createElement('div');dock.id='moody-dock';document.documentElement.appendChild(dock); /* outside body, so a page-wide zoom does not shrink it */
+  /* some pages carry their own copy of these buttons: pull it into the row */
+  function link(id,href,text){var a=document.getElementById(id);if(!a){a=document.createElement('a');a.id=id}a.removeAttribute('style');a.href=href;a.target='_top';a.textContent=text;dock.appendChild(a)}
+  function fill(){
+  link('moody-home','index.html','🏠 الرئيسية');
+  [[/^botany-/,'botany','النبات'],[/^zoology-/,'zoology','الحيوان'],[/^chemistry-/,'chemistry','الكيمياء'],[/^(math-|algebra-)/,'math','الرياضة'],
+   [/^rural-(?!sociology)/,'rural-sociology','المجتمع الريفي'],[/^home-economics/,'home-econ','الاقتصاد المنزلي'],[/^community-/,'community','القضايا']]
+  .forEach(function(r){if(r[0].test(page))link('moody-sec',r[1]+'.html','↩ '+r[2])});
+  if($('script[src^="moody-zoom"]')&&!dock.querySelector('button')){
+    var zb=document.createElement('button');zb.type='button';zb.textContent='🔍';zb.setAttribute('aria-label','تكبير وتصغير');
+    zb.onclick=function(e){e.stopPropagation();document.body.classList.toggle('moody-zopen')};dock.appendChild(zb);
+  }
+  var zbtn=dock.querySelector('button');if(zbtn)dock.appendChild(zbtn);
+  }
+  fill();document.addEventListener('DOMContentLoaded',fill);
+  /* sit above any bar or button the page itself pins to the bottom */
+  function lift(){
+    var k=dock.getBoundingClientRect().width||200,base=10,pass,x,y,el,p,r;
+    for(pass=0;pass<3;pass++){
+      var hit=null;
+      for(x=14;x<=k+6&&!hit;x+=28)for(y=base+4;y<=base+36&&!hit;y+=10){
+        document.elementsFromPoint(x,innerHeight-y).some(function(e){
+          for(p=e;p&&p!==document.body&&p!==document.documentElement;p=p.parentElement){
+            if(p===dock||p.id==='moody-zoom')return false;
+            var pos=getComputedStyle(p).position;
+            if(pos==='fixed'||pos==='sticky'){r=p.getBoundingClientRect();if(r.height<innerHeight*.3&&r.bottom>innerHeight-140){hit=r;return true}return false}
+          }
+          return false});
+      }
+      if(!hit)break;
+      base=Math.round(innerHeight-hit.top+8);
+    }
+    dock.style.bottom=base+'px';document.documentElement.style.setProperty('--mbase',base+'px');
+  }
+  lift();setInterval(lift,900);addEventListener('resize',lift);
 
   /* the old inner "home" button led to a one-card screen: send it to the real first page */
   document.addEventListener('click',function(e){
